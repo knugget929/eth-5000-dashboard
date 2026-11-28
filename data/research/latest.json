@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-28T06:25:08.950Z",
+  "researchedAt": "2026-11-28T19:08:24Z",
   "accessDate": "2026-11-28",
   "market": {
-    "ethUsd": 1655.8,
-    "change24h": -4.78,
-    "marketCapUsd": 202437441869,
-    "volume24hUsd": 10361185693,
+    "ethUsd": 1647.48,
+    "change24h": -1.41,
+    "marketCapUsd": 201420292824,
+    "volume24hUsd": 7054382884,
     "sourceIds": [
-      "cmc-2026-11-28-morning"
+      "cmc-2026-11-28-evening"
     ],
-    "note": "CoinMarketCap paired USD quote, rolling 24-hour return, traded volume and cap; not a session close."
+    "note": "CoinMarketCap paired USD quote and rolling 24-hour return, volume and capitalization; not a session close."
   },
   "observations": [
     {
@@ -6677,6 +6677,18 @@
       ],
       "confirmed": true,
       "uncertainty": "Aggregate ETF creation/redemption figures may be revised and do not measure all institutional demand."
+    },
+    {
+      "id": "eth-capture-2026-11-28-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "Ethereum chain revenue $56,672 versus $8.47M in app fees, trailing 24h",
+      "summary": "DefiLlama also recorded $167,018 in chain fees and $950.31M in DEX volume. Chain revenue is distinct from application fees. Substantial usage does not itself establish direct ETH asset demand or durable accrual.",
+      "sourceIds": [
+        "defillama-2026-11-28-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "These are rolling point-in-time estimates, affected by timing, dollar prices and methodology."
     }
   ],
   "sources": {
@@ -9004,11 +9016,21 @@
       "label": "Farside Investors completed November 27 U.S. spot ETH ETF flows",
       "url": "https://farside.co.uk/eth/",
       "accessedAt": "2026-11-28"
+    },
+    "cmc-2026-11-28-evening": {
+      "label": "CoinMarketCap paired ETH/USD market capture",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-11-28"
+    },
+    "defillama-2026-11-28-evening": {
+      "label": "DefiLlama Ethereum chain activity and fees",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-11-28"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "The paired 24-hour ETH move is a 4.78% decline, below the 5% threshold. Friday’s completed ETF outflow extends rather than changes the existing demand trend. The previously reported Binance restoration and Hoodi testnet plan are not fresh developments; no new thesis-breaking event was verified."
+    "confirmedVsUncertain": "The November 28 evening paired quote fell 1.41% in its rolling 24-hour window, below the 5% threshold. Farside still showed November 27 as the latest completed U.S. ETF session; the $69.4M outflow is already recorded. No new thesis-breaking regulatory, staking, protocol, or market-structure event was verified."
   }
 }
