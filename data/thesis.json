@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-11-21",
   "market": {
-    "price": 1738.55,
-    "change24h": 2.66,
-    "capturedAt": "2026-11-27T06:17:34Z",
-    "source": "CoinMarketCap November 27 morning paired quote from canonical research; stored fallback, not a live quote."
+    "price": 1655.8,
+    "change24h": -4.78,
+    "capturedAt": "2026-11-28T06:25:08.950Z",
+    "source": "CoinMarketCap November 28 morning paired quote from canonical research; stored fallback, not a live quote."
   },
   "targets": {
     "5000": {
@@ -312,9 +312,9 @@
           "status": "yellow",
           "score": 0.57,
           "weight": 18,
-          "short": "Five-session ETF withdrawals outweigh broader access gains.",
+          "short": "Nine consecutive ETF outflow sessions weigh on demand.",
           "summary": "Corporate accumulation remains supportive, while public-fund demand has turned decisively negative.",
-          "evidence": "November 19 spot ETH ETF net outflow was $131.2M. The November 20 Farside subtotal was −$13.2M with ETHA, ETHB and FETH unreported. That is a continued demand headwind, not a final session total or evidence of a new multi-week institutional regime.",
+          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure.",
           "why": "Persistent regulated-product demand creates marginal buy pressure and can help ETH reclaim its prior valuation range.",
           "greenTrigger": "Positive flows persist for 1–3 months and continue through ETH pullbacks.",
           "redTrigger": "A multi-week run of large ETF outflows or institutional de-risking."
@@ -325,7 +325,7 @@
           "weight": 16,
           "short": "Access expands, but multi-year ownership is unproven.",
           "summary": "The stretch thesis needs broad, persistent institutional ownership across funds, treasuries, banks, and wealth channels.",
-          "evidence": "November 19 spot ETH ETF net outflow was $131.2M. The November 20 Farside subtotal was −$13.2M with ETHA, ETHB and FETH unreported. That is a continued demand headwind, not a final session total or evidence of a new multi-week institutional regime.",
+          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure.",
           "why": "$10K probably requires sustained ownership across ETFs, wealth platforms, pensions, corporate treasuries, and staking products—not just a strong quarter.",
           "greenTrigger": "ETF AUM compounds for years, staking-enabled products become standard, and major allocators publicly adopt ETH.",
           "redTrigger": "Flows prove cyclical, products stagnate, or BTC captures nearly all institutional crypto allocation."
@@ -622,7 +622,7 @@
           "weight": 8,
           "short": "Deployed-contract compatibility review offsets roadmap support.",
           "summary": "A provisional testnet path is not final compatibility resolution or successful deployment.",
-          "evidence": "The November19 forum-posted call summary reports provisional support for the current Glamsterdam specification unless a viable alternative emerges and pencils in Hoodi for the week of December14, with final go/no-go deferred. Compatibility objections remain. The summary was not independently transcript-verified; no final fork commitment, specification resolution or mainnet date is established. Retain yellow at0.64 for $5K and0.52 for $10K.",
+          "evidence": "Ethereum core developers identified December 15 for Glamsterdam on the Hoodi testnet. It is progress toward public testing; neither a mainnet date nor resolved application compatibility is confirmed.",
           "why": "Successful upgrades make the network more useful and credible as long-term financial infrastructure.",
           "greenTrigger": "Major testnets and mainnet upgrades ship cleanly with measurable capacity gains.",
           "redTrigger": "Serious upgrade delays, instability, or persistent failure to improve value capture."
@@ -633,7 +633,7 @@
           "weight": 7,
           "short": "Compatibility and scaling-delivery uncertainty remain a stretch-case hurdle.",
           "summary": "A provisional testnet path is not final compatibility resolution or successful deployment.",
-          "evidence": "The November19 forum-posted call summary reports provisional support for the current Glamsterdam specification unless a viable alternative emerges and pencils in Hoodi for the week of December14, with final go/no-go deferred. Compatibility objections remain. The summary was not independently transcript-verified; no final fork commitment, specification resolution or mainnet date is established. Retain yellow at0.64 for $5K and0.52 for $10K.",
+          "evidence": "Ethereum core developers identified December 15 for Glamsterdam on the Hoodi testnet. It is progress toward public testing; neither a mainnet date nor resolved application compatibility is confirmed.",
           "why": "Technical success must include both throughput and a convincing economic relationship between L2 growth and ETH demand.",
           "greenTrigger": "Roadmap milestones ship reliably, UX improves, and L2 settlement creates durable L1 and ETH economics.",
           "redTrigger": "Scaling fragments liquidity, value accrues elsewhere, or complexity causes repeated instability."
@@ -664,9 +664,9 @@
           "status": "red",
           "score": 0.16,
           "weight": 7,
-          "short": "$1.57K stored snapshot confirms the red market regime.",
+          "short": "The latest ETH snapshot still shows no sustained recovery.",
           "summary": "The near-term market path weakened further and requires a durable reclaim before momentum can support $5K.",
-          "evidence": "November 21 morning stored CoinGecko snapshot: $1,567.66, −9.90% over 24h and −17.90% over seven days; Coinbase corroborated the direction and magnitude. The lower quote confirms the existing red market regime, not a durable recovery or a protocol failure.",
+          "evidence": "November 28 stored paired CoinMarketCap quote: $1,655.80, down 4.78% over 24 hours. That is not a sustained reclaim; access restoration at one exchange does not overturn the existing red market assessment.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -675,9 +675,9 @@
           "status": "red",
           "score": 0.07,
           "weight": 6,
-          "short": "$1.57K stored snapshot confirms the red market regime.",
+          "short": "The latest ETH snapshot still shows no sustained recovery.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "November 21 morning stored CoinGecko snapshot: $1,567.66, −9.90% over 24h and −17.90% over seven days; Coinbase corroborated the direction and magnitude. The lower quote confirms the existing red market regime, not a durable recovery or a protocol failure.",
+          "evidence": "November 28 stored paired CoinMarketCap quote: $1,655.80, down 4.78% over 24 hours. That is not a sustained reclaim; access restoration at one exchange does not overturn the existing red market assessment.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
@@ -710,7 +710,7 @@
           "weight": 11,
           "short": "Usage is not yet proven durable ETH-holder capture.",
           "summary": "Ethereum adoption helps the $5K case, but not every unit of ecosystem growth becomes demand for ETH.",
-          "evidence": "DefiLlama November 21 showed 24h chain fees of $576,208 and chain revenue of $409,308, distinct from app fees and app revenue. A one-day rise does not establish durable burn, collateral demand or a holder premium. Direct ETH capture remains a red hurdle for $10K.",
+          "evidence": "The November 27 evening snapshot recorded $55,566 in Ethereum chain revenue versus $11.62M in app fees. These are distinct measures, and one rolling window is not evidence of durable direct demand for ETH as collateral, settlement asset, or productive capital.",
           "why": "$5K does not require perfect capture, but it does require investors to believe ETH retains monetary, collateral, and settlement value.",
           "greenTrigger": "Staking, collateral use, L1 settlement, blobs, and fee burn strengthen together as activity grows.",
           "redTrigger": "Usage grows while ETH demand, fee burn, collateral share, and monetary premium stagnate."
@@ -721,7 +721,7 @@
           "weight": 20,
           "short": "Explicit ETH value capture remains the critical red hurdle.",
           "summary": "Ethereum can win as infrastructure while ETH underperforms if the asset captures too little of the network’s economic value.",
-          "evidence": "DefiLlama November 21 showed 24h chain fees of $576,208 and chain revenue of $409,308, distinct from app fees and app revenue. A one-day rise does not establish durable burn, collateral demand or a holder premium. Direct ETH capture remains a red hurdle for $10K.",
+          "evidence": "The November 27 evening snapshot recorded $55,566 in Ethereum chain revenue versus $11.62M in app fees. These are distinct measures, and one rolling window is not evidence of durable direct demand for ETH as collateral, settlement asset, or productive capital.",
           "why": "$10K needs ETH to function as widely held productive capital: staked, used as institutional collateral, demanded for settlement, and valued for monetary premium.",
           "greenTrigger": "Rising settlement and blob demand, durable net burn or scarcity, expanding ETH collateral use, and institutional treatment as productive capital.",
           "redTrigger": "Ethereum becomes dominant infrastructure while fees, burn, collateral demand, and monetary premium accrue weakly to ETH."
