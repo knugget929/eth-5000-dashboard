@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-11-27T14:28:35.011Z",
+  "evaluatedAt": "2026-11-28T14:14:38Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-11-28-morning",
       "eth-etf-2026-11-26-morning",
       "eth-etf-2026-11-25-morning",
       "eth-etf-2026-11-24-morning",
@@ -226,6 +227,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "protocol": [
+      "eth-hoodi-2026-11-27-evening",
       "eth-protocol-2026-11-25-morning",
       "eth-acde-249-2026-11-19-evening",
       "glamsterdam-gas-compatibility-2026-11-17-morning",
@@ -242,6 +244,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-exchange-recovery-2026-11-27-evening",
       "eth-market-2026-11-26-morning",
       "eth-market-2026-11-25-morning",
       "eth-market-2026-11-24-morning",
@@ -270,6 +273,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-fees-2026-11-27-evening",
       "eth-value-capture-2026-11-27-morning",
       "eth-value-capture-2026-11-26-evening",
       "eth-value-capture-2026-11-25-evening",
@@ -304,5 +308,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain the $5K end-2027 estimate at 52% (weighted signal 50). The $1,738.55 morning paired quote gained 2.66% over 24 hours, but the last two completed U.S. spot Ethereum ETF sessions remained net negative by $132.6M and the holiday yielded no newer flow. The rebound does not confirm a change in market structure or sustained demand; Tokyo inflation and the November 26 ECB account do not change the Fed/liquidity assessment. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36). Higher stablecoin and active real-world asset balances are not evidence of durable ETH demand: chain revenue fell to $34,904 in the latest rolling window despite $11.6M of application fees. No confirmed new staking, regulation, or protocol regime warrants rescoring; the long-term debasement thesis remains distinct from cyclical liquidity. No catalyst color, scores, probabilities, history or change log changed. The dashboard fallback now uses the November 27 morning canonical research snapshot."
+  "decision": "Maintain the $5K end-2027 estimate at 52% (weighted signal 50). The $1,655.80 fallback and nine negative spot-ETF sessions reinforce existing market and fund-flow headwinds; neither confirms a new regime across broader institutional channels. No new Fed decision changed cyclical liquidity. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36). The Hoodi testnet plan is progress, not mainnet activation; app fees and reach are not durable direct ETH value capture. Settlement, collateral use and demand for staked ETH remain necessary for the stretch case. Structural debasement remains a separate lens and does not replace that evidence. No scores, catalyst colors, target probabilities, histories or What Changed entries warranted revision."
 }
