@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-28T19:08:24Z",
-  "accessDate": "2026-11-28",
+  "researchedAt": "2026-11-29T06:46:26Z",
+  "accessDate": "2026-11-29",
   "market": {
-    "ethUsd": 1647.48,
-    "change24h": -1.41,
-    "marketCapUsd": 201420292824,
-    "volume24hUsd": 7054382884,
+    "ethUsd": 1650.58,
+    "change24h": -0.45,
+    "marketCapUsd": 201804656453,
+    "volume24hUsd": 6267007448,
     "sourceIds": [
-      "cmc-2026-11-28-evening"
+      "cmc-2026-11-29-morning"
     ],
     "note": "CoinMarketCap paired USD quote and rolling 24-hour return, volume and capitalization; not a session close."
   },
@@ -6689,6 +6689,19 @@
       ],
       "confirmed": true,
       "uncertainty": "These are rolling point-in-time estimates, affected by timing, dollar prices and methodology."
+    },
+    {
+      "id": "eth-bedrock-unibtc-tvl-2026-11-29",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "Reported uniBTC TVL fell from $225.5M to $112.7M between November 25 and 26 UTC snapshots",
+      "summary": "The Defiant reported a burn within Bedrock's Ethereum reserve vault and found that Ethereum accounted for most of the reported TVL decline. This is a protocol-specific observation, not evidence that Bitcoin reserves or Ethereum-wide economic activity fell by the same proportion.",
+      "sourceIds": [
+        "defillama-bedrock-2026-11-29",
+        "defiant-bedrock-2026-11-29"
+      ],
+      "confirmed": true,
+      "uncertainty": "The TVL and token-supply observations alone do not establish redemptions, an impairment of Bitcoin backing, or actual capital outflow."
     }
   ],
   "sources": {
@@ -9026,11 +9039,26 @@
       "label": "DefiLlama Ethereum chain activity and fees",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-11-28"
+    },
+    "cmc-2026-11-29-morning": {
+      "label": "CoinMarketCap paired ETH/USD market observation",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-11-29"
+    },
+    "defillama-bedrock-2026-11-29": {
+      "label": "DefiLlama Bedrock uniBTC reported TVL history",
+      "url": "https://defillama.com/protocol/bedrock-unibtc",
+      "accessedAt": "2026-11-29"
+    },
+    "defiant-bedrock-2026-11-29": {
+      "label": "The Defiant: Bedrock uniBTC reported TVL drop and reserve-vault burn",
+      "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
+      "accessedAt": "2026-11-29"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "The November 28 evening paired quote fell 1.41% in its rolling 24-hour window, below the 5% threshold. Farside still showed November 27 as the latest completed U.S. ETF session; the $69.4M outflow is already recorded. No new thesis-breaking regulatory, staking, protocol, or market-structure event was verified."
+    "confirmedVsUncertain": "The paired 24-hour price change was a 0.45% decline. The Bedrock uniBTC TVL move warrants a protocol-specific research note, not a claim of major Ethereum impairment. Farside still showed November 27 as the latest completed U.S. spot ETF session; no new major Ethereum or thesis-breaking event was verified."
   }
 }
