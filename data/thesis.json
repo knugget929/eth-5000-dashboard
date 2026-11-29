@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-11-21",
   "market": {
-    "price": 1655.8,
-    "change24h": -4.78,
-    "capturedAt": "2026-11-28T06:25:08.950Z",
-    "source": "CoinMarketCap November 28 morning paired quote from canonical research; stored fallback, not a live quote."
+    "price": 1650.58,
+    "change24h": -0.45,
+    "capturedAt": "2026-11-29T06:46:26Z",
+    "source": "CoinMarketCap November 29 morning paired quote from canonical research; stored fallback, not a live quote."
   },
   "targets": {
     "5000": {
@@ -510,7 +510,7 @@
           "weight": 11,
           "short": "Large ecosystem balances support $5K despite outflows.",
           "summary": "Stablecoins, tokenized assets, and DeFi remain one of Ethereum’s strongest structural adoption stories.",
-          "evidence": "DefiLlama November 21 Ethereum dashboard showed $33.885B DeFi TVL, $128.764B stablecoins and $11.199B active RWA AUM. The ecosystem base is substantial; USD valuations are price-sensitive and these balances do not establish direct ETH accumulation.",
+          "evidence": "DefiLlama November 21 Ethereum dashboard showed $33.885B DeFi TVL, $128.764B stablecoins and $11.199B active RWA AUM. The ecosystem base is substantial; USD valuations are price-sensitive and these balances do not establish direct ETH accumulation. The November 29 review of Bedrock uniBTC records a lower reported TVL, not a verified reserve loss or proof of a wider adoption reversal.",
           "why": "More financial activity on Ethereum and its L2s strengthens the network’s importance as settlement infrastructure.",
           "greenTrigger": "Large issuers launch meaningful tokenized funds, equities, credit, or payments on Ethereum rails.",
           "redTrigger": "Activity migrates elsewhere without meaningful Ethereum settlement or ETH demand."
@@ -521,7 +521,7 @@
           "weight": 11,
           "short": "Substantial activity still does not prove direct ETH capture.",
           "summary": "For $10K, Ethereum likely needs to become a dominant settlement layer for real financial assets at meaningful scale.",
-          "evidence": "DefiLlama November 21 Ethereum dashboard showed $33.885B DeFi TVL, $128.764B stablecoins and $11.199B active RWA AUM. The ecosystem base is substantial; USD valuations are price-sensitive and these balances do not establish direct ETH accumulation.",
+          "evidence": "DefiLlama November 21 Ethereum dashboard showed $33.885B DeFi TVL, $128.764B stablecoins and $11.199B active RWA AUM. The ecosystem base is substantial; USD valuations are price-sensitive and these balances do not establish direct ETH accumulation. The November 29 review of Bedrock uniBTC records a lower reported TVL, not a verified reserve loss or proof of a wider adoption reversal.",
           "why": "Tokenization supports a much larger valuation only if activity creates recurring ETH demand through settlement, collateral, staking, fees, or monetary premium.",
           "greenTrigger": "Trillions in tokenized assets and stablecoins settle on Ethereum rails with clear ETH-denominated economic demand.",
           "redTrigger": "L2 and app growth explodes while ETH fee burn, collateral demand, and settlement value remain weak."
