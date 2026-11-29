@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-11-28T14:14:38Z",
+  "evaluatedAt": "2026-11-29T14:07:33Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -190,6 +190,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "tokenization": [
+      "eth-bedrock-unibtc-tvl-2026-11-29",
       "eth-usage-2026-11-27-morning",
       "eth-usage-2026-11-26-evening",
       "eth-tokenization-2026-11-25-evening",
@@ -308,5 +309,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain the $5K end-2027 estimate at 52% (weighted signal 50). The $1,655.80 fallback and nine negative spot-ETF sessions reinforce existing market and fund-flow headwinds; neither confirms a new regime across broader institutional channels. No new Fed decision changed cyclical liquidity. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36). The Hoodi testnet plan is progress, not mainnet activation; app fees and reach are not durable direct ETH value capture. Settlement, collateral use and demand for staked ETH remain necessary for the stretch case. Structural debasement remains a separate lens and does not replace that evidence. No scores, catalyst colors, target probabilities, histories or What Changed entries warranted revision."
+  "decision": "Maintain the $5K end-2027 estimate at 52% (weighted signal 50): the November 29 canonical market fallback is $1,650.58, and no new completed U.S. spot ETF session reverses the recent outflow streak. Bedrock's reported uniBTC TVL change is protocol-specific and does not establish a reserve loss or a broad tokenization reversal. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36): neither the reported uniBTC change nor ecosystem activity establishes durable ETH value capture through settlement, collateral, or productive staking demand. No verified new Fed decision changes cyclical liquidity; structural debasement remains separate. Catalyst scores and colors, both probabilities, histories, and What Changed remain unchanged."
 }
