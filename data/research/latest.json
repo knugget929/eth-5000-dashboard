@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-29T06:46:26Z",
+  "researchedAt": "2026-11-29T19:55:50Z",
   "accessDate": "2026-11-29",
   "market": {
-    "ethUsd": 1650.58,
-    "change24h": -0.45,
-    "marketCapUsd": 201804656453,
-    "volume24hUsd": 6267007448,
+    "ethUsd": 1666.8,
+    "change24h": 1.38,
+    "marketCapUsd": 203787437019,
+    "volume24hUsd": 7246264471,
     "sourceIds": [
-      "cmc-2026-11-29-morning"
+      "cmc-2026-11-29-evening"
     ],
-    "note": "CoinMarketCap paired USD quote and rolling 24-hour return, volume and capitalization; not a session close."
+    "note": "CoinMarketCap paired ETH/USD quote and percent change, both from the same November 29 evening market source; not a session close."
   },
   "observations": [
     {
@@ -6702,6 +6702,19 @@
       ],
       "confirmed": true,
       "uncertainty": "The TVL and token-supply observations alone do not establish redemptions, an impairment of Bitcoin backing, or actual capital outflow."
+    },
+    {
+      "id": "eth-macro-opec-2026-11-29-evening",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "OPEC+ did not set new production levels for the subsequent period at its November 29 ministerial meeting",
+      "summary": "The official statement put the decision at the June 6, 2027 ministerial meeting or earlier if conditions permit, while allowing additional consultations on production capacity. Reuters reported that existing targets would be maintained for Q1, based on member and delegate accounts. An unresolved supply outlook matters to energy and inflation expectations, but is not a new Fed decision or evidence of changed ETH demand.",
+      "sourceIds": [
+        "opec-2026-11-29-evening",
+        "reuters-opec-2026-11-29-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "A Q1 rollover was reported, not itemized in the broad ministerial statement. Actual output, oil price pass-through and implications for liquidity remain uncertain."
     }
   ],
   "sources": {
@@ -9054,11 +9067,26 @@
       "label": "The Defiant: Bedrock uniBTC reported TVL drop and reserve-vault burn",
       "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
       "accessedAt": "2026-11-29"
+    },
+    "cmc-2026-11-29-evening": {
+      "label": "CoinMarketCap paired ETH/USD observation",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-11-29"
+    },
+    "opec-2026-11-29-evening": {
+      "label": "OPEC+ 42nd ministerial meeting statement",
+      "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+      "accessedAt": "2026-11-29"
+    },
+    "reuters-opec-2026-11-29-evening": {
+      "label": "Reuters: November 29 OPEC+ meeting outcome",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "accessedAt": "2026-11-29"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "The paired 24-hour price change was a 0.45% decline. The Bedrock uniBTC TVL move warrants a protocol-specific research note, not a claim of major Ethereum impairment. Farside still showed November 27 as the latest completed U.S. spot ETF session; no new major Ethereum or thesis-breaking event was verified."
+    "confirmedVsUncertain": "ETH rose 1.38% in the paired rolling 24-hour snapshot, below the 5% threshold. The OPEC+ outcome is macro context, not a new ETH-specific driver. No major Ethereum or thesis-breaking event was substantiated."
   }
 }
