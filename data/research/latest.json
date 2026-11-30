@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-30T06:22:04Z",
+  "researchedAt": "2026-11-30T19:08:33Z",
   "accessDate": "2026-11-30",
   "market": {
-    "ethUsd": 1674.19,
-    "change24h": 1.51,
-    "marketCapUsd": 204695950689,
-    "volume24hUsd": 9717600415,
+    "ethUsd": 1635.19,
+    "change24h": -1.21,
+    "marketCapUsd": 199927088365,
+    "volume24hUsd": 8865210013,
     "sourceIds": [
-      "cmc-2026-11-30-morning"
+      "cmc-2026-11-30-evening"
     ],
-    "note": "Paired rolling ETH/USD market snapshot, not a session close."
+    "note": "Paired rolling spot-market snapshot, not a final session close."
   },
   "observations": [
     {
@@ -6727,6 +6727,32 @@
       ],
       "confirmed": true,
       "uncertainty": "Issuer-specific balance-sheet action, not proof of broad treasury selling, market-wide forced liquidations or a causal effect on ETH price."
+    },
+    {
+      "id": "eth-macro-2026-11-30-evening",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "Chicago barometer 57.4; Dallas production 4.4; 10-year Treasury yield near 4.98% intraday",
+      "summary": "U.S. yields rose after the stronger Chicago survey, while Dallas production slowed from 15.8 and new orders fell to -1.0. Elevated yields remain a cyclical liquidity headwind, distinct from structural debasement.",
+      "sourceIds": [
+        "mni-chicago-2026-11-30",
+        "dallas-fed-2026-11-30",
+        "marketwatch-us-yields-2026-11-30"
+      ],
+      "confirmed": true,
+      "uncertainty": "Regional surveys are not national; yields are intraday and no Fed decision was made."
+    },
+    {
+      "id": "eth-value-capture-2026-11-30-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$24,166 chain revenue versus $4.77M app fees, rolling 24h",
+      "summary": "DefiLlama showed $170,780 in chain fees and $962.93M in DEX volume. Chain revenue is distinct from app fees; activity does not establish durable ETH value capture.",
+      "sourceIds": [
+        "defillama-2026-11-30-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling figures vary with timing and methodology; app fees do not all accrue to ETH holders."
     }
   ],
   "sources": {
@@ -9104,11 +9130,36 @@
       "label": "Bit Digital Form 8-K: repayment of secured Galaxy financing",
       "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea0313512-8k_bitdigital.htm",
       "accessedAt": "2026-11-30"
+    },
+    "cmc-2026-11-30-evening": {
+      "label": "CoinMarketCap Ethereum paired spot quote",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-11-30"
+    },
+    "mni-chicago-2026-11-30": {
+      "label": "MNI Chicago Business Barometer",
+      "url": "https://www.mnimarkets.com/articles/chicago-business-barometertm-expanded-to-574-in-november-1796049900314",
+      "accessedAt": "2026-11-30"
+    },
+    "dallas-fed-2026-11-30": {
+      "label": "Dallas Fed manufacturing survey",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611/2611summ",
+      "accessedAt": "2026-11-30"
+    },
+    "marketwatch-us-yields-2026-11-30": {
+      "label": "MarketWatch Treasury yields following Chicago survey",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/treasury-yields-rise-as-business-activity-in-chicago-provides-a-preview-of-upcoming-national-data-MRcpNcOBsCcE12XljSRr",
+      "accessedAt": "2026-11-30"
+    },
+    "defillama-2026-11-30-evening": {
+      "label": "DefiLlama Ethereum chain activity snapshot",
+      "url": "https://defillama.com/chain/ethereum?currency=USD",
+      "accessedAt": "2026-11-30"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "ETH rose 1.51% over the paired rolling 24-hour window. Bit Digital's dated filing is newly recorded as institutional-demand evidence, not a new system-wide event. The November 27 spot ETF session remains the latest completed session in the source."
+    "confirmedVsUncertain": "ETH fell 1.21% over the paired 24 hours. November 27 remains the latest completed U.S. spot ETF session available; November 30 is not final. U.S. regional surveys were mixed, and no new evidence establishes a change in structural debasement or durable ETH value capture."
   }
 }
