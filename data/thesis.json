@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-11-21",
   "market": {
-    "price": 1650.58,
-    "change24h": -0.45,
-    "capturedAt": "2026-11-29T06:46:26Z",
-    "source": "CoinMarketCap November 29 morning paired quote from canonical research; stored fallback, not a live quote."
+    "price": 1674.19,
+    "change24h": 1.51,
+    "capturedAt": "2026-11-30T06:22:04Z",
+    "source": "CoinMarketCap November 30 morning paired quote from canonical research; stored fallback, not a live quote."
   },
   "targets": {
     "5000": {
@@ -305,6 +305,10 @@
         {
           "label": "DekaBank October19 issuer notice; accessible opening only",
           "url": "https://www.lifepr.de/inaktiv/dekabank-deutsche-girozentrale/dekabank-startet-krypto-angebot-fr-sparkassen-kundinnen-und-kunden/boxid/1076711"
+        },
+        {
+          "label": "Bit Digital: SEC Form 8-K, November 25, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea0313512-8k_bitdigital.htm"
         }
       ],
       "targets": {
@@ -314,7 +318,7 @@
           "weight": 18,
           "short": "Nine consecutive ETF outflow sessions weigh on demand.",
           "summary": "Corporate accumulation remains supportive, while public-fund demand has turned decisively negative.",
-          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure.",
+          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure. Bit Digital separately disclosed selling 29,825 ETH on November 15–23 to repay $50M of Galaxy principal; the filing documents one treasury’s deleveraging, not market-wide forced selling.",
           "why": "Persistent regulated-product demand creates marginal buy pressure and can help ETH reclaim its prior valuation range.",
           "greenTrigger": "Positive flows persist for 1–3 months and continue through ETH pullbacks.",
           "redTrigger": "A multi-week run of large ETF outflows or institutional de-risking."
@@ -325,7 +329,7 @@
           "weight": 16,
           "short": "Access expands, but multi-year ownership is unproven.",
           "summary": "The stretch thesis needs broad, persistent institutional ownership across funds, treasuries, banks, and wealth channels.",
-          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure.",
+          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure. Bit Digital separately disclosed selling 29,825 ETH on November 15–23 to repay $50M of Galaxy principal; the filing documents one treasury’s deleveraging, not market-wide forced selling.",
           "why": "$10K probably requires sustained ownership across ETFs, wealth platforms, pensions, corporate treasuries, and staking products—not just a strong quarter.",
           "greenTrigger": "ETF AUM compounds for years, staking-enabled products become standard, and major allocators publicly adopt ETH.",
           "redTrigger": "Flows prove cyclical, products stagnate, or BTC captures nearly all institutional crypto allocation."
