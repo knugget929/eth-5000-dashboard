@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-29T19:55:50Z",
-  "accessDate": "2026-11-29",
+  "researchedAt": "2026-11-30T06:22:04Z",
+  "accessDate": "2026-11-30",
   "market": {
-    "ethUsd": 1666.8,
-    "change24h": 1.38,
-    "marketCapUsd": 203787437019,
-    "volume24hUsd": 7246264471,
+    "ethUsd": 1674.19,
+    "change24h": 1.51,
+    "marketCapUsd": 204695950689,
+    "volume24hUsd": 9717600415,
     "sourceIds": [
-      "cmc-2026-11-29-evening"
+      "cmc-2026-11-30-morning"
     ],
-    "note": "CoinMarketCap paired ETH/USD quote and percent change, both from the same November 29 evening market source; not a session close."
+    "note": "Paired rolling ETH/USD market snapshot, not a session close."
   },
   "observations": [
     {
@@ -6715,6 +6715,18 @@
       ],
       "confirmed": true,
       "uncertainty": "A Q1 rollover was reported, not itemized in the broad ministerial statement. Actual output, oil price pass-through and implications for liquidity remain uncertain."
+    },
+    {
+      "id": "eth-bit-digital-galaxy-deleveraging-2026-11-30",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "Bit Digital disclosed a sale of 29,825 ETH to fund a $50M Galaxy principal repayment",
+      "summary": "The November 25 filing records sales between November 15 and 23 and says the issuer reduced outstanding Galaxy borrowings from $100M to $50M. This adds primary evidence that a leveraged corporate treasury can become a seller when repaying financing.",
+      "sourceIds": [
+        "sec-bitdigital-galaxy-2026-11-25"
+      ],
+      "confirmed": true,
+      "uncertainty": "Issuer-specific balance-sheet action, not proof of broad treasury selling, market-wide forced liquidations or a causal effect on ETH price."
     }
   ],
   "sources": {
@@ -9082,11 +9094,21 @@
       "label": "Reuters: November 29 OPEC+ meeting outcome",
       "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
       "accessedAt": "2026-11-29"
+    },
+    "cmc-2026-11-30-morning": {
+      "label": "CoinMarketCap paired ETH/USD snapshot",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-11-30"
+    },
+    "sec-bitdigital-galaxy-2026-11-25": {
+      "label": "Bit Digital Form 8-K: repayment of secured Galaxy financing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea0313512-8k_bitdigital.htm",
+      "accessedAt": "2026-11-30"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "ETH rose 1.38% in the paired rolling 24-hour snapshot, below the 5% threshold. The OPEC+ outcome is macro context, not a new ETH-specific driver. No major Ethereum or thesis-breaking event was substantiated."
+    "confirmedVsUncertain": "ETH rose 1.51% over the paired rolling 24-hour window. Bit Digital's dated filing is newly recorded as institutional-demand evidence, not a new system-wide event. The November 27 spot ETF session remains the latest completed session in the source."
   }
 }
