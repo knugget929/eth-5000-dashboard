@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-11-30T19:08:33Z",
-  "accessDate": "2026-11-30",
+  "researchedAt": "2026-12-01T06:53:57Z",
+  "accessDate": "2026-12-01",
   "market": {
-    "ethUsd": 1635.19,
-    "change24h": -1.21,
-    "marketCapUsd": 199927088365,
-    "volume24hUsd": 8865210013,
+    "ethUsd": 1697.11,
+    "change24h": 1.4,
+    "marketCapUsd": 207503455675,
+    "volume24hUsd": 11248611671,
     "sourceIds": [
-      "cmc-2026-11-30-evening"
+      "cmc-2026-12-01-morning"
     ],
-    "note": "Paired rolling spot-market snapshot, not a final session close."
+    "note": "Same-provider rolling 24-hour ETH/USD snapshot; not a daily close."
   },
   "observations": [
     {
@@ -6753,6 +6753,42 @@
       ],
       "confirmed": true,
       "uncertainty": "Rolling figures vary with timing and methodology; app fees do not all accrue to ETH holders."
+    },
+    {
+      "id": "eth-etf-2026-12-01-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "November 30 U.S. spot ETH ETFs: $130.7M net outflow, tenth consecutive outflow session",
+      "summary": "Farside's populated November 30 row shows $99.9M net out of ETHA and $23.4M out of ETHB. The streak totals about $723.4M since November 16, up from $592.7M through November 27. This confirms persistent pressure in listed funds, not system-wide investor selling.",
+      "sourceIds": [
+        "farside-2026-12-01-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider figures may be revised, and listed flows do not measure custody, direct holdings or all regulated demand."
+    },
+    {
+      "id": "bitmine-eth-holdings-2026-11-30",
+      "catalyst": "institutional",
+      "direction": "supportive",
+      "value": "Company-reported 6,093,204 ETH as of November 29, approximately 4.98% of ETH supply",
+      "summary": "The November 30 SEC exhibit records Bitmine's continued large treasury position. This issuer-specific demand contrasts with fund outflows and Bit Digital's previously recorded deleveraging.",
+      "sourceIds": [
+        "bitmine-sec-exhibit-2026-11-30"
+      ],
+      "confirmed": true,
+      "uncertainty": "Confirmed as a company disclosure, not an independent reserve audit. The stated share of supply depends on the denominator, and concentration makes demand sensitive to issuer financing and strategy."
+    },
+    {
+      "id": "bitmine-staked-eth-2026-11-30",
+      "catalyst": "staking",
+      "direction": "supportive",
+      "value": "5,227,037 ETH staked, approximately 85.8% of its disclosed ETH position",
+      "summary": "The same SEC exhibit reports the staked balance. It documents one large holder's use of staking but is not a new network-wide yield or evidence of changed protocol value capture.",
+      "sourceIds": [
+        "bitmine-sec-exhibit-2026-11-30"
+      ],
+      "confirmed": true,
+      "uncertainty": "Company-reported snapshot; staking returns and liquidity can vary."
     }
   ],
   "sources": {
@@ -9155,11 +9191,26 @@
       "label": "DefiLlama Ethereum chain activity snapshot",
       "url": "https://defillama.com/chain/ethereum?currency=USD",
       "accessedAt": "2026-11-30"
+    },
+    "cmc-2026-12-01-morning": {
+      "label": "CoinMarketCap paired ETH/USD rolling spot quote",
+      "url": "https://coinmarketcap.com/currencies/ethereum/",
+      "accessedAt": "2026-12-01"
+    },
+    "farside-2026-12-01-morning": {
+      "label": "Farside U.S. spot Ether ETF flows, completed November 30 row",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-01"
+    },
+    "bitmine-sec-exhibit-2026-11-30": {
+      "label": "Bitmine November 30 SEC exhibit, holdings and staking",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm",
+      "accessedAt": "2026-12-01"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "ETH fell 1.21% over the paired 24 hours. November 27 remains the latest completed U.S. spot ETF session available; November 30 is not final. U.S. regional surveys were mixed, and no new evidence establishes a change in structural debasement or durable ETH value capture."
+    "confirmedVsUncertain": "ETH was $1,697.11, up 1.40% over the paired rolling 24 hours. The finalized November 30 fund session deepens an existing outflow streak, while Bitmine's issuer-reported position adds offsetting single-holder evidence. Neither establishes a new broad demand regime, durable value capture, or a thesis-breaking change."
   }
 }
