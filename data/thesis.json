@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-11-21",
   "market": {
-    "price": 1674.19,
-    "change24h": 1.51,
-    "capturedAt": "2026-11-30T06:22:04Z",
-    "source": "CoinMarketCap November 30 morning paired quote from canonical research; stored fallback, not a live quote."
+    "price": 1697.11,
+    "change24h": 1.4,
+    "capturedAt": "2026-12-01T06:53:57Z",
+    "source": "CoinMarketCap December 1 morning paired quote from canonical research; stored fallback, not a live quote."
   },
   "targets": {
     "5000": {
@@ -309,6 +309,10 @@
         {
           "label": "Bit Digital: SEC Form 8-K, November 25, 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026123836/ea0313512-8k_bitdigital.htm"
+        },
+        {
+          "label": "Bitmine November 30 SEC exhibit: treasury and staking",
+          "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm"
         }
       ],
       "targets": {
@@ -316,9 +320,9 @@
           "status": "yellow",
           "score": 0.57,
           "weight": 18,
-          "short": "Nine consecutive ETF outflow sessions weigh on demand.",
+          "short": "Ten consecutive ETF outflow sessions weigh on demand.",
           "summary": "Corporate accumulation remains supportive, while public-fund demand has turned decisively negative.",
-          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure. Bit Digital separately disclosed selling 29,825 ETH on November 15–23 to repay $50M of Galaxy principal; the filing documents one treasury’s deleveraging, not market-wide forced selling.",
+          "evidence": "Farside's completed November 30 row shows $130.7M in U.S. spot ETH ETF net outflows, extending the ten-session streak to approximately $723.4M since November 16. Bitmine separately disclosed 6,093,204 ETH as of November 29; Bit Digital previously disclosed selling 29,825 ETH to repay $50M of Galaxy principal. These are issuer-specific capital decisions and fund flows, not a complete view of institutional ownership.",
           "why": "Persistent regulated-product demand creates marginal buy pressure and can help ETH reclaim its prior valuation range.",
           "greenTrigger": "Positive flows persist for 1–3 months and continue through ETH pullbacks.",
           "redTrigger": "A multi-week run of large ETF outflows or institutional de-risking."
@@ -329,7 +333,7 @@
           "weight": 16,
           "short": "Access expands, but multi-year ownership is unproven.",
           "summary": "The stretch thesis needs broad, persistent institutional ownership across funds, treasuries, banks, and wealth channels.",
-          "evidence": "Farside finalized November 27 U.S. spot ETH ETF net outflows at $69.4M, bringing the November 16–27 nine-session streak to $592.7M net out. This reinforces the existing public-fund demand headwind; ETF flows alone do not establish the trajectory of custody, corporate, or other institutional exposure. Bit Digital separately disclosed selling 29,825 ETH on November 15–23 to repay $50M of Galaxy principal; the filing documents one treasury’s deleveraging, not market-wide forced selling.",
+          "evidence": "Farside's completed November 30 row shows $130.7M in U.S. spot ETH ETF net outflows, extending the ten-session streak to approximately $723.4M since November 16. Bitmine separately disclosed 6,093,204 ETH as of November 29; Bit Digital previously disclosed selling 29,825 ETH to repay $50M of Galaxy principal. These are issuer-specific capital decisions and fund flows, not a complete view of institutional ownership. The long-horizon case still needs durable ownership across multiple channels.",
           "why": "$10K probably requires sustained ownership across ETFs, wealth platforms, pensions, corporate treasuries, and staking products—not just a strong quarter.",
           "greenTrigger": "ETF AUM compounds for years, staking-enabled products become standard, and major allocators publicly adopt ETH.",
           "redTrigger": "Flows prove cyclical, products stagnate, or BTC captures nearly all institutional crypto allocation."
@@ -557,6 +561,10 @@
         {
           "label": "Lido governance: MetaMask staking precautionary exits and vote update",
           "url": "https://research.lido.fi/t/security-disclosure-metamask-staking-precautionary-out-of-order-exits/11961"
+        },
+        {
+          "label": "Bitmine November 30 SEC exhibit: treasury and staking",
+          "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm"
         }
       ],
       "targets": {
@@ -566,7 +574,7 @@
           "weight": 8,
           "short": "Participation is supportive; counter freshness is unverified.",
           "summary": "Staking strengthens the case for ETH as productive digital capital.",
-          "evidence": "October 21 access again displays 43,948,738 ETH, 35% and 2.5% APR; measurement time is unverified and the page-update label is historical. A fresh access date is not a new measurement or guaranteed yield. Prior adoption evidence stays dated; retain $5K green.",
+          "evidence": "October 21 access again displays 43,948,738 ETH, 35% and 2.5% APR; measurement time is unverified and the page-update label is historical. A fresh access date is not a new measurement or guaranteed yield. Prior adoption evidence stays dated; retain $5K green. Bitmine’s November 30 SEC exhibit reports 5,227,037 ETH staked as of November 29 (about 85.8% of its disclosed ETH); this is one issuer’s position, not a network-level yield or proof of durable value capture.",
           "why": "Staking adds a native yield component and locks ETH into network security, reducing immediately liquid supply.",
           "greenTrigger": "Staking-enabled products gain share and regulatory treatment becomes clearer.",
           "redTrigger": "Risk-free yields stay far above staking yields or staking regulation deteriorates."
@@ -577,7 +585,7 @@
           "weight": 7,
           "short": "Durable productive-capital economics remain necessary.",
           "summary": "The stretch thesis benefits if ETH is widely understood as productive collateral with native yield.",
-          "evidence": "The unchanged counters do not establish new institutional participation, realized yield or improved operator risk. Yield competition and resilient collateral use remain hurdles for $10K; retain yellow rather than promote stale counters to confirmation.",
+          "evidence": "The unchanged counters do not establish new institutional participation, realized yield or improved operator risk. Yield competition and resilient collateral use remain hurdles for $10K; retain yellow rather than promote stale counters to confirmation. Bitmine’s November 30 SEC exhibit reports 5,227,037 ETH staked as of November 29 (about 85.8% of its disclosed ETH); this is one issuer’s position, not a network-level yield or proof of durable value capture.",
           "why": "Large-scale staking can reduce liquid float, deepen ETH’s monetary role, and make ownership economically distinct from non-yielding assets.",
           "greenTrigger": "Institutional staking becomes standard, participation grows safely, and ETH is widely used as collateral.",
           "redTrigger": "Staking centralizes excessively, yields compress without offsetting demand, or regulation limits access."
