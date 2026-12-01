@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-01T06:53:57Z",
+  "researchedAt": "2026-12-01T19:27:56Z",
   "accessDate": "2026-12-01",
   "market": {
-    "ethUsd": 1697.11,
-    "change24h": 1.4,
-    "marketCapUsd": 207503455675,
-    "volume24hUsd": 11248611671,
+    "ethUsd": 1686.98,
+    "change24h": 3.22,
+    "marketCapUsd": 206260000000,
+    "volume24hUsd": 12370000000,
     "sourceIds": [
-      "cmc-2026-12-01-morning"
+      "cmc-eth-2026-12-01-evening"
     ],
-    "note": "Same-provider rolling 24-hour ETH/USD snapshot; not a daily close."
+    "note": "CoinMarketCap ETH/USD converter quote stamped 18:42 UTC; rolling 24-hour change, not a daily close. Market capitalization and volume are rounded as displayed by the same source."
   },
   "observations": [
     {
@@ -6789,6 +6789,42 @@
       ],
       "confirmed": true,
       "uncertainty": "Company-reported snapshot; staking returns and liquidity can vary."
+    },
+    {
+      "id": "eth-macro-oil-2026-12-01-evening",
+      "catalyst": "macro",
+      "direction": "headwind",
+      "value": "Brent $94.28, up 4.25% at 17:27 UTC",
+      "summary": "Reuters reported Brent rose as traders weighed fresh shipping-attack reports in the Strait of Hormuz and indications of firmer oil demand. A sustained energy shock could complicate disinflation and risk-asset valuations; that is a conditional risk, not an established driver of Ether's move.",
+      "sourceIds": [
+        "reuters-crude-2026-12-01-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "The quoted futures level is a point-in-time observation. The scale and persistence of shipping disruption, effects on inflation and Fed policy, and the relationship to the ETH move are unconfirmed."
+    },
+    {
+      "id": "eth-value-capture-2026-12-01-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$72,118 chain revenue versus $7.1M app fees, rolling 24h",
+      "summary": "DefiLlama displayed $235,166 in Ethereum chain fees, $72,118 in chain revenue and $7.1 million in app fees, alongside $126.999 billion of stablecoin market capitalization. Both chain revenue and app fees exceeded the November 30 snapshot. Activity and application monetization do not pass through directly to ETH holders.",
+      "sourceIds": [
+        "defillama-ethereum-2026-12-01-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "These are rolling provider-defined categories, not like-for-like cash-flow or holder-income measures; one day does not establish a trend."
+    },
+    {
+      "id": "ef-glamsterdam-hoodi-2026-12-01",
+      "catalyst": "protocol",
+      "direction": "supportive",
+      "value": "Hoodi testnet activation scheduled December 15, 2026, 19:12:24 UTC; no mainnet date",
+      "summary": "The Ethereum Foundation rescheduled Glamsterdam for Hoodi, following October 6 Sepolia activation and an October postponement to investigate EIP-8037 contract interactions. Core developers chose to proceed without protocol changes and plan to raise the Hoodi gas limit to 200 million at activation. The upgrade tests L1 capacity improvements including changes to block production, validation and gas pricing.",
+      "sourceIds": [
+        "ef-glamsterdam-hoodi-2026-12-01"
+      ],
+      "confirmed": true,
+      "uncertainty": "The announcement confirms a testnet schedule, not a completed activation, mainnet date, realized throughput or direct ETH value capture."
     }
   ],
   "sources": {
@@ -9205,6 +9241,26 @@
     "bitmine-sec-exhibit-2026-11-30": {
       "label": "Bitmine November 30 SEC exhibit, holdings and staking",
       "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm",
+      "accessedAt": "2026-12-01"
+    },
+    "cmc-eth-2026-12-01-evening": {
+      "label": "CoinMarketCap paired ETH/USD converter snapshot",
+      "url": "https://coinmarketcap.com/currencies/ethereum/eth/usd/",
+      "accessedAt": "2026-12-01"
+    },
+    "reuters-crude-2026-12-01-evening": {
+      "label": "Reuters December 1 Brent and Strait of Hormuz shipping report",
+      "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/",
+      "accessedAt": "2026-12-01"
+    },
+    "defillama-ethereum-2026-12-01-evening": {
+      "label": "DefiLlama Ethereum rolling chain and application fee metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-01"
+    },
+    "ef-glamsterdam-hoodi-2026-12-01": {
+      "label": "Ethereum Foundation: Glamsterdam Hoodi testnet reschedule",
+      "url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule",
       "accessedAt": "2026-12-01"
     }
   },
