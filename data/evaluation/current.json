@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-11-30T14:23:37Z",
+  "evaluatedAt": "2026-12-01T14:12:53Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,8 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-12-01-morning",
+      "bitmine-eth-holdings-2026-11-30",
       "eth-bit-digital-galaxy-deleveraging-2026-11-30",
       "eth-etf-2026-11-28-morning",
       "eth-etf-2026-11-26-morning",
@@ -215,6 +217,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "bitmine-staked-eth-2026-11-30",
       "staking-review-2026-10-21-morning",
       "staking-review-2026-10-19-morning",
       "staking-display-2026-10-17-morning",
@@ -310,5 +313,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain the $5K end-2027 estimate at 52% (weighted signal 50). The November 30 canonical ETH fallback is $1,674.19, up 1.51% over a rolling 24 hours; it does not establish a market trend reversal. November 27 remains the latest completed ETF session in canonical research. Bit Digital’s sale of 29,825 ETH to reduce Galaxy principal by $50M adds an issuer-specific headwind to already weak fund demand, but does not establish broad treasury selling. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36): the sale is not evidence that long-term adoption has reversed, nor is the price bounce evidence of durable ETH value capture through settlement, collateral, or productive staking demand. No new Fed decision or structural debasement signal is established by this research. Catalyst scores and colors, probabilities, histories, and What Changed remain unchanged."
+  "decision": "Maintain the independently assessed $5K end-2027 estimate at 52% (weighted signal 50). The latest stored fallback is $1,697.11 (+1.40% rolling 24h), not breakout confirmation. November 30 spot ETH ETF outflows extended the existing streak to ten sessions ($723.4M aggregate), while Bitmine disclosed a continuing large ETH treasury; neither a flow reversal nor broad treasury deleveraging is established. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36). Bitmine's staking continues to show productive use by one issuer, but concentration is not proof of durable, broad ETH value capture via settlement, collateral, or staking demand. No new Fed decision or structural debasement evidence is established by the pinned research. Scores, colors, probabilities, histories and What Changed remain unchanged."
 }
