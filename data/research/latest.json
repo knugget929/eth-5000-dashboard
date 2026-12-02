@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-02T06:50:46Z",
+  "researchedAt": "2026-12-02T19:49:34Z",
   "accessDate": "2026-12-02",
   "market": {
-    "ethUsd": 1666.63,
-    "change24h": -1.6,
-    "marketCapUsd": 203780000000,
-    "volume24hUsd": 9780000000,
+    "ethUsd": 1675.61,
+    "change24h": -0.83,
+    "marketCapUsd": 204880000000,
+    "volume24hUsd": 8390000000,
     "sourceIds": [
-      "cmc-eth-2026-12-02-morning"
+      "cmc-eth-2026-12-02-evening"
     ],
-    "note": "CoinMarketCap paired ETH/USD quote timestamped 06:30 UTC; rolling 24-hour change, not a daily close. Market capitalization and volume are rounded as displayed."
+    "note": "CoinMarketCap paired ETH/USD quote at 19:36 UTC December 2, rolling 24h; market cap and volume rounded as displayed."
   },
   "observations": [
     {
@@ -6837,6 +6837,18 @@
       ],
       "confirmed": true,
       "uncertainty": "Fund totals can be revised, and one small net outflow does not establish a reversal of recent ETF demand or measure all institutional ETH activity."
+    },
+    {
+      "id": "ethv-sec-benchmark-2026-12-01",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "VanEck ETHV benchmark replaced OKX with Bybit effective November 30",
+      "summary": "VanEck Ethereum ETF’s December 1 SEC filing says its benchmark administrator replaced OKX with Bybit in the five-venue MarketVector Ethereum Benchmark Rate. It is a benchmark input change, not a change to underlying ETH holdings, fund flows or regulatory treatment.",
+      "sourceIds": [
+        "ethv-sec-benchmark-2026-12-01"
+      ],
+      "confirmed": true,
+      "uncertainty": "The filing does not quantify price tracking effects or establish a broader change in liquidity, venue concentration, or institutional demand."
     }
   ],
   "sources": {
@@ -9283,6 +9295,16 @@
     "farside-eth-2026-12-02-morning": {
       "label": "Farside U.S. spot Ether ETF flows, December 1 row",
       "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-02"
+    },
+    "cmc-eth-2026-12-02-evening": {
+      "label": "CoinMarketCap paired ETH/USD converter quote",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-02"
+    },
+    "ethv-sec-benchmark-2026-12-01": {
+      "label": "VanEck Ethereum ETF Form 8-K, December 1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1860788/000186078826000008/ethv-20261130.htm",
       "accessedAt": "2026-12-02"
     }
   },
