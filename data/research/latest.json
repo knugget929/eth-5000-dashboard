@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-01T19:27:56Z",
-  "accessDate": "2026-12-01",
+  "researchedAt": "2026-12-02T06:50:46Z",
+  "accessDate": "2026-12-02",
   "market": {
-    "ethUsd": 1686.98,
-    "change24h": 3.22,
-    "marketCapUsd": 206260000000,
-    "volume24hUsd": 12370000000,
+    "ethUsd": 1666.63,
+    "change24h": -1.6,
+    "marketCapUsd": 203780000000,
+    "volume24hUsd": 9780000000,
     "sourceIds": [
-      "cmc-eth-2026-12-01-evening"
+      "cmc-eth-2026-12-02-morning"
     ],
-    "note": "CoinMarketCap ETH/USD converter quote stamped 18:42 UTC; rolling 24-hour change, not a daily close. Market capitalization and volume are rounded as displayed by the same source."
+    "note": "CoinMarketCap paired ETH/USD quote timestamped 06:30 UTC; rolling 24-hour change, not a daily close. Market capitalization and volume are rounded as displayed."
   },
   "observations": [
     {
@@ -6825,6 +6825,18 @@
       ],
       "confirmed": true,
       "uncertainty": "The announcement confirms a testnet schedule, not a completed activation, mainnet date, realized throughput or direct ETH value capture."
+    },
+    {
+      "id": "eth-etf-2026-12-02-morning",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "December 1 U.S. spot ETH ETFs: $0.5M net outflow, versus $130.7M outflow on November 30",
+      "summary": "Farside reports $19.8 million out of BlackRock ETHA and $19.3 million into Fidelity FETH, with other fund entries shown as zero. Outflows narrowed sharply but the row was still negative; this is not a return to net inflows.",
+      "sourceIds": [
+        "farside-eth-2026-12-02-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fund totals can be revised, and one small net outflow does not establish a reversal of recent ETF demand or measure all institutional ETH activity."
     }
   ],
   "sources": {
@@ -9262,6 +9274,16 @@
       "label": "Ethereum Foundation: Glamsterdam Hoodi testnet reschedule",
       "url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule",
       "accessedAt": "2026-12-01"
+    },
+    "cmc-eth-2026-12-02-morning": {
+      "label": "CoinMarketCap ETH/USD converter, December 2, 06:30 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-02"
+    },
+    "farside-eth-2026-12-02-morning": {
+      "label": "Farside U.S. spot Ether ETF flows, December 1 row",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-02"
     }
   },
   "assessment": {
