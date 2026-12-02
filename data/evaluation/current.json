@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-01T14:12:53Z",
+  "evaluatedAt": "2026-12-02T14:24:22Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-12-02-morning",
       "eth-etf-2026-12-01-morning",
       "bitmine-eth-holdings-2026-11-30",
       "eth-bit-digital-galaxy-deleveraging-2026-11-30",
@@ -141,6 +142,8 @@
       "bitmine-eth-holdings-2026-09-20"
     ],
     "macro": [
+      "eth-macro-oil-2026-12-01-evening",
+      "eth-macro-2026-11-30-evening",
       "eth-macro-2026-11-27-morning",
       "eth-macro-2026-11-26-evening",
       "eth-macro-2026-11-26-morning",
@@ -232,6 +235,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "protocol": [
+      "ef-glamsterdam-hoodi-2026-12-01",
       "eth-hoodi-2026-11-27-evening",
       "eth-protocol-2026-11-25-morning",
       "eth-acde-249-2026-11-19-evening",
@@ -278,6 +282,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-01-evening",
       "eth-fees-2026-11-27-evening",
       "eth-value-capture-2026-11-27-morning",
       "eth-value-capture-2026-11-26-evening",
@@ -313,5 +318,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain the independently assessed $5K end-2027 estimate at 52% (weighted signal 50). The latest stored fallback is $1,697.11 (+1.40% rolling 24h), not breakout confirmation. November 30 spot ETH ETF outflows extended the existing streak to ten sessions ($723.4M aggregate), while Bitmine disclosed a continuing large ETH treasury; neither a flow reversal nor broad treasury deleveraging is established. Independently maintain the $10K end-2029 estimate at 24% (weighted signal 36). Bitmine's staking continues to show productive use by one issuer, but concentration is not proof of durable, broad ETH value capture via settlement, collateral, or staking demand. No new Fed decision or structural debasement evidence is established by the pinned research. Scores, colors, probabilities, histories and What Changed remain unchanged."
+  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the smaller December 1 ETF outflow and confirmed Hoodi testnet date are incremental progress, but there is no sustained fund-flow recovery, mainnet activation or breakout confirmation. The research fallback is $1,666.63, down 1.60% over its rolling 24-hour window. Independently maintain $10K by end-2029 at 24% (weighted signal 36): single-issuer staking and one day of network fees do not establish broad ETH-specific settlement, collateral or ownership demand. The latest oil and yield evidence belongs to the cyclical liquidity assessment, not the structural debasement thesis. No catalyst status or score, probability, history or What Changed entry was altered."
 }
