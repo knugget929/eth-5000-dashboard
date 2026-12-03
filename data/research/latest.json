@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-03T06:20:52Z",
+  "researchedAt": "2026-12-03T19:08:58Z",
   "accessDate": "2026-12-03",
   "market": {
-    "ethUsd": 1591.47,
-    "change24h": -4.41,
-    "marketCapUsd": 194600000000,
-    "volume24hUsd": 9320000000,
+    "ethUsd": 1578.57,
+    "change24h": -5.32,
+    "marketCapUsd": 193020000000,
+    "volume24hUsd": 27660000000,
     "sourceIds": [
-      "cmc-eth-2026-12-03-morning"
+      "cmc-eth-2026-12-03-evening"
     ],
-    "note": "CoinMarketCap paired ETH/USD converter quote at 05:52 UTC December 3, rolling 24 hours, not a daily close; market cap and volume rounded as displayed."
+    "note": "CoinMarketCap Ethereum/USD converter quote at 18:25 UTC on December 3, 2026; rolling 24-hour interval, not a daily close. Market cap and volume rounded as displayed."
   },
   "observations": [
     {
@@ -6861,6 +6861,30 @@
       ],
       "confirmed": true,
       "uncertainty": "The figures can be revised; they are flows for listed products, not a full measure of institutional ETH demand or a causal attribution for the price move."
+    },
+    {
+      "id": "eth-market-2026-12-03-evening",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "$1,578.57, down 5.32% rolling 24h at 18:25 UTC on December 3",
+      "summary": "CoinMarketCap's timestamped ETH/USD quote crossed the existing 5% rolling-move alert threshold. Market cap was approximately $193.02B and rolling 24-hour volume $27.66B in the same snapshot.",
+      "sourceIds": [
+        "cmc-eth-2026-12-03-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "A point-in-time aggregate quote, not a daily close or proof of the cause of the decline. Venue observations and rolling windows can differ."
+    },
+    {
+      "id": "eth-value-capture-2026-12-03-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$1.01M chain revenue versus $9.17M application fees, rolling 24h",
+      "summary": "DefiLlama separately showed $1.31M in Ethereum chain fees, $127.482B in stablecoin market cap and $3.164B in DEX volume. Higher chain revenue than the December 1 point-in-time snapshot is a narrow observation and does not establish lasting holder economics.",
+      "sourceIds": [
+        "defillama-ethereum-2026-12-03-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider categories are not interchangeable with cash flow or holder income. Rolling fees are volatile and the chart does not establish the cause or persistence of the increase."
     }
   ],
   "sources": {
@@ -9328,11 +9352,23 @@
       "label": "Farside U.S. spot ETH ETF flows, December 2 completed row",
       "url": "https://farside.co.uk/eth/",
       "accessedAt": "2026-12-03"
+    },
+    "cmc-eth-2026-12-03-evening": {
+      "label": "CoinMarketCap paired ETH/USD quote at 18:25 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-03"
+    },
+    "defillama-ethereum-2026-12-03-evening": {
+      "label": "DefiLlama Ethereum rolling on-chain and application metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-03"
     }
   },
   "assessment": {
-    "alertTriggered": false,
-    "reasons": [],
-    "confirmedVsUncertain": "The timestamped CoinMarketCap quote was $1,591.47, down 4.41% over 24 hours, below the 5% threshold. Farside’s December 2 row shows a further net outflow. The data do not establish a broader run on stablecoins, a new protocol event or a thesis-breaking change."
+    "alertTriggered": true,
+    "reasons": [
+      "ETH declined at least 5% over a verified rolling 24-hour interval."
+    ],
+    "confirmedVsUncertain": "CoinMarketCap showed $1,578.57 and -5.32% over rolling 24 hours at 18:25 UTC. Farside's latest populated U.S. spot ETH ETF row is December 2, -$8.2M; the December 3 issuer rows are unreported, not zero flows. Neither the price move nor the one-day on-chain activity reading establishes a cause, a durable thesis change, or a new mainnet event."
   }
 }
