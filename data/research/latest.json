@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-02T19:49:34Z",
-  "accessDate": "2026-12-02",
+  "researchedAt": "2026-12-03T06:20:52Z",
+  "accessDate": "2026-12-03",
   "market": {
-    "ethUsd": 1675.61,
-    "change24h": -0.83,
-    "marketCapUsd": 204880000000,
-    "volume24hUsd": 8390000000,
+    "ethUsd": 1591.47,
+    "change24h": -4.41,
+    "marketCapUsd": 194600000000,
+    "volume24hUsd": 9320000000,
     "sourceIds": [
-      "cmc-eth-2026-12-02-evening"
+      "cmc-eth-2026-12-03-morning"
     ],
-    "note": "CoinMarketCap paired ETH/USD quote at 19:36 UTC December 2, rolling 24h; market cap and volume rounded as displayed."
+    "note": "CoinMarketCap paired ETH/USD converter quote at 05:52 UTC December 3, rolling 24 hours, not a daily close; market cap and volume rounded as displayed."
   },
   "observations": [
     {
@@ -6849,6 +6849,18 @@
       ],
       "confirmed": true,
       "uncertainty": "The filing does not quantify price tracking effects or establish a broader change in liquidity, venue concentration, or institutional demand."
+    },
+    {
+      "id": "eth-etf-2026-12-03-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "December 2 U.S. spot ETH ETFs: $8.2M net outflow, following $0.5M outflow December 1",
+      "summary": "Farside shows $13.6M into ETHA, $13.8M out of ETHB and $8.0M out of Grayscale ETH for December 2. Net redemptions continued but remained far smaller than November 30’s $130.7M.",
+      "sourceIds": [
+        "farside-eth-2026-12-03-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "The figures can be revised; they are flows for listed products, not a full measure of institutional ETH demand or a causal attribution for the price move."
     }
   ],
   "sources": {
@@ -9306,11 +9318,21 @@
       "label": "VanEck Ethereum ETF Form 8-K, December 1",
       "url": "https://www.sec.gov/Archives/edgar/data/1860788/000186078826000008/ethv-20261130.htm",
       "accessedAt": "2026-12-02"
+    },
+    "cmc-eth-2026-12-03-morning": {
+      "label": "CoinMarketCap December 3 paired ETH/USD quote",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-03"
+    },
+    "farside-eth-2026-12-03-morning": {
+      "label": "Farside U.S. spot ETH ETF flows, December 2 completed row",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-03"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "ETH was $1,697.11, up 1.40% over the paired rolling 24 hours. The finalized November 30 fund session deepens an existing outflow streak, while Bitmine's issuer-reported position adds offsetting single-holder evidence. Neither establishes a new broad demand regime, durable value capture, or a thesis-breaking change."
+    "confirmedVsUncertain": "The timestamped CoinMarketCap quote was $1,591.47, down 4.41% over 24 hours, below the 5% threshold. Farside’s December 2 row shows a further net outflow. The data do not establish a broader run on stablecoins, a new protocol event or a thesis-breaking change."
   }
 }
