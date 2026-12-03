@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-02T14:24:22Z",
+  "evaluatedAt": "2026-12-03T14:37:17Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-12-03-morning",
       "eth-etf-2026-12-02-morning",
       "eth-etf-2026-12-01-morning",
       "bitmine-eth-holdings-2026-11-30",
@@ -318,5 +319,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the smaller December 1 ETF outflow and confirmed Hoodi testnet date are incremental progress, but there is no sustained fund-flow recovery, mainnet activation or breakout confirmation. The research fallback is $1,666.63, down 1.60% over its rolling 24-hour window. Independently maintain $10K by end-2029 at 24% (weighted signal 36): single-issuer staking and one day of network fees do not establish broad ETH-specific settlement, collateral or ownership demand. The latest oil and yield evidence belongs to the cyclical liquidity assessment, not the structural debasement thesis. No catalyst status or score, probability, history or What Changed entry was altered."
+  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the December 2 $8.2M net ETF outflow followed a $0.5M outflow on December 1 but was much smaller than November 30's $130.7M. Fund demand has not recovered, and the stored $1,591.47 quote (-4.41% over rolling 24 hours) reinforces the already red market assessment. Hoodi is scheduled, not activated or evidence of a successful mainnet upgrade. Independently maintain $10K by end-2029 at 24% (weighted signal 36): mixed corporate treasury and staking signals, fund redemptions, and a benchmark component change do not establish durable ETH-specific demand, collateral use, or economic value capture. The oil/rate backdrop informs cyclical Fed/liquidity, not structural debasement. No catalyst status, score, probability, history or What Changed entry changed."
 }
