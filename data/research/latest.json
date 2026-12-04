@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-03T19:08:58Z",
-  "accessDate": "2026-12-03",
+  "researchedAt": "2026-12-04T06:09:39Z",
+  "accessDate": "2026-12-04",
   "market": {
-    "ethUsd": 1578.57,
-    "change24h": -5.32,
-    "marketCapUsd": 193020000000,
-    "volume24hUsd": 27660000000,
+    "ethUsd": 1565.88,
+    "change24h": -3.21,
+    "marketCapUsd": 191470000000,
+    "volume24hUsd": 35120000000,
     "sourceIds": [
-      "cmc-eth-2026-12-03-evening"
+      "cmc-eth-2026-12-04-morning"
     ],
-    "note": "CoinMarketCap Ethereum/USD converter quote at 18:25 UTC on December 3, 2026; rolling 24-hour interval, not a daily close. Market cap and volume rounded as displayed."
+    "note": "CoinMarketCap ETH/USD converter quote, 05:39 UTC on December 4, 2026; rolling 24-hour move, not a daily close. Capitalization and volume are the rounded figures shown on the same page."
   },
   "observations": [
     {
@@ -6885,6 +6885,30 @@
       ],
       "confirmed": true,
       "uncertainty": "Provider categories are not interchangeable with cash flow or holder income. Rolling fees are volatile and the chart does not establish the cause or persistence of the increase."
+    },
+    {
+      "id": "eth-etf-2026-12-04-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "December 3 U.S. spot ETH ETF net outflow $155.3M, versus $8.2M December 2",
+      "summary": "Farside's December 3 row reports $155.3M net out, with the largest outflow $101.2M. This is a renewed increase in fund redemptions after two smaller negative sessions.",
+      "sourceIds": [
+        "farside-eth-2026-12-04-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "One issuer cell was still unreported; the aggregate may be revised and does not measure all institutional demand or prove the cause of the selloff."
+    },
+    {
+      "id": "eth-value-capture-2026-12-04-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$1.22M Ethereum chain revenue vs $24.02M application fees, rolling 24h",
+      "summary": "DefiLlama reported $1.53M chain fees, $34.59B DeFi TVL, $127.598B in stablecoins and $3.873B in DEX volume on its December 4 reading. Application fees remain distinct from chain revenue.",
+      "sourceIds": [
+        "defillama-ethereum-2026-12-04-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "The categories are provider-defined and not equivalent to cash flow paid to token holders. A volatile rolling window does not establish sustained ETH-specific value capture."
     }
   ],
   "sources": {
@@ -9362,13 +9386,26 @@
       "label": "DefiLlama Ethereum rolling on-chain and application metrics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-03"
+    },
+    "cmc-eth-2026-12-04-morning": {
+      "label": "CoinMarketCap ETH/USD paired quote at 05:39 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-04"
+    },
+    "farside-eth-2026-12-04-morning": {
+      "label": "Farside U.S. spot ETH ETF flow table, December 3 reported figures",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-04"
+    },
+    "defillama-ethereum-2026-12-04-morning": {
+      "label": "DefiLlama Ethereum rolling market and network economics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-04"
     }
   },
   "assessment": {
-    "alertTriggered": true,
-    "reasons": [
-      "ETH declined at least 5% over a verified rolling 24-hour interval."
-    ],
-    "confirmedVsUncertain": "CoinMarketCap showed $1,578.57 and -5.32% over rolling 24 hours at 18:25 UTC. Farside's latest populated U.S. spot ETH ETF row is December 2, -$8.2M; the December 3 issuer rows are unreported, not zero flows. Neither the price move nor the one-day on-chain activity reading establishes a cause, a durable thesis change, or a new mainnet event."
+    "alertTriggered": false,
+    "reasons": [],
+    "confirmedVsUncertain": "The newly verified CoinMarketCap quote was $1,565.88, down 3.21% over rolling 24 hours at 05:39 UTC, below the current 5% threshold. Farside posted larger December 3 net ETF redemptions, with one issuer row unreported. No verified major new Ethereum protocol or thesis-breaking development was found; broader market weakness is not evidence of a chain compromise or fund-flow causation."
   }
 }
