@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-04T06:09:39Z",
+  "researchedAt": "2026-12-04T19:22:09Z",
   "accessDate": "2026-12-04",
   "market": {
-    "ethUsd": 1565.88,
-    "change24h": -3.21,
-    "marketCapUsd": 191470000000,
-    "volume24hUsd": 35120000000,
+    "ethUsd": 1546.14,
+    "change24h": -1.95,
+    "marketCapUsd": 189060000000,
+    "volume24hUsd": 21820000000,
     "sourceIds": [
-      "cmc-eth-2026-12-04-morning"
+      "cmc-eth-2026-12-04-evening"
     ],
-    "note": "CoinMarketCap ETH/USD converter quote, 05:39 UTC on December 4, 2026; rolling 24-hour move, not a daily close. Capitalization and volume are the rounded figures shown on the same page."
+    "note": "CoinMarketCap ETH/USD converter at 18:48 UTC on December 4, 2026. Rolling change and volume are not a closing print. The same snapshot showed a 7-day move of −7.22%."
   },
   "observations": [
     {
@@ -6909,6 +6909,30 @@
       ],
       "confirmed": true,
       "uncertainty": "The categories are provider-defined and not equivalent to cash flow paid to token holders. A volatile rolling window does not establish sustained ETH-specific value capture."
+    },
+    {
+      "id": "eth-market-2026-12-04-evening",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "$1,546.14 / −1.95% rolling 24h / −7.22% 7d",
+      "summary": "CoinMarketCap's 18:48 UTC quote showed ETH lower on both the rolling day and week. The daily move did not meet the 5% alert gate; the weekly change is a separate window.",
+      "sourceIds": [
+        "cmc-eth-2026-12-04-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Aggregates and rolling windows can produce different returns from venue or session-close quotes; this does not attribute causality."
+    },
+    {
+      "id": "eth-etf-streak-2026-12-04-evening",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "13 consecutive published negative U.S. spot ETH ETF sessions through December 3",
+      "summary": "Farside's November 16–December 3 figures indicate thirteen consecutive negative net-flow sessions. December 3 was already recorded; the additional context is the streak, not a separate redemption. The December 4 issuer row remained unpopulated at the time checked.",
+      "sourceIds": [
+        "farside-eth-streak-2026-12-04"
+      ],
+      "confirmed": true,
+      "uncertainty": "One December 3 issuer cell was blank. The December 4 placeholder total was not a confirmed zero, and spot ETF redemptions are not all institutional demand."
     }
   ],
   "sources": {
@@ -9401,11 +9425,21 @@
       "label": "DefiLlama Ethereum rolling market and network economics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-04"
+    },
+    "cmc-eth-2026-12-04-evening": {
+      "label": "CoinMarketCap ETH/USD quote at 18:48 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-04"
+    },
+    "farside-eth-streak-2026-12-04": {
+      "label": "Farside December 4 flow table, November 16–December 3 rows",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-04"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [],
-    "confirmedVsUncertain": "The newly verified CoinMarketCap quote was $1,565.88, down 3.21% over rolling 24 hours at 05:39 UTC, below the current 5% threshold. Farside posted larger December 3 net ETF redemptions, with one issuer row unreported. No verified major new Ethereum protocol or thesis-breaking development was found; broader market weakness is not evidence of a chain compromise or fund-flow causation."
+    "confirmedVsUncertain": "The latest timestamped aggregate quote was $1,546.14 (−1.95% rolling 24h at 18:48 UTC), below the alert gate. The reported ETF streak is continuing weakness, not a newly verified structural break. No new major protocol or thesis-breaking event was corroborated."
   }
 }
