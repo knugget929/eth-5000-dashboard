@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-03T14:37:17Z",
+  "evaluatedAt": "2026-12-04T14:16:17Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-12-04-morning",
       "eth-etf-2026-12-03-morning",
       "eth-etf-2026-12-02-morning",
       "eth-etf-2026-12-01-morning",
@@ -254,6 +255,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-03-evening",
       "eth-exchange-recovery-2026-11-27-evening",
       "eth-market-2026-11-26-morning",
       "eth-market-2026-11-25-morning",
@@ -283,6 +285,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-04-morning",
       "eth-value-capture-2026-12-01-evening",
       "eth-fees-2026-11-27-evening",
       "eth-value-capture-2026-11-27-morning",
@@ -319,5 +322,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the December 2 $8.2M net ETF outflow followed a $0.5M outflow on December 1 but was much smaller than November 30's $130.7M. Fund demand has not recovered, and the stored $1,591.47 quote (-4.41% over rolling 24 hours) reinforces the already red market assessment. Hoodi is scheduled, not activated or evidence of a successful mainnet upgrade. Independently maintain $10K by end-2029 at 24% (weighted signal 36): mixed corporate treasury and staking signals, fund redemptions, and a benchmark component change do not establish durable ETH-specific demand, collateral use, or economic value capture. The oil/rate backdrop informs cyclical Fed/liquidity, not structural debasement. No catalyst status, score, probability, history or What Changed entry changed."
+  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the December 3 $155.3M reported ETF outflow is a renewed institutional headwind after two smaller negative sessions, not a new sustained regime by itself. Market remains red after the December 3 rolling selloff and the December 4 $1,565.88 fallback (-3.21% rolling 24h at 05:39 UTC). The announced Hoodi testnet schedule is not mainnet execution. Independently maintain $10K by end-2029 at 24% (weighted signal 36): a single rolling increase in chain revenue and larger application fees do not show durable ETH monetary, collateral or holder value capture; that catalyst stays red. Keep cyclical Fed/liquidity separate from structural debasement. No score, catalyst color, probability, dated history or What Changed entry changed."
 }
