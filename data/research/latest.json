@@ -1,17 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-05T06:19:31Z",
+  "researchedAt": "2026-12-05T19:27:04Z",
   "accessDate": "2026-12-05",
   "market": {
-    "ethUsd": 1403.45,
-    "change24h": -10.44,
-    "marketCapUsd": 171610000000,
-    "volume24hUsd": 36010000000,
+    "ethUsd": 1326.34,
+    "change24h": -13.86,
+    "marketCapUsd": 162180000000,
+    "volume24hUsd": 45750000000,
     "sourceIds": [
-      "cmc-eth-2026-12-05-morning",
-      "coinbase-eth-2026-12-05-morning"
+      "cmc-eth-2026-12-05-evening"
     ],
-    "note": "CoinMarketCap ETH/USD aggregate at 05:47 UTC on December 5; capitalization and volume are from the same snapshot. Coinbase separately showed $1,401.44 and about −11% in a separate window."
+    "note": "CoinMarketCap 18:56 UTC paired aggregate, December 5. Rolling movement is not an exchange close; earlier intraday snapshots were lower."
   },
   "observations": [
     {
@@ -6985,6 +6984,31 @@
       ],
       "confirmed": true,
       "uncertainty": "An isolated rolling-window spike cannot establish durable fee capture or causation."
+    },
+    {
+      "id": "eth-market-2026-12-05-evening",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,326.34 / −13.86% rolling 24h at 18:56 UTC",
+      "summary": "The aggregate quote recovered modestly from the December 5 13:55 UTC USD 1,296.20 snapshot but remained at a double-digit rolling loss. Reuters independently reported broad weakness, with bitcoin down 13.8% at its earlier December 5 check.",
+      "confirmed": true,
+      "sourceIds": [
+        "cmc-eth-2026-12-05-evening",
+        "reuters-btc-2026-12-05-evening"
+      ],
+      "uncertainty": "Different times and rolling bases prevent direct comparison of the percentage moves. The move does not confirm a new crypto incident, technical compromise or durable rebound."
+    },
+    {
+      "id": "eth-value-capture-2026-12-05-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 4.50M chain revenue and USD 32.63M app fees over 24h",
+      "summary": "DefiLlama's evening Ethereum snapshot displayed USD 5.05M chain fees, USD 4.50M chain revenue and USD 32.63M app fees. The higher chain revenue than the morning reading is an intraday change in a rolling series, not proof of durable holder value capture.",
+      "sourceIds": [
+        "defillama-eth-2026-12-05-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Reported metrics are provider-defined and do not equate to distributable user or holder cash flow."
     }
   ],
   "sources": {
@@ -9522,13 +9546,28 @@
       "label": "DefiLlama Ethereum rolling chain revenue and app fees",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-05"
+    },
+    "cmc-eth-2026-12-05-evening": {
+      "label": "CoinMarketCap 18:56 UTC ETH/USD paired snapshot",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-05"
+    },
+    "defillama-eth-2026-12-05-evening": {
+      "label": "DefiLlama Ethereum rolling chain and app metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-05"
+    },
+    "reuters-btc-2026-12-05-evening": {
+      "label": "Reuters December 5 Bitcoin market dispatch",
+      "url": "https://www.streetinsider.com/Reuters/Bitcoin%2Bdown%2B13.8%25%2Bat%2B%2441%2C399/27440960.html",
+      "accessedAt": "2026-12-05"
     }
   },
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "ETH fell 10.44% over rolling 24 hours in the 05:47 UTC CoinMarketCap snapshot, exceeding the 5% alert threshold."
+      "The current CoinMarketCap rolling daily loss of 13.86% exceeds the 5% threshold; this is a continuation of the selloff already reported during the day."
     ],
-    "confirmedVsUncertain": "CoinMarketCap and Coinbase independently support a double-digit rolling decline, and Farside reports $70.0M in December 4 net redemptions. Industry reporting describes broader crypto selling and liquidations; neither a demonstrated practical cryptographic break nor a single cause of the selloff is established. Protocol response plans are not activation receipts."
+    "confirmedVsUncertain": "The timestamped snapshot confirms continued weakness despite a partial rebound from the afternoon reading. Farside's latest posted December 4 ETF flow remains unchanged and no new completed U.S. session occurred. The precise cause, durable recovery and a new or practical protocol compromise were not established."
   }
 }
