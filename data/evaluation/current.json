@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-04T14:16:17Z",
+  "evaluatedAt": "2026-12-05T14:24:33Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
-      "probability": 52,
+      "probability": 50,
       "trend": "down",
-      "weightedSignal": 50
+      "weightedSignal": 49
     },
     "10000": {
-      "probability": 24,
+      "probability": 22,
       "trend": "down",
-      "weightedSignal": 36
+      "weightedSignal": 35
     }
   },
   "catalysts": {
     "institutional": {
       "5000": {
         "status": "yellow",
-        "score": 0.57
+        "score": 0.53
       },
       "10000": {
-        "status": "yellow",
-        "score": 0.4
+        "status": "red",
+        "score": 0.36
       }
     },
     "macro": {
@@ -78,11 +78,11 @@
     "market": {
       "5000": {
         "status": "red",
-        "score": 0.16
+        "score": 0.12
       },
       "10000": {
         "status": "red",
-        "score": 0.07
+        "score": 0.05
       }
     },
     "value-capture": {
@@ -108,6 +108,8 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-2026-12-05-morning",
+      "eth-etf-streak-2026-12-04-evening",
       "eth-etf-2026-12-04-morning",
       "eth-etf-2026-12-03-morning",
       "eth-etf-2026-12-02-morning",
@@ -237,6 +239,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "protocol": [
+      "eth-protocol-2026-12-05-morning",
       "ef-glamsterdam-hoodi-2026-12-01",
       "eth-hoodi-2026-11-27-evening",
       "eth-protocol-2026-11-25-morning",
@@ -255,6 +258,8 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-05-morning",
+      "eth-market-2026-12-04-evening",
       "eth-market-2026-12-03-evening",
       "eth-exchange-recovery-2026-11-27-evening",
       "eth-market-2026-11-26-morning",
@@ -285,6 +290,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-05-morning",
       "eth-value-capture-2026-12-04-morning",
       "eth-value-capture-2026-12-01-evening",
       "eth-fees-2026-11-27-evening",
@@ -322,5 +328,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K by end-2027 at 52% (weighted signal 50): the December 3 $155.3M reported ETF outflow is a renewed institutional headwind after two smaller negative sessions, not a new sustained regime by itself. Market remains red after the December 3 rolling selloff and the December 4 $1,565.88 fallback (-3.21% rolling 24h at 05:39 UTC). The announced Hoodi testnet schedule is not mainnet execution. Independently maintain $10K by end-2029 at 24% (weighted signal 36): a single rolling increase in chain revenue and larger application fees do not show durable ETH monetary, collateral or holder value capture; that catalyst stays red. Keep cyclical Fed/liquidity separate from structural debasement. No score, catalyst color, probability, dated history or What Changed entry changed."
+  "decision": "Lower $5K by end-2027 from 52% to 50% (weighted signal 49): Fourteen straight reported ETF outflow sessions and a double-digit selloff make a durable recovery harder to establish. Staking and tokenization remain constructive, so the reduction is measured. Independently lower $10K by end-2029 from 24% to 22% (weighted signal 35): Persistent fund redemptions move institutional demand from yellow to red for this higher hurdle. A one-day chain revenue increase is not durable ETH value capture and does not support the stretch case. These are subjective target-touch estimates. Fed/liquidity is cyclical and separate from structural debasement. No major verified protocol failure; the dashboard fallback uses the pinned morning research."
 }
