@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-04T19:22:09Z",
-  "accessDate": "2026-12-04",
+  "researchedAt": "2026-12-05T06:19:31Z",
+  "accessDate": "2026-12-05",
   "market": {
-    "ethUsd": 1546.14,
-    "change24h": -1.95,
-    "marketCapUsd": 189060000000,
-    "volume24hUsd": 21820000000,
+    "ethUsd": 1403.45,
+    "change24h": -10.44,
+    "marketCapUsd": 171610000000,
+    "volume24hUsd": 36010000000,
     "sourceIds": [
-      "cmc-eth-2026-12-04-evening"
+      "cmc-eth-2026-12-05-morning",
+      "coinbase-eth-2026-12-05-morning"
     ],
-    "note": "CoinMarketCap ETH/USD converter at 18:48 UTC on December 4, 2026. Rolling change and volume are not a closing print. The same snapshot showed a 7-day move of −7.22%."
+    "note": "CoinMarketCap ETH/USD aggregate at 05:47 UTC on December 5; capitalization and volume are from the same snapshot. Coinbase separately showed $1,401.44 and about −11% in a separate window."
   },
   "observations": [
     {
@@ -6933,6 +6934,57 @@
       ],
       "confirmed": true,
       "uncertainty": "One December 3 issuer cell was blank. The December 4 placeholder total was not a confirmed zero, and spot ETF redemptions are not all institutional demand."
+    },
+    {
+      "id": "eth-market-2026-12-05-morning",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "$1,403.45 / −10.44% rolling 24h",
+      "summary": "ETH crossed the 5% alert threshold after an overnight broad crypto decline. Coinbase independently showed about −11%; The Defiant reported elevated forced liquidations across crypto markets.",
+      "sourceIds": [
+        "cmc-eth-2026-12-05-morning",
+        "coinbase-eth-2026-12-05-morning",
+        "marketstream-eth-2026-12-05-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Different venues and time cutoffs produce different returns. Liquidations can amplify selling but do not identify its original trigger; no evidence of a chain failure was established."
+    },
+    {
+      "id": "eth-etf-2026-12-05-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "December 4 −$70.0M U.S. spot ETH ETF net flows",
+      "summary": "Farside reported $63.7M out of ETHA and $6.3M out of ETHB, extending the published outflow streak to a fourteenth session on December 4. The December 4 entry had all issuer values populated when checked.",
+      "sourceIds": [
+        "farside-eth-2026-12-05-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "ETF data can be revised and do not cover all institutional flows. The outflows do not establish the cause of the price move."
+    },
+    {
+      "id": "eth-protocol-2026-12-05-morning",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Hegotá scope and security response remain under discussion",
+      "summary": "December 3 execution-layer call notes described work to prioritize cryptographic resilience and a possible Hegotá scope change. The Foundation has published an engineering plan, not an activated protocol change.",
+      "sourceIds": [
+        "protocol-eth-2026-12-05-morning",
+        "strategy-eth-2026-12-05-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Proposals, candidate dates and unconfirmed claims about cryptographic advances are not evidence that Ethereum signatures were practically broken. No final Hegotá scope decision was established."
+    },
+    {
+      "id": "eth-value-capture-2026-12-05-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$3.21M chain revenue versus $32.65M application fees over 24h",
+      "summary": "On the December 5 reading, DefiLlama separated $3.60M of Ethereum chain fees and $3.21M of chain revenue from $32.65M of app fees. The elevated daily readings remain distinct categories and do not equal ETH holder cash flow.",
+      "sourceIds": [
+        "defillama-eth-2026-12-05-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "An isolated rolling-window spike cannot establish durable fee capture or causation."
     }
   ],
   "sources": {
@@ -9435,11 +9487,48 @@
       "label": "Farside December 4 flow table, November 16–December 3 rows",
       "url": "https://farside.co.uk/eth/",
       "accessedAt": "2026-12-04"
+    },
+    "cmc-eth-2026-12-05-morning": {
+      "label": "CoinMarketCap ETH/USD aggregate snapshot at 05:47 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-05"
+    },
+    "coinbase-eth-2026-12-05-morning": {
+      "label": "Coinbase ETH price cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-05"
+    },
+    "farside-eth-2026-12-05-morning": {
+      "label": "Farside U.S. spot ETH ETF flows, December 4 completed session",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-05"
+    },
+    "marketstream-eth-2026-12-05-morning": {
+      "label": "The Defiant overnight broad crypto selloff and third-party liquidation data",
+      "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+      "accessedAt": "2026-12-05"
+    },
+    "protocol-eth-2026-12-05-morning": {
+      "label": "Ethereum Core Developers execution call, December 3, 2026",
+      "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-250-december-3-2026/30463/2",
+      "accessedAt": "2026-12-05"
+    },
+    "strategy-eth-2026-12-05-morning": {
+      "label": "Ethereum Foundation engineering roadmap for future cryptographic threats",
+      "url": "https://blog.ethereum.org/2026/11/23/pqai-0",
+      "accessedAt": "2026-12-05"
+    },
+    "defillama-eth-2026-12-05-morning": {
+      "label": "DefiLlama Ethereum rolling chain revenue and app fees",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-05"
     }
   },
   "assessment": {
-    "alertTriggered": false,
-    "reasons": [],
-    "confirmedVsUncertain": "The latest timestamped aggregate quote was $1,546.14 (−1.95% rolling 24h at 18:48 UTC), below the alert gate. The reported ETF streak is continuing weakness, not a newly verified structural break. No new major protocol or thesis-breaking event was corroborated."
+    "alertTriggered": true,
+    "reasons": [
+      "ETH fell 10.44% over rolling 24 hours in the 05:47 UTC CoinMarketCap snapshot, exceeding the 5% alert threshold."
+    ],
+    "confirmedVsUncertain": "CoinMarketCap and Coinbase independently support a double-digit rolling decline, and Farside reports $70.0M in December 4 net redemptions. Industry reporting describes broader crypto selling and liquidations; neither a demonstrated practical cryptographic break nor a single cause of the selloff is established. Protocol response plans are not activation receipts."
   }
 }
