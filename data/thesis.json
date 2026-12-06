@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1403.45,
-    "change24h": -10.44,
-    "capturedAt": "2026-12-05T05:47:00Z",
-    "source": "CoinMarketCap December 5 ETH/USD paired quote in canonical research; stored fallback, not live."
+    "price": 1387.76,
+    "change24h": -0.65,
+    "capturedAt": "2026-12-06T05:59:00Z",
+    "source": "CoinMarketCap December 6 ETH/USD paired quote in canonical research; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -125,7 +125,7 @@
           "url": "https://farside.co.uk/eth/"
         },
         {
-          "label": "CoinMarketCap ETH/USD aggregate snapshot at 05:47 UTC",
+          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -139,8 +139,8 @@
       ],
       "path": [
         {
-          "label": "$1.40K",
-          "note": "December 5 morning research fallback; not live",
+          "label": "$1.39K",
+          "note": "December 6 morning research fallback; not live",
           "active": true
         },
         {
@@ -277,7 +277,7 @@
           "url": "https://farside.co.uk/eth/"
         },
         {
-          "label": "CoinMarketCap ETH/USD aggregate snapshot at 05:47 UTC",
+          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -291,8 +291,8 @@
       ],
       "path": [
         {
-          "label": "$1.40K",
-          "note": "December 5 morning research fallback; not live",
+          "label": "$1.39K",
+          "note": "December 6 morning research fallback; not live",
           "active": true
         },
         {
@@ -733,7 +733,7 @@
           "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
         },
         {
-          "label": "CoinMarketCap ETH/USD aggregate snapshot at 05:47 UTC",
+          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -750,9 +750,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "Unconfirmed base after a double-digit rolling decline.",
+          "short": "Daily losses narrowed; durable market recovery unconfirmed.",
           "summary": "The near-term market path weakened further and requires a durable reclaim before momentum can support $5K.",
-          "evidence": "December 5 canonical research recorded USD 1,403.45, down 10.44% over 24 hours, with a Coinbase cross-check and industry reports of forced closures in the broader market. No durable reclaim or confirmed single cause was established.",
+          "evidence": "CoinMarketCap recorded USD 1,387.76 at 05:59 UTC on December 6, down 0.65% over 24 hours and 15.91% over seven days. Coinbase independently showed a similarly small daily decline. The narrower rolling loss after the prior selloff does not establish a durable reclaim.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -761,9 +761,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "Unconfirmed base after a double-digit rolling decline.",
+          "short": "Daily losses narrowed; durable market recovery unconfirmed.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "December 5 canonical research recorded USD 1,403.45, down 10.44% over 24 hours, with a Coinbase cross-check and industry reports of forced closures in the broader market. No durable reclaim or confirmed single cause was established.",
+          "evidence": "CoinMarketCap recorded USD 1,387.76 at 05:59 UTC on December 6, down 0.65% over 24 hours and 15.91% over seven days. Coinbase independently showed a similarly small daily decline. The narrower rolling loss after the prior selloff does not establish a durable reclaim.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."

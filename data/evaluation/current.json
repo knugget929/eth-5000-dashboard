@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-05T14:24:33Z",
+  "evaluatedAt": "2026-12-06T14:55:40Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -258,6 +258,8 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-06-morning",
+      "eth-market-2026-12-05-evening",
       "eth-market-2026-12-05-morning",
       "eth-market-2026-12-04-evening",
       "eth-market-2026-12-03-evening",
@@ -290,6 +292,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-05-evening",
       "eth-value-capture-2026-12-05-morning",
       "eth-value-capture-2026-12-04-morning",
       "eth-value-capture-2026-12-01-evening",
@@ -328,5 +331,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Lower $5K by end-2027 from 52% to 50% (weighted signal 49): Fourteen straight reported ETF outflow sessions and a double-digit selloff make a durable recovery harder to establish. Staking and tokenization remain constructive, so the reduction is measured. Independently lower $10K by end-2029 from 24% to 22% (weighted signal 35): Persistent fund redemptions move institutional demand from yellow to red for this higher hurdle. A one-day chain revenue increase is not durable ETH value capture and does not support the stretch case. These are subjective target-touch estimates. Fed/liquidity is cyclical and separate from structural debasement. No major verified protocol failure; the dashboard fallback uses the pinned morning research."
+  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49): the rolling daily loss narrowed at the December 6 observation, but ETH was still down 15.91% over seven days and the latest completed ETF row extended the outflow streak to fourteen sessions. Constructive staking and tokenization do not confirm a sustained market recovery. Independently maintain 22% for $10K by end-2029 (weighted signal 35): the smaller rolling loss does not establish durable institutional demand or direct ETH value capture. A brief increase in chain revenue remains distinct from application fees and does not establish durable holder economics. Fed/liquidity remains a cyclical headwind, separate from the structural debasement thesis. No catalyst band or probability changed. The dashboard fallback uses the pinned December 6 research. These are subjective target-touch estimates."
 }
