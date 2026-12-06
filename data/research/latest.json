@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-05T19:27:04Z",
-  "accessDate": "2026-12-05",
+  "researchedAt": "2026-12-06T06:07:49Z",
+  "accessDate": "2026-12-06",
   "market": {
-    "ethUsd": 1326.34,
-    "change24h": -13.86,
-    "marketCapUsd": 162180000000,
-    "volume24hUsd": 45750000000,
+    "ethUsd": 1387.76,
+    "change24h": -0.65,
+    "marketCapUsd": 169690000000,
+    "volume24hUsd": 29830000000,
     "sourceIds": [
-      "cmc-eth-2026-12-05-evening"
+      "cmc-eth-2026-12-06-morning"
     ],
-    "note": "CoinMarketCap 18:56 UTC paired aggregate, December 5. Rolling movement is not an exchange close; earlier intraday snapshots were lower."
+    "note": "CoinMarketCap paired 05:59 UTC snapshot. The 24-hour result is rolling, not an exchange close."
   },
   "observations": [
     {
@@ -7009,6 +7009,19 @@
       ],
       "confirmed": true,
       "uncertainty": "Reported metrics are provider-defined and do not equate to distributable user or holder cash flow."
+    },
+    {
+      "id": "eth-market-2026-12-06-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "$1,387.76 / -0.65% rolling 24h / -15.91% rolling 7d",
+      "summary": "The reported rolling daily decline narrowed from 13.86% at the preceding December 5 evening snapshot to 0.65% at 05:59 UTC December 6. Coinbase separately showed a daily decline of about 0.63%. CoinMarketCap still showed a 15.91% seven-day loss.",
+      "sourceIds": [
+        "cmc-eth-2026-12-06-morning",
+        "coinbase-eth-2026-12-06-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling windows and venue mixes differ. The narrower daily loss is not evidence of a durable recovery or evidence of a change in ETH's structural thesis."
     }
   ],
   "sources": {
@@ -9561,13 +9574,21 @@
       "label": "Reuters December 5 Bitcoin market dispatch",
       "url": "https://www.streetinsider.com/Reuters/Bitcoin%2Bdown%2B13.8%25%2Bat%2B%2441%2C399/27440960.html",
       "accessedAt": "2026-12-05"
+    },
+    "cmc-eth-2026-12-06-morning": {
+      "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-06"
+    },
+    "coinbase-eth-2026-12-06-morning": {
+      "label": "Coinbase ETH/USD 24-hour market cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-06"
     }
   },
   "assessment": {
-    "alertTriggered": true,
-    "reasons": [
-      "The current CoinMarketCap rolling daily loss of 13.86% exceeds the 5% threshold; this is a continuation of the selloff already reported during the day."
-    ],
-    "confirmedVsUncertain": "The timestamped snapshot confirms continued weakness despite a partial rebound from the afternoon reading. Farside's latest posted December 4 ETF flow remains unchanged and no new completed U.S. session occurred. The precise cause, durable recovery and a new or practical protocol compromise were not established."
+    "alertTriggered": false,
+    "reasons": [],
+    "confirmedVsUncertain": "The paired market snapshot and independent cross-check are both below the 5% rolling daily move threshold. No newer completed U.S. ETF session appears in Farside's table after December 4. A durable recovery and a major new protocol or thesis-breaking event were not established."
   }
 }
