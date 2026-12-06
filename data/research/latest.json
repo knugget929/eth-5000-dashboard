@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-06T06:07:49Z",
+  "researchedAt": "2026-12-06T19:13:15Z",
   "accessDate": "2026-12-06",
   "market": {
-    "ethUsd": 1387.76,
-    "change24h": -0.65,
-    "marketCapUsd": 169690000000,
-    "volume24hUsd": 29830000000,
+    "ethUsd": 1444.66,
+    "change24h": 9.06,
+    "marketCapUsd": 176650000000,
+    "volume24hUsd": 15450000000,
     "sourceIds": [
-      "cmc-eth-2026-12-06-morning"
+      "cmc-eth-2026-12-06-evening"
     ],
-    "note": "CoinMarketCap paired 05:59 UTC snapshot. The 24-hour result is rolling, not an exchange close."
+    "note": "CoinMarketCap paired quote at 19:05 UTC, December 6; rolling 24-hour change and turnover, not a daily close."
   },
   "observations": [
     {
@@ -7022,6 +7022,43 @@
       ],
       "confirmed": true,
       "uncertainty": "Rolling windows and venue mixes differ. The narrower daily loss is not evidence of a durable recovery or evidence of a change in ETH's structural thesis."
+    },
+    {
+      "id": "eth-market-2026-12-06-evening",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,444.66 / +9.06% rolling 24h / -13.54% rolling 7d",
+      "summary": "ETH rose above the 5% rolling alert threshold after the preceding selloff. Coinbase separately showed a price around USD 1,452 and a daily increase; the Coinbase return uses a different reference. CoinMarketCap still showed a 13.54% weekly loss.",
+      "sourceIds": [
+        "cmc-eth-2026-12-06-evening",
+        "coinbase-eth-2026-12-06-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "This measures an observed rebound, not its cause or a durable reversal. Rolling windows and venue quotes differ."
+    },
+    {
+      "id": "eth-staking-2026-12-06-evening",
+      "catalyst": "staking",
+      "direction": "mixed",
+      "value": "787,435 ETH in exit/partial withdrawal queue vs. 547,034 ETH pending deposits",
+      "summary": "Ethwatch's beacon-node-derived December 6 snapshot showed 621,816 ETH in full exits and 165,619 ETH of pending partial withdrawals. Together they exceeded pending deposits. This is a near-term staking-flow headwind, not a fall of the same amount in total staked ETH.",
+      "sourceIds": [
+        "ethwatch-staking-2026-12-06-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queued requests are not executed sales. Deposits can include top-ups, waits change, and accounting methodologies need not match."
+    },
+    {
+      "id": "eth-value-capture-2026-12-06-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 176,952 chain revenue versus USD 40.07M app fees over 24h",
+      "summary": "DefiLlama displayed USD 356,631 chain fees, USD 176,952 chain revenue and USD 40.07M application fees. Chain economics cooled relative to the elevated December 5 snapshots even as application fees remained much larger.",
+      "sourceIds": [
+        "defillama-eth-2026-12-06-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Independent rolling snapshots and provider accounting do not measure distributable holder cash flow or prove durable value capture."
     }
   ],
   "sources": {
@@ -9584,11 +9621,33 @@
       "label": "Coinbase ETH/USD 24-hour market cross-check",
       "url": "https://www.coinbase.com/price/ethereum",
       "accessedAt": "2026-12-06"
+    },
+    "cmc-eth-2026-12-06-evening": {
+      "label": "CoinMarketCap paired ETH/USD quote at 19:05 UTC, December 6",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-06"
+    },
+    "coinbase-eth-2026-12-06-evening": {
+      "label": "Coinbase ETH/USD directional cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-06"
+    },
+    "ethwatch-staking-2026-12-06-evening": {
+      "label": "Ethwatch beacon-node-derived validator queue and methodology",
+      "url": "https://ethwatch.org/validator-queue/",
+      "accessedAt": "2026-12-06"
+    },
+    "defillama-eth-2026-12-06-evening": {
+      "label": "DefiLlama Ethereum rolling chain economics and application fees",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-06"
     }
   },
   "assessment": {
-    "alertTriggered": false,
-    "reasons": [],
-    "confirmedVsUncertain": "The paired market snapshot and independent cross-check are both below the 5% rolling daily move threshold. No newer completed U.S. ETF session appears in Farside's table after December 4. A durable recovery and a major new protocol or thesis-breaking event were not established."
+    "alertTriggered": true,
+    "reasons": [
+      "ETH rose 9.06% over the paired 24-hour CoinMarketCap window, above the 5% threshold."
+    ],
+    "confirmedVsUncertain": "The paired spot observation and Coinbase cross-check confirm a rebound, with ETH still down over the week. Farside's last completed reported U.S. spot ETF session remains December 4; no weekend flow was inferred. On-chain queues changed, but that does not prove executed sales. No verified major protocol failure or durable reversal was established."
   }
 }
