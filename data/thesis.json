@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1387.76,
-    "change24h": -0.65,
-    "capturedAt": "2026-12-06T05:59:00Z",
-    "source": "CoinMarketCap December 6 ETH/USD paired quote in canonical research; stored fallback, not live."
+    "price": 1484.46,
+    "change24h": 6.93,
+    "capturedAt": "2026-12-07T05:59:00Z",
+    "source": "CoinMarketCap December 7 ETH/USD paired quote in canonical research; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -125,7 +125,7 @@
           "url": "https://farside.co.uk/eth/"
         },
         {
-          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
+          "label": "CoinMarketCap paired ETH/USD quote at 05:59 UTC, December 7",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -139,8 +139,8 @@
       ],
       "path": [
         {
-          "label": "$1.39K",
-          "note": "December 6 morning research fallback; not live",
+          "label": "$1.48K",
+          "note": "December 7 morning research fallback; not live",
           "active": true
         },
         {
@@ -277,7 +277,7 @@
           "url": "https://farside.co.uk/eth/"
         },
         {
-          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
+          "label": "CoinMarketCap paired ETH/USD quote at 05:59 UTC, December 7",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -291,8 +291,8 @@
       ],
       "path": [
         {
-          "label": "$1.39K",
-          "note": "December 6 morning research fallback; not live",
+          "label": "$1.48K",
+          "note": "December 7 morning research fallback; not live",
           "active": true
         },
         {
@@ -615,6 +615,10 @@
         {
           "label": "Bitmine November 30 SEC exhibit: treasury and staking",
           "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm"
+        },
+        {
+          "label": "Ethwatch beacon-node-derived ETH staking queue",
+          "url": "https://ethwatch.org/validator-queue/"
         }
       ],
       "targets": {
@@ -622,9 +626,9 @@
           "status": "green",
           "score": 0.79,
           "weight": 8,
-          "short": "Participation is supportive; counter freshness is unverified.",
+          "short": "Staking remains established; exit requests widened.",
           "summary": "Staking strengthens the case for ETH as productive digital capital.",
-          "evidence": "October 21 access again displays 43,948,738 ETH, 35% and 2.5% APR; measurement time is unverified and the page-update label is historical. A fresh access date is not a new measurement or guaranteed yield. Prior adoption evidence stays dated; retain $5K green. Bitmine’s November 30 SEC exhibit reports 5,227,037 ETH staked as of November 29 (about 85.8% of its disclosed ETH); this is one issuer’s position, not a network-level yield or proof of durable value capture.",
+          "evidence": "Ethwatch showed 1,037,014 ETH queued for full exit or partial withdrawal, versus 525,354 ETH pending deposit. These are requests, not executed sales or a verified net fall in staked supply.",
           "why": "Staking adds a native yield component and locks ETH into network security, reducing immediately liquid supply.",
           "greenTrigger": "Staking-enabled products gain share and regulatory treatment becomes clearer.",
           "redTrigger": "Risk-free yields stay far above staking yields or staking regulation deteriorates."
@@ -633,9 +637,9 @@
           "status": "yellow",
           "score": 0.65,
           "weight": 7,
-          "short": "Durable productive-capital economics remain necessary.",
+          "short": "Exit queue widens; durable ETH demand is not established.",
           "summary": "The stretch thesis benefits if ETH is widely understood as productive collateral with native yield.",
-          "evidence": "The unchanged counters do not establish new institutional participation, realized yield or improved operator risk. Yield competition and resilient collateral use remain hurdles for $10K; retain yellow rather than promote stale counters to confirmation. Bitmine’s November 30 SEC exhibit reports 5,227,037 ETH staked as of November 29 (about 85.8% of its disclosed ETH); this is one issuer’s position, not a network-level yield or proof of durable value capture.",
+          "evidence": "Ethwatch showed 1,037,014 ETH queued for full exit or partial withdrawal, versus 525,354 ETH pending deposit. These are requests, not executed sales or a verified net fall in staked supply.",
           "why": "Large-scale staking can reduce liquid float, deepen ETH’s monetary role, and make ownership economically distinct from non-yielding assets.",
           "greenTrigger": "Institutional staking becomes standard, participation grows safely, and ETH is widely used as collateral.",
           "redTrigger": "Staking centralizes excessively, yields compress without offsetting demand, or regulation limits access."
@@ -733,7 +737,7 @@
           "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
         },
         {
-          "label": "CoinMarketCap paired ETH/USD snapshot, 05:59 UTC on December 6",
+          "label": "CoinMarketCap paired ETH/USD quote at 05:59 UTC, December 7",
           "url": "https://coinmarketcap.com/converter/ethereum/usd/"
         },
         {
@@ -750,9 +754,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "Daily losses narrowed; durable market recovery unconfirmed.",
+          "short": "Rebound in the daily window; recovery unconfirmed.",
           "summary": "The near-term market path weakened further and requires a durable reclaim before momentum can support $5K.",
-          "evidence": "CoinMarketCap recorded USD 1,387.76 at 05:59 UTC on December 6, down 0.65% over 24 hours and 15.91% over seven days. Coinbase independently showed a similarly small daily decline. The narrower rolling loss after the prior selloff does not establish a durable reclaim.",
+          "evidence": "CoinMarketCap recorded $1,484.46 at 05:59 UTC December 7, up 6.93% over 24 hours but down 11.22% over seven days. A higher rolling quote alone does not establish sustained demand.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -761,9 +765,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "Daily losses narrowed; durable market recovery unconfirmed.",
+          "short": "Daily bounce falls well short of renewed price discovery.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "CoinMarketCap recorded USD 1,387.76 at 05:59 UTC on December 6, down 0.65% over 24 hours and 15.91% over seven days. Coinbase independently showed a similarly small daily decline. The narrower rolling loss after the prior selloff does not establish a durable reclaim.",
+          "evidence": "CoinMarketCap recorded $1,484.46 at 05:59 UTC December 7, up 6.93% over 24 hours but down 11.22% over seven days. A higher rolling quote alone does not establish sustained demand.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
@@ -777,7 +781,7 @@
       "shortTitle": "Capture",
       "sources": [
         {
-          "label": "DefiLlama: Ethereum DeFi TVL, fees, revenue, stablecoins, and activity",
+          "label": "DefiLlama Ethereum chain and app economics",
           "url": "https://defillama.com/chain/ethereum"
         },
         {
@@ -794,9 +798,9 @@
           "status": "yellow",
           "score": 0.47,
           "weight": 11,
-          "short": "A daily revenue spike does not establish durable ETH accrual.",
+          "short": "Application fees remain distinct from chain revenue.",
           "summary": "Ethereum adoption helps the $5K case, but not every unit of ecosystem growth becomes demand for ETH.",
-          "evidence": "DefiLlama's December 5 research snapshot showed USD 3.21M of chain revenue and USD 32.65M of app fees across separate rolling series. Neither figure equals ETH-holder income or establishes sustained monetary, collateral or settlement demand.",
+          "evidence": "DefiLlama reported $75,766 of chain revenue versus $9.65M of app fees over 24 hours in the pinned December 7 snapshot. These distinct, variable metrics do not measure holder cash flow.",
           "why": "$5K does not require perfect capture, but it does require investors to believe ETH retains monetary, collateral, and settlement value.",
           "greenTrigger": "Staking, collateral use, L1 settlement, blobs, and fee burn strengthen together as activity grows.",
           "redTrigger": "Usage grows while ETH demand, fee burn, collateral share, and monetary premium stagnate."
@@ -805,9 +809,9 @@
           "status": "red",
           "score": 0.21,
           "weight": 20,
-          "short": "A daily revenue spike does not establish durable ETH accrual.",
+          "short": "Durable, direct ETH value capture remains unproven.",
           "summary": "Ethereum can win as infrastructure while ETH underperforms if the asset captures too little of the network’s economic value.",
-          "evidence": "DefiLlama's December 5 research snapshot showed USD 3.21M of chain revenue and USD 32.65M of app fees across separate rolling series. Neither figure equals ETH-holder income or establishes sustained monetary, collateral or settlement demand.",
+          "evidence": "DefiLlama reported $75,766 of chain revenue versus $9.65M of app fees over 24 hours in the pinned December 7 snapshot. These distinct, variable metrics do not measure holder cash flow.",
           "why": "$10K needs ETH to function as widely held productive capital: staked, used as institutional collateral, demanded for settlement, and valued for monetary premium.",
           "greenTrigger": "Rising settlement and blob demand, durable net burn or scarcity, expanding ETH collateral use, and institutional treatment as productive capital.",
           "redTrigger": "Ethereum becomes dominant infrastructure while fees, burn, collateral demand, and monetary premium accrue weakly to ETH."

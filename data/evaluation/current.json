@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-06T14:55:40Z",
+  "evaluatedAt": "2026-12-07T14:39:58Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -224,6 +224,8 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-staking-2026-12-07-morning",
+      "eth-staking-2026-12-06-evening",
       "bitmine-staked-eth-2026-11-30",
       "staking-review-2026-10-21-morning",
       "staking-review-2026-10-19-morning",
@@ -258,6 +260,8 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-07-morning",
+      "eth-market-2026-12-06-evening",
       "eth-market-2026-12-06-morning",
       "eth-market-2026-12-05-evening",
       "eth-market-2026-12-05-morning",
@@ -292,6 +296,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-07-morning",
       "eth-value-capture-2026-12-05-evening",
       "eth-value-capture-2026-12-05-morning",
       "eth-value-capture-2026-12-04-morning",
@@ -331,5 +336,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49): the rolling daily loss narrowed at the December 6 observation, but ETH was still down 15.91% over seven days and the latest completed ETF row extended the outflow streak to fourteen sessions. Constructive staking and tokenization do not confirm a sustained market recovery. Independently maintain 22% for $10K by end-2029 (weighted signal 35): the smaller rolling loss does not establish durable institutional demand or direct ETH value capture. A brief increase in chain revenue remains distinct from application fees and does not establish durable holder economics. Fed/liquidity remains a cyclical headwind, separate from the structural debasement thesis. No catalyst band or probability changed. The dashboard fallback uses the pinned December 6 research. These are subjective target-touch estimates."
+  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49): the December 7 6.93% rolling bounce improves near-term price context, but ETH remains down 11.22% over seven days and the latest completed U.S. spot ETF flow in the pinned evidence was negative. The wider staking exit and partial-withdrawal queue is a near-term headwind, not proof of sustained unstaking or selling. Independently maintain 22% for $10K by end-2029 (weighted signal 35): neither a one-window rebound nor ecosystem app fees provide durable institutional demand and direct ETH value capture. Chain revenue remained much smaller than app fees. Fed/liquidity remains cyclical; structural debasement is evaluated separately. No catalyst bands, scores, or probabilities changed. Stored fallback uses the pinned December 7 quote; target-touch probabilities are subjective estimates."
 }
