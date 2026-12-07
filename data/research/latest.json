@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-07T06:24:28Z",
+  "researchedAt": "2026-12-07T19:47:28Z",
   "accessDate": "2026-12-07",
   "market": {
-    "ethUsd": 1484.46,
-    "change24h": 6.93,
-    "marketCapUsd": 181520000000,
-    "volume24hUsd": 15130000000,
+    "ethUsd": 1458.65,
+    "change24h": 1.01,
+    "marketCapUsd": 178370000000,
+    "volume24hUsd": 15190000000,
     "sourceIds": [
-      "cmc-eth-2026-12-07-morning"
+      "cmc-eth-2026-12-07-evening"
     ],
-    "note": "December 7 CoinMarketCap matched 05:59 UTC snapshot. 24-hour change is rolling."
+    "note": "CoinMarketCap paired spot and rolling-24-hour snapshot at 19:13 UTC on December 7. Coinbase independently showed ETH near USD 1,454; provider windows differ."
   },
   "observations": [
     {
@@ -7096,6 +7096,55 @@
       ],
       "confirmed": true,
       "uncertainty": "These provider-defined measures vary over rolling windows and are not holder cash flows."
+    },
+    {
+      "id": "eth-market-2026-12-07-evening",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,458.65 / +1.01% rolling 24h",
+      "summary": "The rolling rebound cooled below the 5% alert threshold; Coinbase independently quoted about USD 1,454.",
+      "sourceIds": [
+        "cmc-eth-2026-12-07-evening",
+        "coinbase-eth-2026-12-07-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling periods and venue methodology differ; the quote does not explain the move."
+    },
+    {
+      "id": "eth-bn254-security-advisory-2026-12-06",
+      "catalyst": "protocol",
+      "direction": "headwind",
+      "value": "Application-level cryptography warning; Ethereum L1 and ordinary wallets unaffected",
+      "summary": "The Ethereum Foundation disclosed a security risk for some proof-based applications, including Tornado Cash, and advised teams using the affected cryptography to review safeguards. The Foundation distinguished impacted applications from Ethereum base-layer consensus and ordinary ETH or token wallets.",
+      "sourceIds": [
+        "ef-bn254-2026-12-06"
+      ],
+      "confirmed": true,
+      "uncertainty": "The notice is not proof that deployed applications were exploited; exposure and mitigation are application-specific."
+    },
+    {
+      "id": "eth-staking-2026-12-07-evening",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,094,197 ETH in Ethwatch’s exit queue vs. 504,964 ETH pending deposits",
+      "summary": "The beacon-node-derived snapshot still shows a large imbalance, with estimated entry wait around nine days and a reported exit wait near 19 days.",
+      "sourceIds": [
+        "ethwatch-staking-2026-12-07-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queues are not executed sales and may count partial withdrawals and deposit top-ups; figures change continuously."
+    },
+    {
+      "id": "eth-value-capture-2026-12-07-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 61,263 chain revenue versus USD 9.31M app fees over 24h",
+      "summary": "DefiLlama reports substantially higher application fees than Ethereum chain revenue on the same rolling view.",
+      "sourceIds": [
+        "defillama-eth-2026-12-07-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider accounting differs across metrics; app fees and chain revenue are not ETH-holder cash flows."
     }
   ],
   "sources": {
@@ -9698,13 +9747,38 @@
       "label": "DefiLlama Ethereum chain and app economics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-07"
+    },
+    "cmc-eth-2026-12-07-evening": {
+      "label": "CoinMarketCap ETH/USD paired price and 24-hour return, 19:13 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-07"
+    },
+    "coinbase-eth-2026-12-07-evening": {
+      "label": "Coinbase ETH spot cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-07"
+    },
+    "ef-bn254-2026-12-06": {
+      "label": "Ethereum Foundation, December 6 application-security advisory",
+      "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "accessedAt": "2026-12-07"
+    },
+    "ethwatch-staking-2026-12-07-evening": {
+      "label": "Ethwatch December 7 at 19:07 UTC beacon-node-derived validator queue",
+      "url": "https://ethwatch.org/validator-queue/",
+      "accessedAt": "2026-12-07"
+    },
+    "defillama-eth-2026-12-07-evening": {
+      "label": "DefiLlama Ethereum rolling chain and app metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-07"
     }
   },
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "The matched rolling ETH/USD move of +6.93% crosses the 5% threshold. The exit/withdrawal-side staking queue widened above one million ETH."
+      "A major application-security advisory affects certain Ethereum cryptographic proof systems; it does not report a compromise of Ethereum L1. The paired rolling ETH move is below the 5% alert threshold."
     ],
-    "confirmedVsUncertain": "The matched price snapshot and on-chain-derived queues are distinct observations. Neither causation, actual ETH sales from queued withdrawals, nor a durable reversal was established. The last completed Farside ETF row seen was December 4."
+    "confirmedVsUncertain": "The Foundation notice and the matched price data are verified. No exploitation or estimate of affected funds is inferred. Farside's December 7 row was still unpopulated at the check."
   }
 }
