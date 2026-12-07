@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-06T19:13:15Z",
-  "accessDate": "2026-12-06",
+  "researchedAt": "2026-12-07T06:24:28Z",
+  "accessDate": "2026-12-07",
   "market": {
-    "ethUsd": 1444.66,
-    "change24h": 9.06,
-    "marketCapUsd": 176650000000,
-    "volume24hUsd": 15450000000,
+    "ethUsd": 1484.46,
+    "change24h": 6.93,
+    "marketCapUsd": 181520000000,
+    "volume24hUsd": 15130000000,
     "sourceIds": [
-      "cmc-eth-2026-12-06-evening"
+      "cmc-eth-2026-12-07-morning"
     ],
-    "note": "CoinMarketCap paired quote at 19:05 UTC, December 6; rolling 24-hour change and turnover, not a daily close."
+    "note": "December 7 CoinMarketCap matched 05:59 UTC snapshot. 24-hour change is rolling."
   },
   "observations": [
     {
@@ -7059,6 +7059,43 @@
       ],
       "confirmed": true,
       "uncertainty": "Independent rolling snapshots and provider accounting do not measure distributable holder cash flow or prove durable value capture."
+    },
+    {
+      "id": "eth-market-2026-12-07-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,484.46 / +6.93% rolling 24h / -11.22% rolling 7d",
+      "summary": "The price was higher than the December 6 evening observation and the rolling daily gain remained above the 5% threshold. Coinbase independently showed about USD 1,481. CoinMarketCap still reported a weekly loss.",
+      "sourceIds": [
+        "cmc-eth-2026-12-07-morning",
+        "coinbase-eth-2026-12-07-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling periods and provider methodology differ. A continued rebound does not prove a durable reversal or explain what caused the move."
+    },
+    {
+      "id": "eth-staking-2026-12-07-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,037,014 ETH queued to exit or partly withdraw vs. 525,354 ETH pending deposits",
+      "summary": "Ethwatch’s beacon-node-derived queues showed the imbalance widening from about 787,000 versus 547,000 ETH in the previous reading. The exit-side total includes requests for partial withdrawals.",
+      "sourceIds": [
+        "ethwatch-staking-2026-12-07-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Requests are not executed sales and do not equal a net change in total staked ETH. Pending deposits can include top-ups."
+    },
+    {
+      "id": "eth-value-capture-2026-12-07-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 75,766 chain revenue versus USD 9.65M application fees over 24h",
+      "summary": "DefiLlama’s rolling snapshots still show a material distinction between chain revenue and much larger app fees; both were lower than the previous snapshot.",
+      "sourceIds": [
+        "defillama-eth-2026-12-07-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "These provider-defined measures vary over rolling windows and are not holder cash flows."
     }
   ],
   "sources": {
@@ -9641,13 +9678,33 @@
       "label": "DefiLlama Ethereum rolling chain economics and application fees",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-06"
+    },
+    "cmc-eth-2026-12-07-morning": {
+      "label": "CoinMarketCap paired ETH/USD quote at 05:59 UTC, December 7",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-07"
+    },
+    "coinbase-eth-2026-12-07-morning": {
+      "label": "Coinbase ETH/USD directional cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-07"
+    },
+    "ethwatch-staking-2026-12-07-morning": {
+      "label": "Ethwatch beacon-node-derived ETH staking queue",
+      "url": "https://ethwatch.org/validator-queue/",
+      "accessedAt": "2026-12-07"
+    },
+    "defillama-eth-2026-12-07-morning": {
+      "label": "DefiLlama Ethereum chain and app economics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-07"
     }
   },
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "ETH rose 9.06% over the paired 24-hour CoinMarketCap window, above the 5% threshold."
+      "The matched rolling ETH/USD move of +6.93% crosses the 5% threshold. The exit/withdrawal-side staking queue widened above one million ETH."
     ],
-    "confirmedVsUncertain": "The paired spot observation and Coinbase cross-check confirm a rebound, with ETH still down over the week. Farside's last completed reported U.S. spot ETF session remains December 4; no weekend flow was inferred. On-chain queues changed, but that does not prove executed sales. No verified major protocol failure or durable reversal was established."
+    "confirmedVsUncertain": "The matched price snapshot and on-chain-derived queues are distinct observations. Neither causation, actual ETH sales from queued withdrawals, nor a durable reversal was established. The last completed Farside ETF row seen was December 4."
   }
 }
