@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1484.46,
-    "change24h": 6.93,
-    "capturedAt": "2026-12-07T05:59:00Z",
-    "source": "CoinMarketCap December 7 ETH/USD paired quote in canonical research; stored fallback, not live."
+    "price": 1444.71,
+    "change24h": -2.76,
+    "capturedAt": "2026-12-08T05:30:00Z",
+    "source": "CoinMarketCap December 8 ETH/USD paired quote in canonical research; stored fallback, not live."
   },
   "targets": {
     "5000": {
