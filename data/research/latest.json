@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-07T19:47:28Z",
-  "accessDate": "2026-12-07",
+  "researchedAt": "2026-12-08T06:06:32Z",
+  "accessDate": "2026-12-08",
   "market": {
-    "ethUsd": 1458.65,
-    "change24h": 1.01,
-    "marketCapUsd": 178370000000,
-    "volume24hUsd": 15190000000,
+    "ethUsd": 1444.71,
+    "change24h": -2.76,
+    "marketCapUsd": 176670000000,
+    "volume24hUsd": 13460000000,
     "sourceIds": [
-      "cmc-eth-2026-12-07-evening"
+      "cmc-eth-2026-12-08-morning"
     ],
-    "note": "CoinMarketCap paired spot and rolling-24-hour snapshot at 19:13 UTC on December 7. Coinbase independently showed ETH near USD 1,454; provider windows differ."
+    "note": "CoinMarketCap paired USD spot and rolling 24-hour change at 05:30 UTC. Coinbase independently showed about USD 1,441; venue and lookback conventions differ."
   },
   "observations": [
     {
@@ -7145,6 +7145,55 @@
       ],
       "confirmed": true,
       "uncertainty": "Provider accounting differs across metrics; app fees and chain revenue are not ETH-holder cash flows."
+    },
+    {
+      "id": "eth-market-2026-12-08-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,444.71 / −2.76% rolling 24h",
+      "summary": "ETH was modestly below the previous evening snapshot, and the rolling move did not meet the 5% threshold.",
+      "sourceIds": [
+        "cmc-eth-2026-12-08-morning",
+        "coinbase-eth-2026-12-08-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "The timestamped aggregate quote is not evidence of what caused the move."
+    },
+    {
+      "id": "eth-etf-flow-2026-12-07-final",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "−USD 33.6M U.S. ETH ETF net flows, December 7",
+      "summary": "Farside's first completed post-weekend row shows a USD 33.6 million net outflow versus USD 70.0 million on December 4. Individual fund flows diverged.",
+      "sourceIds": [
+        "farside-eth-2026-12-08-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider totals can be revised; one session is not evidence of a persistent demand shift."
+    },
+    {
+      "id": "eth-staking-2026-12-08-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,156,488 ETH queued to exit or partly withdraw vs. 491,707 ETH pending deposits",
+      "summary": "Ethwatch reported 1,030,004 ETH in full exits plus 126,484 ETH pending partial withdrawal. Its exit-side total exceeded the prior evening reading of 1,094,197 ETH, while pending deposits were slightly lower.",
+      "sourceIds": [
+        "ethwatch-staking-2026-12-08-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "These are queued requests, not executed market sales or an immediate change in staked supply."
+    },
+    {
+      "id": "eth-value-capture-2026-12-08-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 86,372 chain revenue vs. USD 7.76M application fees, rolling 24h",
+      "summary": "Application fees remained materially higher than Ethereum chain revenue in DefiLlama's same-page observation.",
+      "sourceIds": [
+        "defillama-eth-2026-12-08-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Different provider-defined metrics; neither is a direct flow to individual ETH holders."
     }
   ],
   "sources": {
@@ -9772,13 +9821,38 @@
       "label": "DefiLlama Ethereum rolling chain and app metrics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-07"
+    },
+    "cmc-eth-2026-12-08-morning": {
+      "label": "CoinMarketCap ETH/USD price and rolling return at 05:30 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-08"
+    },
+    "coinbase-eth-2026-12-08-morning": {
+      "label": "Coinbase ETH spot price cross-check",
+      "url": "https://www.coinbase.com/price/ethereum",
+      "accessedAt": "2026-12-08"
+    },
+    "farside-eth-2026-12-08-morning": {
+      "label": "Farside December 7 U.S. ETH ETF completed-session flows",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-08"
+    },
+    "ethwatch-staking-2026-12-08-morning": {
+      "label": "Ethwatch 05:36 UTC beacon-node-derived validator queues",
+      "url": "https://ethwatch.org/validator-queue/",
+      "accessedAt": "2026-12-08"
+    },
+    "defillama-eth-2026-12-08-morning": {
+      "label": "DefiLlama Ethereum chain revenue and application fees",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-08"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "A major application-security advisory affects certain Ethereum cryptographic proof systems; it does not report a compromise of Ethereum L1. The paired rolling ETH move is below the 5% alert threshold."
+      "The verified rolling price move is below 5%; new ETF and staking observations add evidence but do not constitute a major or thesis-breaking event. The previously recorded application-security advisory is not a new event."
     ],
-    "confirmedVsUncertain": "The Foundation notice and the matched price data are verified. No exploitation or estimate of affected funds is inferred. Farside's December 7 row was still unpopulated at the check."
+    "confirmedVsUncertain": "The quote, provider ETF-flow table and staking snapshot are verified. The drivers of the price move, revisions to flow totals and eventual use of withdrawn ETH remain uncertain."
   }
 }
