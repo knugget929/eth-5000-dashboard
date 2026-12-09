@@ -1,18 +1,67 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-09T06:39:30Z",
+  "researchedAt": "2026-12-09T19:58:47Z",
   "accessDate": "2026-12-09",
   "market": {
-    "ethUsd": 1420.01,
-    "change24h": -2.03,
-    "marketCapUsd": 173650000000,
-    "volume24hUsd": 9710000000,
+    "ethUsd": 1513.63,
+    "change24h": 5.21,
+    "marketCapUsd": 185100000000,
+    "volume24hUsd": 11370000000,
     "sourceIds": [
-      "source-eth-market-2026-12-09-morning"
+      "eth-market-source-2026-12-09-evening"
     ],
-    "note": "December 9 CoinMarketCap paired spot and rolling 24-hour return, 06:25 UTC."
+    "note": "CoinMarketCap December 9 at 18:57 UTC; paired spot and rolling return before the Fed decision."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-09-evening",
+      "catalyst": "market",
+      "direction": "tailwind",
+      "value": "USD 1,513.63 / +5.21% rolling 24h",
+      "summary": "CoinMarketCap paired the spot quote and rolling gain at 18:57 UTC; its same view showed a 9.03% seven-day decline.",
+      "sourceIds": [
+        "eth-market-source-2026-12-09-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "This is a timestamped pre-FOMC observation, not a live quote or proof that the Fed or positioning caused the rebound."
+    },
+    {
+      "id": "eth-etf-final-2026-12-08",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "−USD 10.3M final populated December 8 U.S. ETH ETF row",
+      "summary": "The completed row revises the provisional $22.6M outflow. Redemptions were smaller than the $33.6M on December 7. December 9 entries were still blank when checked.",
+      "sourceIds": [
+        "eth-etf-source-2026-12-09-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Blank December 9 entries do not establish zero flows; narrower outflows are not a demand reversal."
+    },
+    {
+      "id": "eth-fed-hike-2026-12-09-evening",
+      "catalyst": "macro",
+      "direction": "headwind",
+      "value": "Fed +25 bp to 4.00%–4.25%",
+      "summary": "The FOMC raised its target range by a quarter point in a 12–0 vote and maintained its ample-reserves policy. This is a cyclical liquidity development, not evidence for structural debasement.",
+      "sourceIds": [
+        "eth-fed-source-2026-12-09-evening",
+        "eth-sep-source-2026-12-09-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "The rate path is conditional; the pre-announcement ETH quote cannot establish a response to the decision."
+    },
+    {
+      "id": "eth-value-capture-2026-12-09-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 80,991 chain revenue vs. USD 5.62M app fees over 24h",
+      "summary": "DefiLlama's same-view comparison shows network revenue remains much smaller than application fees.",
+      "sourceIds": [
+        "eth-defi-source-2026-12-09-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "The metrics do not establish ETH holder cash flow or durable capture through settlement, collateral or scarcity."
+    },
     {
       "id": "eth-market-2026-09-10",
       "catalyst": "market",
@@ -7294,6 +7343,31 @@
     }
   ],
   "sources": {
+    "eth-market-source-2026-12-09-evening": {
+      "label": "CoinMarketCap paired ETH/USD quote, 18:57 UTC",
+      "url": "https://coinmarketcap.com/es/converter/ethereum/usd/",
+      "accessedAt": "2026-12-09"
+    },
+    "eth-etf-source-2026-12-09-evening": {
+      "label": "Farside US spot ether ETF flow table, completed December 8 row",
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "accessedAt": "2026-12-09"
+    },
+    "eth-fed-source-2026-12-09-evening": {
+      "label": "Federal Reserve December 9 FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "accessedAt": "2026-12-09"
+    },
+    "eth-sep-source-2026-12-09-evening": {
+      "label": "Federal Reserve December 9 economic projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "accessedAt": "2026-12-09"
+    },
+    "eth-defi-source-2026-12-09-evening": {
+      "label": "DefiLlama Ethereum chain and application metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-09"
+    },
     "coingecko-eth": {
       "label": "CoinGecko Ethereum market data",
       "url": "https://www.coingecko.com/en/coins/ethereum",
@@ -9993,9 +10067,9 @@
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "The verified rolling move remains below 5%; new staking and preliminary ETF data are incremental rather than a confirmed regime change.",
-      "A new Ethereum Foundation priority shift and proposed execution-layer mainnet target warrant a protocol alert even though the market move is below 5%."
+      "CoinMarketCap's verified 18:57 UTC ETH/USD snapshot exceeded the 5% 24-hour-move alert threshold.",
+      "The December 8 ETF row is now complete. The Fed raised rates; this is cyclical liquidity evidence, not a thesis change."
     ],
-    "confirmedVsUncertain": "The market quote, queue snapshots and visible ETF entries were verified. The December 8 ETF total remains incomplete. No thesis-breaking development was verified in the sources checked. Foundation priorities and active devnets are confirmed by the announcement; the execution-layer target is not a finalized schedule and the consensus-layer path is unsettled."
+    "confirmedVsUncertain": "The price/return, ETF row and Fed decision were verified. December 9 ETF flows remained incomplete, and the market snapshot predates the FOMC decision. No causal explanation or thesis-breaking development was verified."
   }
 }
