@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-08T14:11:14Z",
+  "evaluatedAt": "2026-12-09T14:47:46Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-flow-2026-12-09-morning",
       "eth-etf-flow-2026-12-07-final",
       "eth-etf-2026-12-05-morning",
       "eth-etf-streak-2026-12-04-evening",
@@ -225,6 +226,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-staking-2026-12-09-morning",
       "eth-staking-2026-12-08-morning",
       "eth-staking-2026-12-07-morning",
       "eth-staking-2026-12-06-evening",
@@ -243,6 +245,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "protocol": [
+      "eth-ef-pqai-priority-2026-12-08",
       "eth-bn254-security-advisory-2026-12-06",
       "eth-protocol-2026-12-05-morning",
       "ef-glamsterdam-hoodi-2026-12-01",
@@ -263,6 +266,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-09-morning",
       "eth-market-2026-12-08-morning",
       "eth-market-2026-12-07-morning",
       "eth-market-2026-12-06-evening",
@@ -300,6 +304,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-09-morning",
       "eth-value-capture-2026-12-08-morning",
       "eth-value-capture-2026-12-07-morning",
       "eth-value-capture-2026-12-05-evening",
@@ -341,5 +346,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49). December 7 U.S. ETH ETF flows remained negative at $33.6M net out, less negative than December 4, but not a reversal. The pinned spot quote was $1,444.71 (-2.76% rolling 24h), and approximately 1.16M ETH in exit and partial-withdrawal requests versus 0.49M pending deposits is a staking headwind but not executed selling. The likely cyclical Fed/liquidity constraint remains separate from the structural debasement case. Independently maintain 22% for $10K by end-2029 (weighted signal 35). The application-security advisory does not establish Ethereum base-layer impairment. Ecosystem activity is not direct ETH value capture: $86,372 rolling chain revenue and $7.76M application fees are distinct measures, neither distributable holder cash flow. No sustained institutional reversal or stronger ETH-specific value capture is verified. No catalyst band, score or probability changes. The fallback uses the latest pinned research quote; probabilities are subjective target-touch estimates."
+  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49). Farside's now-complete December 8 row shows $10.3M net outflows versus $33.6M on December 7; a smaller outflow is not new institutional demand. The pinned spot quote was $1,420.01 (-2.03% over 24 hours). Exit and partial-withdrawal requests reached 1.22M ETH versus 0.45M pending deposits, a headwind but not executed selling. Keep cyclical Fed/liquidity distinct from structural fiscal and monetary debasement. Independently maintain 22% for $10K by end-2029 (weighted signal 35). The Foundation's post-quantum and post-AI priority and running devnets are constructive, but the proposed Q1 2027 Hegotá execution-layer path is not activated and the consensus-layer path remains unsettled. No base-layer impairment is established. More application activity is not enough for $10K: the pinned $74,144 chain-revenue versus $5.58M app-fee comparison does not establish ETH-specific settlement, collateral, staking, scarcity or monetary demand. No catalyst band, score or probability changes. Probabilities are subjective target-touch estimates."
 }
