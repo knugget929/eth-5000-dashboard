@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-08T19:08:12Z",
-  "accessDate": "2026-12-08",
+  "researchedAt": "2026-12-09T06:39:30Z",
+  "accessDate": "2026-12-09",
   "market": {
-    "ethUsd": 1437.72,
-    "change24h": -1.86,
-    "marketCapUsd": 175810000000,
-    "volume24hUsd": 10750000000,
+    "ethUsd": 1420.01,
+    "change24h": -2.03,
+    "marketCapUsd": 173650000000,
+    "volume24hUsd": 9710000000,
     "sourceIds": [
-      "cmc-eth-2026-12-08-evening"
+      "source-eth-market-2026-12-09-morning"
     ],
-    "note": "CoinMarketCap paired ETH/USD price and rolling 24-hour return at 18:48 UTC. Independently cross-checked near $1.44K."
+    "note": "December 9 CoinMarketCap paired spot and rolling 24-hour return, 06:25 UTC."
   },
   "observations": [
     {
@@ -7231,6 +7231,66 @@
       ],
       "confirmed": true,
       "uncertainty": "Independent accounting measures do not establish ETH-holder cash flow or durable value capture."
+    },
+    {
+      "id": "eth-market-2026-12-09-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,420.01 / −2.03% rolling 24h",
+      "summary": "CoinMarketCap paired spot and rolling return at 06:25 UTC on December 9. The quote was below the prior evening observation, but the rolling move remained below the 5% alert threshold.",
+      "sourceIds": [
+        "source-eth-market-2026-12-09-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "This time-stamped market observation does not identify what caused the move."
+    },
+    {
+      "id": "eth-etf-flow-2026-12-09-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "−USD 22.6M reported so far for the December 8 U.S. ETH ETF session",
+      "summary": "The Farside December 8 row showed a provisional net outflow with three entries still blank. December 7 remains the latest fully populated row, at −USD 33.6M.",
+      "sourceIds": [
+        "source-eth-etf-flow-2026-12-09-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "The December 8 total can change and is not treated as a final aggregate or a confirmed continuation of the outflow streak."
+    },
+    {
+      "id": "eth-staking-2026-12-09-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,223,656 ETH in exit and partial withdrawal requests vs. 448,389 ETH pending deposits",
+      "summary": "Ethwatch's 06:10 UTC snapshot shows the exit-side backlog rising from 1,140,565 ETH in the prior evening observation and pending deposits falling further.",
+      "sourceIds": [
+        "source-eth-staking-2026-12-09-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queue size is not a measure of executed withdrawal or selling."
+    },
+    {
+      "id": "eth-value-capture-2026-12-09-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 74,144 chain revenue versus USD 5.58M app fees over 24h",
+      "summary": "Network revenue remained much smaller than application fees on the same DefiLlama view.",
+      "sourceIds": [
+        "source-eth-value-capture-2026-12-09-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "The provider-defined measures do not represent ETH-holder cash flow."
+    },
+    {
+      "id": "eth-ef-pqai-priority-2026-12-08",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Foundation shifts priorities; favors a Q1 2027 Hegotá execution-layer target",
+      "summary": "The Foundation made post-quantum and post-AI security its top organization-wide priority, favors a first-quarter 2027 Hegotá mainnet release for execution-layer protection, and reports development networks running. A consensus-layer path remains under evaluation.",
+      "sourceIds": [
+        "ef-pqai-2-2026-12-08"
+      ],
+      "confirmed": true,
+      "uncertainty": "The Foundation's preference is not a locked mainnet date or an executed upgrade. The announcement does not establish a mainnet breach."
     }
   ],
   "sources": {
@@ -9903,13 +9963,39 @@
       "label": "DefiLlama rolling Ethereum chain/app metrics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-08"
+    },
+    "source-eth-market-2026-12-09-morning": {
+      "label": "CoinMarketCap paired ETH USD quote, December 9 at 06:25 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-09"
+    },
+    "source-eth-etf-flow-2026-12-09-morning": {
+      "label": "Farside U.S. spot ETH ETF daily flow table",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-09"
+    },
+    "source-eth-staking-2026-12-09-morning": {
+      "label": "Ethwatch ETH validator queues; December 9 at 06:10 UTC",
+      "url": "https://ethwatch.org/validator-queue/",
+      "accessedAt": "2026-12-09"
+    },
+    "source-eth-value-capture-2026-12-09-morning": {
+      "label": "DefiLlama rolling Ethereum chain and app metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-09"
+    },
+    "ef-pqai-2-2026-12-08": {
+      "label": "Ethereum Foundation December 8 protocol-security priorities",
+      "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+      "accessedAt": "2026-12-09"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "The paired rolling ETH move was below 5%, and revised staking and fee observations did not establish a new regime or thesis-breaking event."
+      "The verified rolling move remains below 5%; new staking and preliminary ETF data are incremental rather than a confirmed regime change.",
+      "A new Ethereum Foundation priority shift and proposed execution-layer mainnet target warrant a protocol alert even though the market move is below 5%."
     ],
-    "confirmedVsUncertain": "U.S. ETH ETF outflow of USD 33.6 million on December 7 remained the latest completed Farside row; the December 8 row was not yet populated. No new base-layer compromise was verified; the prior application-security warning is not a new development. The proposed January Glamsterdam mainnet timing remains conditional, not an activation."
+    "confirmedVsUncertain": "The market quote, queue snapshots and visible ETF entries were verified. The December 8 ETF total remains incomplete. No thesis-breaking development was verified in the sources checked. Foundation priorities and active devnets are confirmed by the announcement; the execution-layer target is not a finalized schedule and the consensus-layer path is unsettled."
   }
 }
