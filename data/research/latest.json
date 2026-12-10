@@ -1,18 +1,79 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-09T19:58:47Z",
-  "accessDate": "2026-12-09",
+  "researchedAt": "2026-12-10T06:58:02Z",
+  "accessDate": "2026-12-10",
   "market": {
-    "ethUsd": 1513.63,
-    "change24h": 5.21,
-    "marketCapUsd": 185100000000,
-    "volume24hUsd": 11370000000,
+    "ethUsd": 1478.59,
+    "change24h": 4.15,
+    "marketCapUsd": 180820000000,
+    "volume24hUsd": 14160000000,
     "sourceIds": [
-      "eth-market-source-2026-12-09-evening"
+      "cmc-2026-12-10-morning"
     ],
-    "note": "CoinMarketCap December 9 at 18:57 UTC; paired spot and rolling return before the Fed decision."
+    "note": "CoinMarketCap paired ETH/USD spot and rolling 24-hour return at 05:15 UTC December 10."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-10-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,478.59 / +4.15% rolling 24h",
+      "summary": "CoinMarketCap's December 10 05:15 UTC paired observation shows a 4.15% rolling gain alongside a 10.03% seven-day decline, below the 5% current snapshot alert threshold.",
+      "sourceIds": [
+        "cmc-2026-12-10-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "A time-stamped provider reading can differ from other windows; it does not establish the reason for the move."
+    },
+    {
+      "id": "eth-etf-final-2026-12-09",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "USD 6.1M net inflows for December 9 U.S. spot ETH ETFs",
+      "summary": "Farside's populated December 9 row flipped positive after USD 10.3M outflows on December 8; USD 33.7M into ETHA outweighed two USD 13.8M outflows.",
+      "sourceIds": [
+        "farside-2026-12-10-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "One day of small net inflows does not establish durable buying."
+    },
+    {
+      "id": "eth-staking-2026-12-10-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,345,831 ETH in exits and partial requests vs. 411,894 ETH pending deposits",
+      "summary": "At 06:13 UTC the exit-side queue included 1,279,892 ETH in full exits and 65,939 ETH in partial requests.",
+      "sourceIds": [
+        "ethwatch-2026-12-10-morning"
+      ],
+      "confirmed": true,
+      "uncertainty": "These are queued requests, not executed sales or a direct measure of net staking flows."
+    },
+    {
+      "id": "eth-kernel-2026-12-09",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Foundation announces framework for prioritizing funding of Ethereum core work",
+      "summary": "The Ethereum Kernel maps the functions Ethereum relies on, estimates their funding needs and orders priorities for neutral support.",
+      "sourceIds": [
+        "ef-kernel-2026-12-09"
+      ],
+      "confirmed": true,
+      "uncertainty": "This is a coordination framework, not a funding guarantee, activation date, or deployed protocol upgrade."
+    },
+    {
+      "id": "eth-industry-pq-commitment-2026-12-09",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Blockchain Association and 83 organizations publish joint post-quantum commitment",
+      "summary": "The letter coordinates research and roadmap development across exchanges, payments and other digital-asset firms. It is separate from Ethereum's own protocol roadmap.",
+      "sourceIds": [
+        "ba-pq-letter-2026-12-09",
+        "reuters-ba-pq-2026-12-09"
+      ],
+      "confirmed": true,
+      "uncertainty": "A commitment is not deployed mitigation, proof of a practical breach, or a guarantee of coordinated upgrade timing."
+    },
     {
       "id": "eth-market-2026-12-09-evening",
       "catalyst": "market",
@@ -7343,6 +7404,36 @@
     }
   ],
   "sources": {
+    "cmc-2026-12-10-morning": {
+      "url": "https://coinmarketcap.com/cs/converter/ethereum/usd/",
+      "label": "CoinMarketCap paired ETH/USD snapshot December 10 05:15 UTC",
+      "accessedAt": "2026-12-10"
+    },
+    "farside-2026-12-10-morning": {
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "label": "Farside U.S. spot ETH ETF fund-level December 9 completed row",
+      "accessedAt": "2026-12-10"
+    },
+    "ethwatch-2026-12-10-morning": {
+      "url": "https://ethwatch.org/validator-queue/",
+      "label": "Ethwatch December 10 validator queue at 06:13 UTC",
+      "accessedAt": "2026-12-10"
+    },
+    "ef-kernel-2026-12-09": {
+      "url": "https://blog.ethereum.org/2026/12/09/introducing-kernel",
+      "label": "Ethereum Foundation Ethereum Kernel announcement",
+      "accessedAt": "2026-12-10"
+    },
+    "ba-pq-letter-2026-12-09": {
+      "url": "https://theblockchainassociation.org/posts/a-joint-industry-commitment-to-post-quantum-security",
+      "label": "Blockchain Association post-quantum industry commitment",
+      "accessedAt": "2026-12-10"
+    },
+    "reuters-ba-pq-2026-12-09": {
+      "url": "https://www.reuters.com/business/more-than-80-crypto-firms-jointly-commit-developing-post-quantum-security-2026-12-09/",
+      "label": "Reuters on 83 organizations joining the post-quantum commitment",
+      "accessedAt": "2026-12-10"
+    },
     "eth-market-source-2026-12-09-evening": {
       "label": "CoinMarketCap paired ETH/USD quote, 18:57 UTC",
       "url": "https://coinmarketcap.com/es/converter/ethereum/usd/",
@@ -10067,9 +10158,9 @@
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "CoinMarketCap's verified 18:57 UTC ETH/USD snapshot exceeded the 5% 24-hour-move alert threshold.",
-      "The December 8 ETF row is now complete. The Fed raised rates; this is cyclical liquidity evidence, not a thesis change."
+      "The new cross-industry security commitment and Ethereum Foundation core-funding coordination provide distinct, material implementation context.",
+      "The morning paired quote is below the 5% rolling move threshold; the prior session's move was already covered."
     ],
-    "confirmedVsUncertain": "The price/return, ETF row and Fed decision were verified. December 9 ETF flows remained incomplete, and the market snapshot predates the FOMC decision. No causal explanation or thesis-breaking development was verified."
+    "confirmedVsUncertain": "Verified the paired market snapshot, completed ETF row, validator queues and public coordination announcements. No completed mainnet mitigation, verified mainnet breach or new structural change is established; the ETF reversal is only one session."
   }
 }
