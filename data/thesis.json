@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1420.01,
-    "change24h": -2.03,
-    "capturedAt": "2026-12-09T06:25:00Z",
-    "source": "CoinMarketCap December 9 ETH/USD paired quote in canonical research; stored fallback, not live."
+    "price": 1513.63,
+    "change24h": 5.21,
+    "capturedAt": "2026-12-09T18:57:00Z",
+    "source": "CoinMarketCap paired ETH/USD quote in pinned December 9 research, 18:57 UTC before the Fed decision; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -139,8 +139,8 @@
       ],
       "path": [
         {
-          "label": "$1.48K",
-          "note": "December 7 morning research fallback; not live",
+          "label": "$1.51K",
+          "note": "December 9, 18:57 UTC pinned research fallback; not live",
           "active": true
         },
         {
@@ -291,8 +291,8 @@
       ],
       "path": [
         {
-          "label": "$1.48K",
-          "note": "December 7 morning research fallback; not live",
+          "label": "$1.51K",
+          "note": "December 9, 18:57 UTC pinned research fallback; not live",
           "active": true
         },
         {
@@ -347,6 +347,10 @@
         {
           "label": "Bitmine November 30 SEC exhibit: treasury and staking",
           "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226054588/ex99-1.htm"
+        },
+        {
+          "label": "Farside US spot ether ETF flow table, completed December 8 row",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
         }
       ],
       "targets": {
@@ -463,6 +467,14 @@
         {
           "label": "MarketWatch Treasury yields following Chicago survey",
           "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/treasury-yields-rise-as-business-activity-in-chicago-provides-a-preview-of-upcoming-national-data-MRcpNcOBsCcE12XljSRr"
+        },
+        {
+          "label": "Federal Reserve December 9 FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "Federal Reserve December 9 economic projections",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
         }
       ],
       "targets": {
@@ -470,9 +482,9 @@
           "status": "red",
           "score": 0.02,
           "weight": 15,
-          "short": "Elevated yields and oil risk remain cyclical headwinds.",
+          "short": "The Fed raised rates to 4.00%–4.25% on December 9.",
           "summary": "Restrictive liquidity is the clearest near-term headwind to the $5K path.",
-          "evidence": "The latest research shows the U.S. 10-year yield near 4.98% intraday November 30 and Brent at $94.28 (+4.25%) at 17:27 UTC December 1. Higher energy prices can complicate disinflation; the duration and pass-through are unknown, with no new Fed decision recorded.",
+          "evidence": "The Fed raised its target range 25 basis points to 4.00%–4.25% on December 9 and maintained its ample-reserves policy. This is a cyclical liquidity headwind; it does not change the separate structural debasement assessment.",
           "why": "ETH generally benefits when yields fall, the dollar weakens, and global liquidity expands.",
           "greenTrigger": "Hike risk fades, inflation trends lower, and markets price durable easing.",
           "redTrigger": "Additional hikes, higher real yields, or renewed dollar strength."
@@ -481,9 +493,9 @@
           "status": "red",
           "score": 0.01,
           "weight": 13,
-          "short": "Elevated yields and oil risk remain cyclical headwinds.",
+          "short": "The Fed raised rates to 4.00%–4.25% on December 9.",
           "summary": "A durable $10K path likely needs materially easier liquidity or extraordinary ETH-specific demand.",
-          "evidence": "The latest research shows the U.S. 10-year yield near 4.98% intraday November 30 and Brent at $94.28 (+4.25%) at 17:27 UTC December 1. Higher energy prices can complicate disinflation; the duration and pass-through are unknown, with no new Fed decision recorded.",
+          "evidence": "The Fed raised its target range 25 basis points to 4.00%–4.25% on December 9 and maintained its ample-reserves policy. This is a cyclical liquidity headwind; it does not change the separate structural debasement assessment.",
           "why": "$10K likely needs a sustained regime of lower real yields, easier dollar liquidity, or genuine global monetary expansion.",
           "greenTrigger": "A multi-quarter easing cycle, falling real yields, a weaker dollar, and expanding global liquidity.",
           "redTrigger": "Structurally high real yields, renewed inflation, or repeated tightening cycles."
@@ -747,6 +759,10 @@
         {
           "label": "The Defiant overnight broad crypto selloff and third-party liquidation data",
           "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17"
+        },
+        {
+          "label": "CoinMarketCap paired ETH/USD quote, 18:57 UTC",
+          "url": "https://coinmarketcap.com/es/converter/ethereum/usd/"
         }
       ],
       "targets": {
@@ -754,9 +770,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "December 9 research quote: $1,420.01, down 2.03% over 24 hours.",
-          "summary": "The near-term market path weakened further and requires a durable reclaim before momentum can support $5K.",
-          "evidence": "The latest pinned CoinMarketCap quote was captured at 06:25 UTC. It is the dashboard fallback, not a live quote. The move does not establish a durable recovery.",
+          "short": "December 9 fallback: $1,513.63, up 5.21% over 24 hours.",
+          "summary": "A short rebound did not reclaim the confirmation zone or reverse the weekly decline.",
+          "evidence": "The pinned CoinMarketCap snapshot at 18:57 UTC on December 9 pairs $1,513.63 with a 5.21% 24-hour gain and a 9.03% weekly decline. The quote precedes the Fed decision, is a stored fallback rather than live, and is not proof of sustained recovery.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -765,9 +781,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "December 9 research quote: $1,420.01, down 2.03% over 24 hours.",
+          "short": "December 9 fallback: $1,513.63, up 5.21% over 24 hours.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "The latest pinned CoinMarketCap quote was captured at 06:25 UTC. It is the dashboard fallback, not a live quote. The move does not establish a durable recovery.",
+          "evidence": "The pinned CoinMarketCap snapshot at 18:57 UTC on December 9 pairs $1,513.63 with a 5.21% 24-hour gain and a 9.03% weekly decline. The quote precedes the Fed decision, is a stored fallback rather than live, and is not proof of sustained recovery.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
@@ -800,7 +816,7 @@
           "weight": 11,
           "short": "App fees remain distinct from Ethereum chain revenue.",
           "summary": "Ethereum adoption helps the $5K case, but not every unit of ecosystem growth becomes demand for ETH.",
-          "evidence": "DefiLlama's pinned 24-hour snapshot showed $74,144 in Ethereum chain revenue versus $5.58M in app fees. Neither measure establishes direct ETH-holder cash flow or durable ETH value capture.",
+          "evidence": "DefiLlama's pinned 24-hour snapshot showed $80,991 in Ethereum chain revenue versus $5.62M in app fees. These are different measures: neither establishes ETH-holder cash flow or durable ETH-specific capture.",
           "why": "$5K does not require perfect capture, but it does require investors to believe ETH retains monetary, collateral, and settlement value.",
           "greenTrigger": "Staking, collateral use, L1 settlement, blobs, and fee burn strengthen together as activity grows.",
           "redTrigger": "Usage grows while ETH demand, fee burn, collateral share, and monetary premium stagnate."
@@ -811,7 +827,7 @@
           "weight": 20,
           "short": "Durable, direct ETH value capture remains unproven.",
           "summary": "Ethereum can win as infrastructure while ETH underperforms if the asset captures too little of the network’s economic value.",
-          "evidence": "DefiLlama's pinned 24-hour snapshot showed $74,144 in Ethereum chain revenue versus $5.58M in app fees. Neither measure establishes direct ETH-holder cash flow or durable ETH value capture.",
+          "evidence": "DefiLlama's pinned 24-hour snapshot showed $80,991 in Ethereum chain revenue versus $5.62M in app fees. These are different measures: neither establishes ETH-holder cash flow or durable ETH-specific capture.",
           "why": "$10K needs ETH to function as widely held productive capital: staked, used as institutional collateral, demanded for settlement, and valued for monetary premium.",
           "greenTrigger": "Rising settlement and blob demand, durable net burn or scarcity, expanding ETH collateral use, and institutional treatment as productive capital.",
           "redTrigger": "Ethereum becomes dominant infrastructure while fees, burn, collateral demand, and monetary premium accrue weakly to ETH."
