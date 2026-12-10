@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-09T14:47:46Z",
+  "evaluatedAt": "2026-12-10T14:14:34Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-final-2026-12-08",
       "eth-etf-flow-2026-12-09-morning",
       "eth-etf-flow-2026-12-07-final",
       "eth-etf-2026-12-05-morning",
@@ -148,6 +149,7 @@
       "bitmine-eth-holdings-2026-09-20"
     ],
     "macro": [
+      "eth-fed-hike-2026-12-09-evening",
       "eth-macro-oil-2026-12-01-evening",
       "eth-macro-2026-11-30-evening",
       "eth-macro-2026-11-27-morning",
@@ -266,6 +268,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-09-evening",
       "eth-market-2026-12-09-morning",
       "eth-market-2026-12-08-morning",
       "eth-market-2026-12-07-morning",
@@ -304,6 +307,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-09-evening",
       "eth-value-capture-2026-12-09-morning",
       "eth-value-capture-2026-12-08-morning",
       "eth-value-capture-2026-12-07-morning",
@@ -346,5 +350,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49). Farside's now-complete December 8 row shows $10.3M net outflows versus $33.6M on December 7; a smaller outflow is not new institutional demand. The pinned spot quote was $1,420.01 (-2.03% over 24 hours). Exit and partial-withdrawal requests reached 1.22M ETH versus 0.45M pending deposits, a headwind but not executed selling. Keep cyclical Fed/liquidity distinct from structural fiscal and monetary debasement. Independently maintain 22% for $10K by end-2029 (weighted signal 35). The Foundation's post-quantum and post-AI priority and running devnets are constructive, but the proposed Q1 2027 Hegotá execution-layer path is not activated and the consensus-layer path remains unsettled. No base-layer impairment is established. More application activity is not enough for $10K: the pinned $74,144 chain-revenue versus $5.58M app-fee comparison does not establish ETH-specific settlement, collateral, staking, scarcity or monetary demand. No catalyst band, score or probability changes. Probabilities are subjective target-touch estimates."
+  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49). The pinned pre-Fed rebound to $1,513.63 (+5.21% over 24 hours, down 9.03% over seven days) does not confirm recovery. The last completed row in pinned Farside research is December 8, with $10.3M in net outflows versus $33.6M on December 7. A smaller outflow is not renewed demand. Prior elevated exit and partial-withdrawal requests are not executed sales. The Fed's December 9 quarter-point hike to 4.00%–4.25% reinforces the existing red cyclical liquidity reading, separately from structural debasement. Independently maintain 22% for $10K by end-2029 (weighted signal 35). The Foundation's post-quantum roadmap and devnets are constructive but do not establish deployed protections or a base-layer impairment. The $80,991 chain-revenue versus $5.62M app-fee snapshot does not establish durable ETH-specific demand through settlement, collateral, staking, scarcity or other monetary use; this remains a requirement for $10K. No catalyst band, score or probability changes. These probabilities are subjective target-touch estimates."
 }
