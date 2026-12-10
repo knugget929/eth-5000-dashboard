@@ -1,18 +1,90 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-09T19:58:47Z",
-  "accessDate": "2026-12-09",
+  "researchedAt": "2026-12-10T19:08:08Z",
+  "accessDate": "2026-12-10",
   "market": {
-    "ethUsd": 1513.63,
-    "change24h": 5.21,
-    "marketCapUsd": 185100000000,
-    "volume24hUsd": 11370000000,
+    "ethUsd": 1463.1,
+    "change24h": -3.3,
+    "marketCapUsd": 178920000000,
+    "volume24hUsd": 11230000000,
     "sourceIds": [
-      "eth-market-source-2026-12-09-evening"
+      "eth-market-source-2026-12-10-evening"
     ],
-    "note": "CoinMarketCap December 9 at 18:57 UTC; paired spot and rolling return before the Fed decision."
+    "note": "CoinMarketCap December 10 at 19:00 UTC: paired spot quote and rolling 24-hour return."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-10-evening",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,463.10 / -3.30% rolling 24h",
+      "summary": "CoinMarketCap's 19:00 UTC pair showed a 3.30% rolling decline and a 7.18% weekly decline.",
+      "sourceIds": [
+        "eth-market-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "A timestamped quote is not live, and the spot move does not establish a cause or thesis break."
+    },
+    {
+      "id": "eth-institutional-2026-12-10-evening",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "USD 6.1M U.S. spot ETH ETF net inflows, completed December 9 row",
+      "summary": "Farside lists a completed $6.1M net inflow after $10.3M net outflows December 8. December 10's fund columns remained unpopulated when checked.",
+      "sourceIds": [
+        "eth-institutional-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "One inflow session is not sustained demand; a displayed zero total with blank constituent cells does not establish zero flows."
+    },
+    {
+      "id": "eth-staking-2026-12-10-evening",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,396,767 ETH exit queue versus 406,999 ETH entry queue",
+      "summary": "Validator Queue reported a roughly 3.4-to-1 exit-to-entry balance in its accessible December 10 snapshot.",
+      "sourceIds": [
+        "eth-staking-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queued ETH does not show completed withdrawals or market sales; the dashboard's separately displayed consolidation queue is excluded."
+    },
+    {
+      "id": "eth-protocol-2026-12-10-evening",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Ethereum Foundation publishes early Kernel framework",
+      "summary": "The Foundation outlined core protocol and access functions for neutral funding and maintenance, including independent clients, hardening and resilience, and proposes periodic review starting Q2 2027.",
+      "sourceIds": [
+        "eth-protocol-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Publication of a framework does not establish funded commitments, deployed protections or a network incident."
+    },
+    {
+      "id": "eth-macro-2026-12-10-evening",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "November CPI -0.1% month on month; core +0.2%; 3.7% and 2.9% year on year",
+      "summary": "The BLS reported a gasoline-led headline decline and still-rising core inflation following the December 9 Fed hike.",
+      "sourceIds": [
+        "eth-macro-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "A single inflation release does not establish easier cyclical liquidity or stronger structural debasement demand; the Fed's policy path is not predetermined."
+    },
+    {
+      "id": "eth-value-capture-2026-12-10-evening",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 341,085 rolling network revenue versus USD 7.29M application fees",
+      "summary": "In one accessible Ethereum DeFiLlama snapshot chain revenue remained much smaller than application fees.",
+      "sourceIds": [
+        "eth-value-capture-source-2026-12-10-evening"
+      ],
+      "confirmed": true,
+      "uncertainty": "Daily revenue is volatile and application fees are not ETH-holder cash flow or evidence on their own of durable ETH settlement, collateral, staking, or scarcity demand."
+    },
     {
       "id": "eth-market-2026-12-09-evening",
       "catalyst": "market",
@@ -10062,14 +10134,44 @@
       "label": "Ethereum Foundation December 8 protocol-security priorities",
       "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
       "accessedAt": "2026-12-09"
+    },
+    "eth-market-source-2026-12-10-evening": {
+      "label": "CoinMarketCap paired ETH/USD quote at 19:00 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-10"
+    },
+    "eth-institutional-source-2026-12-10-evening": {
+      "label": "Farside U.S. spot ETH ETF flows, all data",
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "accessedAt": "2026-12-10"
+    },
+    "eth-staking-source-2026-12-10-evening": {
+      "label": "Validator Queue: Ethereum entry and exit queue balances",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-10"
+    },
+    "eth-protocol-source-2026-12-10-evening": {
+      "label": "Ethereum Foundation: Introducing the Ethereum Kernel",
+      "url": "https://blog.ethereum.org/2026/12/09/introducing-kernel",
+      "accessedAt": "2026-12-10"
+    },
+    "eth-macro-source-2026-12-10-evening": {
+      "label": "BLS: November 2026 consumer price index release",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
+      "accessedAt": "2026-12-10"
+    },
+    "eth-value-capture-source-2026-12-10-evening": {
+      "label": "DeFiLlama Ethereum chain and application fee dashboard",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-10"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "CoinMarketCap's verified 18:57 UTC ETH/USD snapshot exceeded the 5% 24-hour-move alert threshold.",
-      "The December 8 ETF row is now complete. The Fed raised rates; this is cyclical liquidity evidence, not a thesis change."
+      "The paired ETH move was below 5%. The completed ETF row and entry–exit imbalance sharpen the evidence; no durable demand reversal or major thesis break was verified.",
+      "The Foundation's maintenance framework is not deployment. The CPI print was a cyclical liquidity input, not a new structural debasement signal."
     ],
-    "confirmedVsUncertain": "The price/return, ETF row and Fed decision were verified. December 9 ETF flows remained incomplete, and the market snapshot predates the FOMC decision. No causal explanation or thesis-breaking development was verified."
+    "confirmedVsUncertain": "The paired market quote, final December 9 ETF row, public queue dashboard, Ethereum Foundation framework and BLS release were verified. December 10 ETF entries were incomplete; no executed selling, durable value capture, or causation was established."
   }
 }
