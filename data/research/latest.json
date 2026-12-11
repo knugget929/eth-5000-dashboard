@@ -1,18 +1,43 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-11T06:06:51Z",
+  "researchedAt": "2026-12-11T19:53:38.000Z",
   "accessDate": "2026-12-11",
   "market": {
-    "ethUsd": 1446.15,
-    "change24h": -2.17,
+    "ethUsd": 1440.8,
+    "change24h": -1.96,
     "marketCapUsd": 176850000000,
     "volume24hUsd": 9200000000,
     "sourceIds": [
+      "eth-market-2026-12-11-evening-source",
       "eth-market-2026-12-11-morning-source"
     ],
-    "note": "CoinMarketCap December 11 05:55 UTC; paired quote and rolling change."
+    "note": "CoinMarketCap December 11 19:35 UTC spot and rolling change. Market cap and trading volume are the retained 05:55 UTC morning snapshot, not figures from the newer quote."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-11-evening",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,440.80 / −1.96% rolling 24h",
+      "summary": "The same timestamped CoinMarketCap snapshot pairs the ETH/USD quote with the rolling return.",
+      "sourceIds": [
+        "eth-market-2026-12-11-evening-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Below the 5% alert threshold. This does not attribute the decline to a specific cause."
+    },
+    {
+      "id": "eth-etf-completed-2026-12-10",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "+USD 19.1M net U.S. spot ETH ETF flow on December 10",
+      "summary": "The now-populated Farside row reverses the morning’s incomplete −$67.3M reading after BlackRock ETHA reported +$86.4M and ETHB reported zero. December 11 did not yet have populated fund entries.",
+      "sourceIds": [
+        "eth-etf-completed-2026-12-10-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "One completed provider row does not establish a durable demand trend. The blank December 11 row is not zero verified flows."
+    },
     {
       "id": "eth-market-2026-12-11-morning",
       "catalyst": "market",
@@ -10255,14 +10280,24 @@
       "label": "Ethlabs: pq-orbit proposal, not adopted policy",
       "url": "https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718",
       "accessedAt": "2026-12-11"
+    },
+    "eth-market-2026-12-11-evening-source": {
+      "label": "CoinMarketCap ETH/USD pair, December 11 19:35 UTC",
+      "url": "https://coinmarketcap.com/es/currencies/ethereum/eth/usd/",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-etf-completed-2026-12-10-source": {
+      "label": "Farside U.S. Ethereum ETF flow table, completed December 10 row",
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "accessedAt": "2026-12-11"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "Ethereum's December 10 protocol call brought post-quantum registration into scheduled scope and deferred several other proposals.",
-      "The ETH spot move did not reach 5%; the ETF subtotal is provisional. No mainnet security failure or evidence of durable ETH value capture was established."
+      "No new major Ethereum development after prior coverage, no 5% rolling move, and no thesis-breaking evidence.",
+      "The completed December 10 ETF session supersedes the prior provisional subtotal; no scored judgment was changed."
     ],
-    "confirmedVsUncertain": "Call decisions, the spot pair, and the reported provider snapshots are sourced; neither pq-orbit nor full quantum-resistant consensus is deployed. ETF subtotal requires the remaining entries. Queued exits do not imply actual selling."
+    "confirmedVsUncertain": "CoinMarketCap’s paired quote and the populated December 10 Farside row are sourced. December 11 ETF flows were not verified; no causal claim or sustained institutional trend is inferred."
   }
 }
