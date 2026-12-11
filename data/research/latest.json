@@ -1,18 +1,79 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-10T19:08:08Z",
-  "accessDate": "2026-12-10",
+  "researchedAt": "2026-12-11T06:06:51Z",
+  "accessDate": "2026-12-11",
   "market": {
-    "ethUsd": 1463.1,
-    "change24h": -3.3,
-    "marketCapUsd": 178920000000,
-    "volume24hUsd": 11230000000,
+    "ethUsd": 1446.15,
+    "change24h": -2.17,
+    "marketCapUsd": 176850000000,
+    "volume24hUsd": 9200000000,
     "sourceIds": [
-      "eth-market-source-2026-12-10-evening"
+      "eth-market-2026-12-11-morning-source"
     ],
-    "note": "CoinMarketCap December 10 at 19:00 UTC: paired spot quote and rolling 24-hour return."
+    "note": "CoinMarketCap December 11 05:55 UTC; paired quote and rolling change."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-11-morning",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,446.15 / -2.17% rolling 24h",
+      "summary": "CoinMarketCap's 05:55 UTC snapshot pairs the quote with a 2.17% rolling decline.",
+      "sourceIds": [
+        "eth-market-2026-12-11-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Below the 5% alert threshold; not a live quote or proof that tighter liquidity caused the move."
+    },
+    {
+      "id": "eth-etf-provisional-2026-12-10",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "Provisional −USD 67.3M December 10 U.S. spot ETH ETF flow subtotal",
+      "summary": "Farside showed −$67.3M for December 10 from populated entries; the two BlackRock columns remained blank. The prior completed December 9 session was +$6.1M.",
+      "sourceIds": [
+        "eth-etf-provisional-2026-12-10-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "The incomplete subtotal can change and cannot be presented as final or as evidence of a sustained allocator trend."
+    },
+    {
+      "id": "eth-staking-2026-12-11-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,499,866 ETH exit queue vs. 500,272 ETH entry queue",
+      "summary": "The available Validator Queue December 11 snapshot showed almost three times as much ETH queued for exit as queued to stake; consolidation was listed separately.",
+      "sourceIds": [
+        "eth-staking-2026-12-11-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queue figures are not executed withdrawals, net spot sales or evidence of the identity of holders."
+    },
+    {
+      "id": "eth-hegota-scope-2026-12-10",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "Hegotá scope narrowed; post-quantum material registration moved to scheduled for inclusion",
+      "summary": "The December 10 consensus-layer call notes list deferred noncritical proposals and show EIP-8483 (post-quantum material registration) moving to scheduled for inclusion. The contemporaneous pq-orbit proposal discusses a faster route for consensus signatures.",
+      "sourceIds": [
+        "eth-hegota-scope-2026-12-10-source",
+        "eth-pq-orbit-2026-12-10-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Planning and registration are not deployment or proof of fully quantum-resistant consensus. Orbit design, timing, testnet QA and outstanding tradeoffs remain unsettled; no mainnet compromise was established."
+    },
+    {
+      "id": "eth-value-capture-2026-12-11-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 60,285 chain revenue vs. USD 12.29M app fees over 24h",
+      "summary": "The accessible DefiLlama snapshot separates Ethereum chain revenue from application fees and still shows app fees materially larger.",
+      "sourceIds": [
+        "eth-value-capture-2026-12-11-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "These are non-identical measures. A one-day snapshot does not establish durable capture through staking, collateral, scarcity, fees, or settlement."
+    },
     {
       "id": "eth-market-2026-12-10-evening",
       "catalyst": "market",
@@ -10164,14 +10225,44 @@
       "label": "DeFiLlama Ethereum chain and application fee dashboard",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-10"
+    },
+    "eth-market-2026-12-11-morning-source": {
+      "label": "CoinMarketCap ETH/USD paired snapshot at 05:55 UTC",
+      "url": "https://coinmarketcap.com/es/converter/ethereum/usd/",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-etf-provisional-2026-12-10-source": {
+      "label": "Farside US Ethereum ETF flow table",
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-staking-2026-12-11-morning-source": {
+      "label": "Validator Queue Ethereum entry and exit balances",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-hegota-scope-2026-12-10-source": {
+      "label": "December 10 Ethereum All Core Devs consensus call #193",
+      "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-193-december-10-2026/30538",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-value-capture-2026-12-11-morning-source": {
+      "label": "DefiLlama Ethereum dashboard, chain and application metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-11"
+    },
+    "eth-pq-orbit-2026-12-10-source": {
+      "label": "Ethlabs: pq-orbit proposal, not adopted policy",
+      "url": "https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718",
+      "accessedAt": "2026-12-11"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "The paired ETH move was below 5%. The completed ETF row and entry–exit imbalance sharpen the evidence; no durable demand reversal or major thesis break was verified.",
-      "The Foundation's maintenance framework is not deployment. The CPI print was a cyclical liquidity input, not a new structural debasement signal."
+      "Ethereum's December 10 protocol call brought post-quantum registration into scheduled scope and deferred several other proposals.",
+      "The ETH spot move did not reach 5%; the ETF subtotal is provisional. No mainnet security failure or evidence of durable ETH value capture was established."
     ],
-    "confirmedVsUncertain": "The paired market quote, final December 9 ETF row, public queue dashboard, Ethereum Foundation framework and BLS release were verified. December 10 ETF entries were incomplete; no executed selling, durable value capture, or causation was established."
+    "confirmedVsUncertain": "Call decisions, the spot pair, and the reported provider snapshots are sourced; neither pq-orbit nor full quantum-resistant consensus is deployed. ETF subtotal requires the remaining entries. Queued exits do not imply actual selling."
   }
 }
