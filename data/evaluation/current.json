@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-11T14:49:54Z",
+  "evaluatedAt": "2026-12-12T14:58:07.000Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,8 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-etf-completed-2026-12-11",
+      "eth-etf-completed-2026-12-10",
       "eth-etf-provisional-2026-12-10",
       "eth-etf-final-2026-12-08",
       "eth-etf-flow-2026-12-09-morning",
@@ -230,6 +232,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-staking-2026-12-12-morning",
       "eth-staking-2026-12-11-morning",
       "eth-staking-2026-12-09-morning",
       "eth-staking-2026-12-08-morning",
@@ -272,6 +275,8 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-12-morning",
+      "eth-market-2026-12-11-evening",
       "eth-market-2026-12-11-morning",
       "eth-market-2026-12-09-evening",
       "eth-market-2026-12-09-morning",
@@ -312,6 +317,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-12-morning",
       "eth-value-capture-2026-12-11-morning",
       "eth-value-capture-2026-12-09-evening",
       "eth-value-capture-2026-12-09-morning",
@@ -356,5 +362,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain 50% for $5K by end-2027 (weighted signal 49). The pinned $1,446.15 quote is down 2.17% over 24 hours and is not market confirmation. December 9 spot-ETF inflows of $6.1M and a negative but incomplete December 10 subtotal do not show a durable allocator trend. Exit requests are roughly three times entry requests, but are not executed sales. A gasoline-led CPI decline with rising core and the existing Fed rate hike do not establish looser cyclical funding. Keep that separate from structural debasement. Independently maintain 22% for $10K by end-2029 (weighted signal 35). Scheduling post-quantum registration is execution progress but not deployment or proof of a thesis break. The latest network-revenue/application-fee split does not establish durable ETH-specific settlement, collateral, staking, scarcity or monetary demand, which remains necessary for $10K. No catalyst band, score or probability changes. These are subjective target-touch estimates."
+  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49): the modest +0.86% rolling rebound on the $1,462.30 paired snapshot and completed ETF flows of +$19.1M and −$3.0M do not confirm sustained demand. Staking and tokenization support the moderate case, but exits outnumber entries and December 9 policy tightening still weighs on cyclical liquidity. That is separate from the structural debasement thesis. Independently maintain $10K at 22% by end-2029 (weighted signal 35): mixed short-run flows and a larger exit queue do not satisfy the higher institutional hurdle. Planned post-quantum registration is not deployment, and a single day of chain revenue versus app fees does not establish durable ETH value capture from settlement, collateral, staking, or scarcity. No scoring, color, probability, or history change; these are subjective target-touch estimates."
 }
