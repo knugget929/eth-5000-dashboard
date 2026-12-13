@@ -1,18 +1,56 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-12T07:00:48.000Z",
-  "accessDate": "2026-12-12",
+  "researchedAt": "2026-12-13T06:07:29.000Z",
+  "accessDate": "2026-12-13",
   "market": {
-    "ethUsd": 1462.3,
-    "change24h": 0.86,
-    "marketCapUsd": 178720000000,
-    "volume24hUsd": 1370000000,
+    "ethUsd": 1487.2,
+    "change24h": 2.01,
+    "marketCapUsd": 182070000000,
+    "volume24hUsd": 873660000,
     "sourceIds": [
-      "eth-market-2026-12-12-morning-source"
+      "eth-market-2026-12-13-morning-source-1",
+      "eth-market-2026-12-13-morning-source-2"
     ],
-    "note": "CoinGlass paired snapshot December 12 at 06:54 UTC. Volume is the provider’s tracked spot volume, not comparable to CoinMarketCap’s broader aggregate."
+    "note": "CoinGlass December 13 05:50 UTC paired spot and rolling return, cap and tracked spot volume; CoinMarketCap 05:37 UTC corroborates direction and approximate price, not the volume."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-13-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,487.20 / +2.01% rolling 24h",
+      "summary": "CoinGlass paired the quote and rolling return at 05:50 UTC; tracked spot volume was USD 873.66M, futures volume USD 12.93B, and open-interest-weighted funding +0.0015%. CoinMarketCap at 05:37 UTC independently displayed 1,486.21 and +1.84%.",
+      "sourceIds": [
+        "eth-market-2026-12-13-morning-source-1",
+        "eth-market-2026-12-13-morning-source-2"
+      ],
+      "confirmed": true,
+      "uncertainty": "Different provider coverage; tracked volume is not global. A below-threshold rebound is not evidence of durable spot demand."
+    },
+    {
+      "id": "eth-staking-2026-12-13-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,471,582 ETH exit queue vs. 408,572 ETH entry queue",
+      "summary": "Both queues are lower than the previous canonical morning check, but queued exits are approximately 3.6 times queued entries.",
+      "sourceIds": [
+        "eth-staking-2026-12-13-morning-source-1"
+      ],
+      "confirmed": true,
+      "uncertainty": "Retrieval date only, not a verified block timestamp. Queued exits do not prove executed withdrawals or sales."
+    },
+    {
+      "id": "eth-value-capture-2026-12-13-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 19,092 chain revenue vs. USD 4.18M app fees over 24h",
+      "summary": "The same DefiLlama display shows a large difference between chain revenue and application fees.",
+      "sourceIds": [
+        "eth-value-capture-2026-12-13-morning-source-1"
+      ],
+      "confirmed": true,
+      "uncertainty": "These provider measures are distinct, not holder cash flow; one day does not establish a lasting trend."
+    },
     {
       "id": "eth-market-2026-12-12-morning",
       "catalyst": "market",
@@ -10357,14 +10395,34 @@
       "label": "DefiLlama Ethereum chain and application metrics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-12"
+    },
+    "eth-market-2026-12-13-morning-source-1": {
+      "label": "CoinGlass December 13 05:50 UTC ETH snapshot",
+      "url": "https://www.coinglass.com/currencies/ETH?REL=OUTBOUND",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-market-2026-12-13-morning-source-2": {
+      "label": "CoinMarketCap December 13 05:37 UTC ETH/USD cross-check",
+      "url": "https://coinmarketcap.com/es/converter/ethereum/usd/",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-staking-2026-12-13-morning-source-1": {
+      "label": "Validator Queue Ethereum entry and exit",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-value-capture-2026-12-13-morning-source-1": {
+      "label": "DefiLlama Ethereum chain revenue and app fees",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-13"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "The rolling ETH move is below 5%; no new verified major Ethereum or thesis-breaking event after prior coverage.",
-      "The now-complete December 11 ETF row, paired spot quote, staking imbalance, and chain/app metrics refresh evidence but do not change scored judgments."
+      "No >=5% paired 24-hour move, fresh major Ethereum development, or verified thesis-breaking event.",
+      "The last completed ETF session remains Friday December 11 (−$3.0M). Weekend absence is not zero flow. New staking and application/network metrics do not establish a structural change."
     ],
-    "confirmedVsUncertain": "Public provider reports are dated or labeled as retrieved. Delayed ETF flows and queued stake are not real-time demand or selling, and app fees are not ETH-holder cash flow."
+    "confirmedVsUncertain": "Dated price/return and December 11 ETF rows are sourced; queue and fee metrics are retrieved snapshots. They do not identify selling, durable ETH capture, or changes in Fed policy or structural monetary demand."
   }
 }
