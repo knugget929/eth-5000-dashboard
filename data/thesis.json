@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1462.3,
-    "change24h": 0.86,
-    "capturedAt": "2026-12-12T06:54:00Z",
-    "source": "CoinGlass paired ETH/USD quote in pinned December 12 research; stored fallback, not live."
+    "price": 1487.2,
+    "change24h": 2.01,
+    "capturedAt": "2026-12-13T05:50:00Z",
+    "source": "CoinGlass paired ETH/USD quote in pinned December 13 research; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -143,8 +143,8 @@
       ],
       "path": [
         {
-          "label": "$1.46K",
-          "note": "December 12, 06:54 UTC pinned research fallback; not live",
+          "label": "$1.49K",
+          "note": "December 13, 05:50 UTC pinned research fallback; not live",
           "active": true
         },
         {
@@ -299,8 +299,8 @@
       ],
       "path": [
         {
-          "label": "$1.46K",
-          "note": "December 12, 06:54 UTC pinned research fallback; not live",
+          "label": "$1.49K",
+          "note": "December 13, 05:50 UTC pinned research fallback; not live",
           "active": true
         },
         {
@@ -656,7 +656,7 @@
           "weight": 8,
           "short": "Exit queue remains more than triple the entry queue.",
           "summary": "Staking strengthens the case for ETH as productive digital capital.",
-          "evidence": "The December 12 retrieved display showed 1,522,109 ETH queued to exit and 470,357 ETH queued to enter. Consolidations are separate, and queued exits are not executed withdrawals or sales.",
+          "evidence": "The December 13 Validator Queue display showed 1,471,582 ETH queued to exit versus 408,572 ETH queued to enter, about 3.6 to 1. This is a retrieved display, not a verified block timestamp; queued exits are not executed withdrawals or sales.",
           "why": "Staking adds a native yield component and locks ETH into network security, reducing immediately liquid supply.",
           "greenTrigger": "Staking-enabled products gain share and regulatory treatment becomes clearer.",
           "redTrigger": "Risk-free yields stay far above staking yields or staking regulation deteriorates."
@@ -667,7 +667,7 @@
           "weight": 7,
           "short": "Exit queue remains more than triple the entry queue.",
           "summary": "The stretch thesis benefits if ETH is widely understood as productive collateral with native yield.",
-          "evidence": "The December 12 retrieved display showed 1,522,109 ETH queued to exit and 470,357 ETH queued to enter. Consolidations are separate, and queued exits are not executed withdrawals or sales.",
+          "evidence": "The December 13 Validator Queue display showed 1,471,582 ETH queued to exit versus 408,572 ETH queued to enter, about 3.6 to 1. This is a retrieved display, not a verified block timestamp; queued exits are not executed withdrawals or sales.",
           "why": "Large-scale staking can reduce liquid float, deepen ETH’s monetary role, and make ownership economically distinct from non-yielding assets.",
           "greenTrigger": "Institutional staking becomes standard, participation grows safely, and ETH is widely used as collateral.",
           "redTrigger": "Staking centralizes excessively, yields compress without offsetting demand, or regulation limits access."
@@ -794,9 +794,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "December 12 fallback: $1,462.30, up 0.86% over 24 hours.",
+          "short": "December 13 fallback: $1,487.20, up 2.01% over 24 hours.",
           "summary": "A short rebound did not reclaim the confirmation zone or reverse the weekly decline.",
-          "evidence": "CoinGlass paired price and rolling return at 06:54 UTC on December 12. This is the stored fallback, not live. Mildly positive tape does not establish a sustained spot-led recovery or reclaim the model’s confirmation zones.",
+          "evidence": "CoinGlass paired price and rolling return at 05:50 UTC on December 13. CoinMarketCap at 05:37 UTC corroborated the direction and approximate price ($1,486.21; +1.84%). This is the stored fallback, not live; the bounce does not confirm a sustained spot-led recovery.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -805,9 +805,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "December 12 fallback: $1,462.30, up 0.86% over 24 hours.",
+          "short": "December 13 fallback: $1,487.20, up 2.01% over 24 hours.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "CoinGlass paired price and rolling return at 06:54 UTC on December 12. This is the stored fallback, not live. Mildly positive tape does not establish a sustained spot-led recovery or reclaim the model’s confirmation zones.",
+          "evidence": "CoinGlass paired price and rolling return at 05:50 UTC on December 13. CoinMarketCap at 05:37 UTC corroborated the direction and approximate price ($1,486.21; +1.84%). This is the stored fallback, not live; the bounce does not confirm a sustained spot-led recovery.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
@@ -840,7 +840,7 @@
           "weight": 11,
           "short": "Network revenue and application fees remain distinct.",
           "summary": "Ethereum adoption helps the $5K case, but not every unit of ecosystem growth becomes demand for ETH.",
-          "evidence": "The pinned December 12 DefiLlama display showed $56,427 of 24-hour chain revenue and $5.27M of application fees. These metrics are distinct and do not on their own establish durable ETH-denominated settlement, collateral, staking demand, net scarcity or monetary capture.",
+          "evidence": "The pinned December 13 DefiLlama display showed $19,092 of 24-hour chain revenue and $4.18M of application fees. These are distinct measures, not holder cash flow. One observation does not establish durable ETH-denominated settlement, collateral, staking demand, or monetary capture.",
           "why": "$5K does not require perfect capture, but it does require investors to believe ETH retains monetary, collateral, and settlement value.",
           "greenTrigger": "Staking, collateral use, L1 settlement, blobs, and fee burn strengthen together as activity grows.",
           "redTrigger": "Usage grows while ETH demand, fee burn, collateral share, and monetary premium stagnate."
@@ -851,7 +851,7 @@
           "weight": 20,
           "short": "Network revenue and application fees remain distinct.",
           "summary": "Ethereum can win as infrastructure while ETH underperforms if the asset captures too little of the network’s economic value.",
-          "evidence": "The pinned December 12 DefiLlama display showed $56,427 of 24-hour chain revenue and $5.27M of application fees. These metrics are distinct and do not on their own establish durable ETH-denominated settlement, collateral, staking demand, net scarcity or monetary capture.",
+          "evidence": "The pinned December 13 DefiLlama display showed $19,092 of 24-hour chain revenue and $4.18M of application fees. These are distinct measures, not holder cash flow. One observation does not establish durable ETH-denominated settlement, collateral, staking demand, or monetary capture.",
           "why": "$10K needs ETH to function as widely held productive capital: staked, used as institutional collateral, demanded for settlement, and valued for monetary premium.",
           "greenTrigger": "Rising settlement and blob demand, durable net burn or scarcity, expanding ETH collateral use, and institutional treatment as productive capital.",
           "redTrigger": "Ethereum becomes dominant infrastructure while fees, burn, collateral demand, and monetary premium accrue weakly to ETH."

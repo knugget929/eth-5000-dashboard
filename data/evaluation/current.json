@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-12T14:58:07.000Z",
+  "evaluatedAt": "2026-12-13T14:37:04.000Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -232,6 +232,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-staking-2026-12-13-morning",
       "eth-staking-2026-12-12-morning",
       "eth-staking-2026-12-11-morning",
       "eth-staking-2026-12-09-morning",
@@ -275,6 +276,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-13-morning",
       "eth-market-2026-12-12-morning",
       "eth-market-2026-12-11-evening",
       "eth-market-2026-12-11-morning",
@@ -317,6 +319,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-value-capture-2026-12-13-morning",
       "eth-value-capture-2026-12-12-morning",
       "eth-value-capture-2026-12-11-morning",
       "eth-value-capture-2026-12-09-evening",
@@ -362,5 +365,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49): the modest +0.86% rolling rebound on the $1,462.30 paired snapshot and completed ETF flows of +$19.1M and −$3.0M do not confirm sustained demand. Staking and tokenization support the moderate case, but exits outnumber entries and December 9 policy tightening still weighs on cyclical liquidity. That is separate from the structural debasement thesis. Independently maintain $10K at 22% by end-2029 (weighted signal 35): mixed short-run flows and a larger exit queue do not satisfy the higher institutional hurdle. Planned post-quantum registration is not deployment, and a single day of chain revenue versus app fees does not establish durable ETH value capture from settlement, collateral, staking, or scarcity. No scoring, color, probability, or history change; these are subjective target-touch estimates."
+  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49). The paired $1,487.20 quote rose 2.01% over 24 hours but does not confirm a sustained spot recovery. The last completed U.S. spot ETF session was −$3.0M on December 11; no weekend session is assumed. Staking and tokenization still support the moderate case, but queued exits exceed entries and December 9 tightening remains a cyclical liquidity headwind, separate from structural debasement. Independently maintain $10K at 22% by end-2029 (weighted signal 35). The rebound and short-run institutional evidence do not satisfy the higher hurdle. The queue is not executed selling; one reading of $19,092 chain revenue versus $4.18M app fees does not establish durable ETH settlement, collateral, staking, or monetary demand. No scoring, color, probability, or history change; these are subjective target-touch estimates."
 }
