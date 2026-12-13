@@ -1,19 +1,45 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-13T06:07:29.000Z",
+  "researchedAt": "2026-12-13T19:44:06.000Z",
   "accessDate": "2026-12-13",
   "market": {
-    "ethUsd": 1487.2,
-    "change24h": 2.01,
-    "marketCapUsd": 182070000000,
-    "volume24hUsd": 873660000,
+    "ethUsd": 1478.44,
+    "change24h": 0.98,
+    "marketCapUsd": 180600000000,
+    "volume24hUsd": 1550000000,
     "sourceIds": [
-      "eth-market-2026-12-13-morning-source-1",
-      "eth-market-2026-12-13-morning-source-2"
+      "eth-market-2026-12-13-evening-source-1",
+      "eth-market-2026-12-13-evening-source-2"
     ],
-    "note": "CoinGlass December 13 05:50 UTC paired spot and rolling return, cap and tracked spot volume; CoinMarketCap 05:37 UTC corroborates direction and approximate price, not the volume."
+    "note": "ChainRegistry paired the spot quote and rolling return at 19:35:05 UTC; cap and tracked volume are rounded provider displays. Kinzan at 19:36 UTC displayed about USD 1,478 and +1.02%. Providers differ in coverage."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-13-evening",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,478.44 / +0.98% rolling 24h",
+      "summary": "ChainRegistry reported a 12-venue volume-weighted ETH aggregate; Kinzan independently displayed around USD 1,478 and +1.02%. The move was below the ETH alert threshold.",
+      "sourceIds": [
+        "eth-market-2026-12-13-evening-source-1",
+        "eth-market-2026-12-13-evening-source-2"
+      ],
+      "confirmed": true,
+      "uncertainty": "Tracked venues are not global; the comparison does not establish sustained spot demand."
+    },
+    {
+      "id": "eth-macro-energy-risk-2026-12-13-evening",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "Reported new Hormuz shipping risk; disruption unverified",
+      "summary": "Reuters reported Iranian statements alleging multiple tanker incidents and said it could not independently verify them. Sustained verified disruption could raise energy costs and near-term inflation risk.",
+      "sourceIds": [
+        "eth-macro-energy-risk-2026-12-13-evening-source-1",
+        "eth-macro-energy-risk-2026-12-13-evening-source-2"
+      ],
+      "confirmed": false,
+      "uncertainty": "No verified flow loss or causal ETH reaction; cyclical energy risk is not evidence of structural debasement or ETH capture."
+    },
     {
       "id": "eth-market-2026-12-13-morning",
       "catalyst": "market",
@@ -10415,14 +10441,35 @@
       "label": "DefiLlama Ethereum chain revenue and app fees",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-13"
+    },
+    "eth-market-2026-12-13-evening-source-1": {
+      "label": "ChainRegistry: volume-weighted ETH aggregate, December 13 at 19:35:05 UTC",
+      "url": "https://chainregistry.net/coins/ethereum?range=24h",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-market-2026-12-13-evening-source-2": {
+      "label": "Kinzan: paired ETH quote, December 13 at 19:36 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-macro-energy-risk-2026-12-13-evening-source-1": {
+      "label": "Reuters: reported Hormuz incidents not independently verified",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+      "accessedAt": "2026-12-13"
+    },
+    "eth-macro-energy-risk-2026-12-13-evening-source-2": {
+      "label": "EIA: economic importance of the Strait of Hormuz",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+      "accessedAt": "2026-12-13"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "No >=5% paired 24-hour move, fresh major Ethereum development, or verified thesis-breaking event.",
-      "The last completed ETF session remains Friday December 11 (−$3.0M). Weekend absence is not zero flow. New staking and application/network metrics do not establish a structural change."
+      "Paired ETH rolling move below 5%; no verified new major Ethereum event or thesis break.",
+      "Latest completed ETF observation remains Friday December 11 at −$3M. An absent Sunday row is not zero. Retrieved staking and fee evidence was not promoted to an independently new timestamp.",
+      "Hormuz remains contingent cyclical energy risk, not structural ETH evidence."
     ],
-    "confirmedVsUncertain": "Dated price/return and December 11 ETF rows are sourced; queue and fee metrics are retrieved snapshots. They do not identify selling, durable ETH capture, or changes in Fed policy or structural monetary demand."
+    "confirmedVsUncertain": "Dated public spot and completed ETF figures are available. Shipping claims and any causal ETH reaction remain unverified."
   }
 }
