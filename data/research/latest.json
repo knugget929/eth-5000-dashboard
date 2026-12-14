@@ -1,19 +1,68 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-13T19:44:06.000Z",
-  "accessDate": "2026-12-13",
+  "researchedAt": "2026-12-14T06:45:47.000Z",
+  "accessDate": "2026-12-14",
   "market": {
-    "ethUsd": 1478.44,
-    "change24h": 0.98,
-    "marketCapUsd": 180600000000,
-    "volume24hUsd": 1550000000,
+    "ethUsd": 1484,
+    "change24h": -0.37,
+    "marketCapUsd": 181390000000,
+    "volume24hUsd": 1500000000,
     "sourceIds": [
-      "eth-market-2026-12-13-evening-source-1",
-      "eth-market-2026-12-13-evening-source-2"
+      "eth-market-2026-12-14-morning-source-1",
+      "eth-market-2026-12-14-morning-source-2"
     ],
-    "note": "ChainRegistry paired the spot quote and rolling return at 19:35:05 UTC; cap and tracked volume are rounded provider displays. Kinzan at 19:36 UTC displayed about USD 1,478 and +1.02%. Providers differ in coverage."
+    "note": "CoinGlass captured at 06:10 UTC, including rounded cap and tracked 24h spot volume; CoinMarketCap 06:20 UTC corroborated approximate price and direction, not volume."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-14-morning",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,484.00 / −0.37% rolling 24h",
+      "summary": "CoinGlass reported the paired ETH price and rolling move at 06:10 UTC. CoinMarketCap displayed USD 1,481.74 and −0.60% at 06:20 UTC. CoinGlass tracked USD 1.50B spot and USD 17.20B futures volume.",
+      "sourceIds": [
+        "eth-market-2026-12-14-morning-source-1",
+        "eth-market-2026-12-14-morning-source-2"
+      ],
+      "confirmed": true,
+      "uncertainty": "Different providers and snapshot times. Tracked volumes are not global. Neither paired return meets the alert threshold."
+    },
+    {
+      "id": "eth-staking-2026-12-14-morning",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,442,007 ETH exit queue vs. 382,710 ETH entry queue",
+      "summary": "Validator Queue's retrieved display shows both queues below the previous record; queued exits are about 3.8 times queued entries.",
+      "sourceIds": [
+        "eth-staking-2026-12-14-morning-source-1"
+      ],
+      "confirmed": true,
+      "uncertainty": "Retrieval date, not a verified block timestamp. Queued exits are not completed withdrawals or selling."
+    },
+    {
+      "id": "eth-value-capture-2026-12-14-morning",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 99,276 chain revenue vs. USD 4.18M app fees over 24h",
+      "summary": "DefiLlama showed these distinct measures alongside USD 129.129B in stablecoins on Ethereum. Greater activity is not by itself ETH holder value capture.",
+      "sourceIds": [
+        "eth-value-capture-2026-12-14-morning-source-1"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider snapshot, not comparable streams of holder cash flow or evidence of a lasting trend."
+    },
+    {
+      "id": "eth-macro-energy-risk-2026-12-14-morning",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "U.S. Central Command disputed tanker-mine reports",
+      "summary": "Reuters updated the previous report with U.S. Central Command's denial that ships struck mines in the recognized shipping lanes. The competing statements do not establish a new energy-flow disruption.",
+      "sourceIds": [
+        "eth-macro-energy-risk-2026-12-14-morning-source-1"
+      ],
+      "confirmed": false,
+      "uncertainty": "No independently verified incident count or new flow loss. Do not infer a new central-bank action, an ETH price cause or a structural debasement shift."
+    },
     {
       "id": "eth-market-2026-12-13-evening",
       "catalyst": "market",
@@ -10461,15 +10510,40 @@
       "label": "EIA: economic importance of the Strait of Hormuz",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
       "accessedAt": "2026-12-13"
+    },
+    "eth-market-2026-12-14-morning-source-1": {
+      "label": "CoinGlass timestamped spot and rolling data, December 14 06:10 UTC",
+      "url": "https://www.coinglass.com/currencies/ETH?TYPE=SPOT",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-market-2026-12-14-morning-source-2": {
+      "label": "CoinMarketCap ETH/USD converter, December 14 06:20 UTC",
+      "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-staking-2026-12-14-morning-source-1": {
+      "label": "Validator Queue entry and exit display, retrieved December 14",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-value-capture-2026-12-14-morning-source-1": {
+      "label": "DefiLlama Ethereum chain data, retrieved December 14",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-macro-energy-risk-2026-12-14-morning-source-1": {
+      "label": "Reuters updated report: U.S. Central Command denies Iranian tanker-mine claim",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+      "accessedAt": "2026-12-14"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "Paired ETH rolling move below 5%; no verified new major Ethereum event or thesis break.",
-      "Latest completed ETF observation remains Friday December 11 at −$3M. An absent Sunday row is not zero. Retrieved staking and fee evidence was not promoted to an independently new timestamp.",
-      "Hormuz remains contingent cyclical energy risk, not structural ETH evidence."
+      "Both paired spot moves are below the absolute 5% threshold; no verified major Ethereum or thesis-breaking development in reviewed sources.",
+      "Farside's latest completed ETF session is December 11 at −$3.0M; do not use an incomplete or absent December 14 row.",
+      "New queue and fee readings are dated provider observations, not evidence of executed sales or durable ETH value capture. The contested shipping report is a cyclical risk, separate from structural debasement."
     ],
-    "confirmedVsUncertain": "Dated public spot and completed ETF figures are available. Shipping claims and any causal ETH reaction remain unverified."
+    "confirmedVsUncertain": "Dated paired market readings and completed ETF data are sourced; queue and network economics are retrieved snapshots. New disruption or causal market effects remain unverified."
   }
 }
