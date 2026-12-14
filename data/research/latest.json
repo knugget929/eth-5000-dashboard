@@ -1,19 +1,44 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-14T06:45:47.000Z",
+  "researchedAt": "2026-12-14T19:40:29.000Z",
   "accessDate": "2026-12-14",
   "market": {
-    "ethUsd": 1484,
-    "change24h": -0.37,
-    "marketCapUsd": 181390000000,
-    "volume24hUsd": 1500000000,
+    "ethUsd": 1445,
+    "change24h": -2.1,
+    "marketCapUsd": null,
+    "volume24hUsd": null,
     "sourceIds": [
-      "eth-market-2026-12-14-morning-source-1",
-      "eth-market-2026-12-14-morning-source-2"
+      "eth-market-2026-12-14-evening-source-1",
+      "eth-market-2026-12-14-evening-source-2"
     ],
-    "note": "CoinGlass captured at 06:10 UTC, including rounded cap and tracked 24h spot volume; CoinMarketCap 06:20 UTC corroborated approximate price and direction, not volume."
+    "note": "Kinzan's rounded paired observation at 19:16 UTC; CoinGlass corroborates the price at its displayed spot candle, not the rolling return. No capitalization or volume attributed to this observation."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-14-evening",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,445 / −2.10% rolling 24h",
+      "summary": "Kinzan reported a timestamped paired quote at 19:16 UTC. CoinGlass showed a similar ETH/USDT spot reading of 1,445.8 on an in-progress daily Binance candle; that candle's −1.63% move is not a rolling 24-hour observation.",
+      "sourceIds": [
+        "eth-market-2026-12-14-evening-source-1",
+        "eth-market-2026-12-14-evening-source-2"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider prices may be delayed. Market capitalization and 24-hour volume are not available on the source used for the paired quote."
+    },
+    {
+      "id": "eth-staking-2026-12-14-evening",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,425,015 ETH exit queue vs. 364,432 ETH entry queue",
+      "summary": "Both displayed queues were lower than the morning observation; the exit queue remained about 3.9 times the entry queue.",
+      "sourceIds": [
+        "eth-staking-2026-12-14-evening-source-1"
+      ],
+      "confirmed": true,
+      "uncertainty": "Retrieval date is not a verified block timestamp; exit queues do not establish completed withdrawals, sales or institutional flows."
+    },
     {
       "id": "eth-market-2026-12-14-morning",
       "catalyst": "market",
@@ -10535,15 +10560,30 @@
       "label": "Reuters updated report: U.S. Central Command denies Iranian tanker-mine claim",
       "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
       "accessedAt": "2026-12-14"
+    },
+    "eth-market-2026-12-14-evening-source-1": {
+      "label": "Kinzan, timestamped ETH and rolling return at 19:16 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-market-2026-12-14-evening-source-2": {
+      "label": "CoinGlass, in-progress Binance ETH/USDT spot daily candle",
+      "url": "https://www.coinglass.com/currencies/ETH?TYPE=SPOT",
+      "accessedAt": "2026-12-14"
+    },
+    "eth-staking-2026-12-14-evening-source-1": {
+      "label": "Validator Queue, displayed Ethereum entry and exit queues",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-14"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "Both paired spot moves are below the absolute 5% threshold; no verified major Ethereum or thesis-breaking development in reviewed sources.",
-      "Farside's latest completed ETF session is December 11 at −$3.0M; do not use an incomplete or absent December 14 row.",
-      "New queue and fee readings are dated provider observations, not evidence of executed sales or durable ETH value capture. The contested shipping report is a cyclical risk, separate from structural debasement."
+      "The timestamped rolling move was below the absolute 5% threshold. No verified major Ethereum or thesis-breaking development was identified.",
+      "December 11 remains the latest completed U.S. ETF session reflected in the checked Farside data (−$3.0M); the December 14 session was not complete at observation.",
+      "The staking queue update does not establish selling. The existing protocol, regulatory, tokenization, network value capture and structural debasement evidence is retained, not repriced."
     ],
-    "confirmedVsUncertain": "Dated paired market readings and completed ETF data are sourced; queue and network economics are retrieved snapshots. New disruption or causal market effects remain unverified."
+    "confirmedVsUncertain": "The dated pair and displayed queue values are provider observations. Comparable capitalization/turnover for that quote, a completed December 14 ETF print and new causal evidence remain unverified."
   }
 }
