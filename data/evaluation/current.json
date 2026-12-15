@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-14T14:48:28.000Z",
+  "evaluatedAt": "2026-12-15T14:22:53.000Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,8 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-completed-etf-flows-2026-12-15-morning",
+      "eth-bitmine-2026-12-15-morning",
       "eth-etf-completed-2026-12-11",
       "eth-etf-completed-2026-12-10",
       "eth-etf-provisional-2026-12-10",
@@ -233,6 +235,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-staking-2026-12-14-evening",
       "eth-staking-2026-12-14-morning",
       "eth-staking-2026-12-13-morning",
       "eth-staking-2026-12-12-morning",
@@ -278,6 +281,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-market-2026-12-15-morning",
       "eth-market-2026-12-14-morning",
       "eth-market-2026-12-13-morning",
       "eth-market-2026-12-12-morning",
@@ -369,5 +373,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49): the $1,484.00 snapshot was down 0.37% over 24 hours, and the last completed U.S. spot ETF session was a $3.0M outflow on December 11. These do not confirm a durable recovery. Tokenization and productive staking support the moderate case, but the exit queue still exceeds the entry queue. December 9 tightening remains a cyclical liquidity headwind, separate from structural debasement. Independently maintain $10K at 22% by end-2029 (weighted signal 35): the institutional hurdle remains unmet; $99,276 in chain revenue and $4.18M in app fees are distinct one-day measures, not evidence of sustained ETH settlement, collateral or monetary demand. Competing Hormuz reports establish neither a new flow loss nor any causal ETH response. No rating, score, history or probability changes; these remain subjective target-touch estimates."
+  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49). The documented USD 1,372 / −7.13% rolling move and December 14 USD 46.5M ETF outflow reinforce already-red market conditions; one session and one corporate buyer do not establish lasting institutional deterioration or recovery. Tokenization and productive staking remain supportive, although queued exits considerably exceed entries. Independently maintain $10K at 22% by end-2029 (weighted signal 35). Broader durable allocator demand and evidence that activity generates sustained ETH settlement, collateral, or monetary demand are still missing. Neither the price move nor issuer-specific purchases resolve that requirement. Restrictive liquidity remains cyclical; fiscal debasement is a distinct structural question. No documented catalyst color, thesis-breaking event, or multi-session regime change warrants new scores or probability-history entries. Probabilities are subjective target-touch estimates."
 }

@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1484,
-    "change24h": -0.37,
-    "capturedAt": "2026-12-14T06:10:00Z",
-    "source": "CoinGlass paired ETH/USD quote in pinned December 14 research; stored fallback, not live."
+    "price": 1372,
+    "change24h": -7.13,
+    "capturedAt": "2026-12-15T05:41:00Z",
+    "source": "Kinzan paired ETH/USD quote in pinned December 15 research; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -366,9 +366,9 @@
           "status": "yellow",
           "score": 0.53,
           "weight": 18,
-          "short": "Recent ETF prints are mixed; no durable inflow trend.",
+          "short": "Latest ETF outflow is a headwind; one issuer continued buying.",
           "summary": "Corporate accumulation remains supportive, while public-fund demand has turned decisively negative.",
-          "evidence": "Farside’s completed December 10 row was +$19.1M, superseding the provisional −$67.3M subtotal. December 11 was −$3.0M. The two completed sessions do not establish a renewed, broad allocator trend.",
+          "evidence": "Farside shows a completed December 14 net outflow of USD 46.5M after a USD 3.0M outflow on December 11. Bitmine reported buying 7,578 ETH in the past week; this issuer-specific buy does not demonstrate broad allocator demand or offset the distinct flow measure.",
           "why": "Persistent regulated-product demand creates marginal buy pressure and can help ETH reclaim its prior valuation range.",
           "greenTrigger": "Positive flows persist for 1–3 months and continue through ETH pullbacks.",
           "redTrigger": "A multi-week run of large ETF outflows or institutional de-risking."
@@ -377,9 +377,9 @@
           "status": "red",
           "score": 0.36,
           "weight": 16,
-          "short": "Recent ETF prints are mixed; no durable inflow trend.",
+          "short": "Latest ETF outflow is a headwind; one issuer continued buying.",
           "summary": "The stretch thesis needs broad, persistent institutional ownership across funds, treasuries, banks, and wealth channels.",
-          "evidence": "Farside’s completed December 10 row was +$19.1M, superseding the provisional −$67.3M subtotal. December 11 was −$3.0M. The two completed sessions do not establish a renewed, broad allocator trend.",
+          "evidence": "Farside shows a completed December 14 net outflow of USD 46.5M after a USD 3.0M outflow on December 11. Bitmine reported buying 7,578 ETH in the past week; this issuer-specific buy does not demonstrate broad allocator demand or offset the distinct flow measure.",
           "why": "$10K probably requires sustained ownership across ETFs, wealth platforms, pensions, corporate treasuries, and staking products—not just a strong quarter.",
           "greenTrigger": "ETF AUM compounds for years, staking-enabled products become standard, and major allocators publicly adopt ETH.",
           "redTrigger": "Flows prove cyclical, products stagnate, or BTC captures nearly all institutional crypto allocation."
@@ -654,9 +654,9 @@
           "status": "green",
           "score": 0.79,
           "weight": 8,
-          "short": "Exit queue remains more than triple the entry queue.",
+          "short": "The exit queue remains about four times the entry queue.",
           "summary": "Staking strengthens the case for ETH as productive digital capital.",
-          "evidence": "The December 14 Validator Queue display showed 1,442,007 ETH queued to exit and 382,710 ETH to enter, about 3.8 to 1. Retrieval date is not a block timestamp. Queued exits do not establish withdrawal or sales.",
+          "evidence": "The December 14 evening retrieval showed 1,425,015 ETH queued to exit and 364,432 ETH to enter, about 3.9 to 1. Queue entries are not completed withdrawals or selling. Bitmine's reported staked balance is issuer-specific.",
           "why": "Staking adds a native yield component and locks ETH into network security, reducing immediately liquid supply.",
           "greenTrigger": "Staking-enabled products gain share and regulatory treatment becomes clearer.",
           "redTrigger": "Risk-free yields stay far above staking yields or staking regulation deteriorates."
@@ -665,9 +665,9 @@
           "status": "yellow",
           "score": 0.65,
           "weight": 7,
-          "short": "Exit queue remains more than triple the entry queue.",
+          "short": "The exit queue remains about four times the entry queue.",
           "summary": "The stretch thesis benefits if ETH is widely understood as productive collateral with native yield.",
-          "evidence": "The December 14 Validator Queue display showed 1,442,007 ETH queued to exit and 382,710 ETH to enter, about 3.8 to 1. Retrieval date is not a block timestamp. Queued exits do not establish withdrawal or sales.",
+          "evidence": "The December 14 evening retrieval showed 1,425,015 ETH queued to exit and 364,432 ETH to enter, about 3.9 to 1. Queue entries are not completed withdrawals or selling. Bitmine's reported staked balance is issuer-specific.",
           "why": "Large-scale staking can reduce liquid float, deepen ETH’s monetary role, and make ownership economically distinct from non-yielding assets.",
           "greenTrigger": "Institutional staking becomes standard, participation grows safely, and ETH is widely used as collateral.",
           "redTrigger": "Staking centralizes excessively, yields compress without offsetting demand, or regulation limits access."
@@ -794,9 +794,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "December 14 fallback: $1,484.00, down 0.37% over 24 hours.",
+          "short": "December 15 fallback: USD 1,372, down 7.13% over 24 hours.",
           "summary": "A short rebound did not reclaim the confirmation zone or reverse the weekly decline.",
-          "evidence": "CoinGlass paired price and rolling return at 06:10 UTC on December 14; CoinMarketCap showed $1,481.74 and −0.60% at 06:20 UTC. Stored fallback, not live. Neither snapshot confirms sustained spot demand.",
+          "evidence": "The December 15 05:41 UTC Kinzan snapshot was USD 1,372 (−7.13% rolling 24 hours); CoinGlass corroborated the decline. This documents price weakness, not its cause or a durable trend.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -805,9 +805,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "December 14 fallback: $1,484.00, down 0.37% over 24 hours.",
+          "short": "December 15 fallback: USD 1,372, down 7.13% over 24 hours.",
           "summary": "The market is not demonstrating willingness to value ETH near the stretch target.",
-          "evidence": "CoinGlass paired price and rolling return at 06:10 UTC on December 14; CoinMarketCap showed $1,481.74 and −0.60% at 06:20 UTC. Stored fallback, not live. Neither snapshot confirms sustained spot demand.",
+          "evidence": "The December 15 05:41 UTC Kinzan snapshot was USD 1,372 (−7.13% rolling 24 hours); CoinGlass corroborated the decline. This documents price weakness, not its cause or a durable trend.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
