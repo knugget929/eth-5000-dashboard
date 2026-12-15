@@ -1,19 +1,56 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-14T19:40:29.000Z",
-  "accessDate": "2026-12-14",
+  "researchedAt": "2026-12-15T06:22:55.000Z",
+  "accessDate": "2026-12-15",
   "market": {
-    "ethUsd": 1445,
-    "change24h": -2.1,
+    "ethUsd": 1372,
+    "change24h": -7.13,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-market-2026-12-14-evening-source-1",
-      "eth-market-2026-12-14-evening-source-2"
+      "eth-market-kinzan-2026-12-15-morning-source",
+      "eth-market-coinglass-2026-12-15-morning-source"
     ],
-    "note": "Kinzan's rounded paired observation at 19:16 UTC; CoinGlass corroborates the price at its displayed spot candle, not the rolling return. No capitalization or volume attributed to this observation."
+    "note": "Kinzan paired quote as of 05:41 UTC, rounded by provider. CoinGlass corroborates scale and direction; its rolling observation is not the same timestamp. Cap and volume are unavailable for the primary quote."
   },
   "observations": [
+    {
+      "id": "eth-market-2026-12-15-morning",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,372 / −7.13% rolling 24h",
+      "summary": "Kinzan's 05:41 UTC pair breached the 5% alert threshold. CoinGlass separately showed roughly $1,373 and a 7.60% rolling decline.",
+      "sourceIds": [
+        "eth-market-kinzan-2026-12-15-morning-source",
+        "eth-market-coinglass-2026-12-15-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Different providers and snapshot times. The two observations document the decline, not its cause."
+    },
+    {
+      "id": "eth-completed-etf-flows-2026-12-15-morning",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "−USD 46.5M on December 14",
+      "summary": "Farside reported USD 46.5 million in net outflows for the completed December 14 U.S. spot Ethereum ETF session. The table includes entries for all tracked funds.",
+      "sourceIds": [
+        "eth-etf-farside-2026-12-15-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "ETF flows capture a subset of investment demand, may be revised and do not isolate the cause of ETH weakness."
+    },
+    {
+      "id": "eth-bitmine-2026-12-15-morning",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "7,578 ETH acquired in the past week; 5,227,037 ETH staked",
+      "summary": "Bitmine reported in its December 14 SEC-filed exhibit that its December 13 holdings were 6,109,405 ETH, including 5,227,037 staked. The reported weekly accumulation is issuer-specific and does not offset or contradict the separately measured ETF flows.",
+      "sourceIds": [
+        "eth-bitmine-8k-2026-12-15-morning-source"
+      ],
+      "confirmed": true,
+      "uncertainty": "Company-reported holdings and staking data are not independent aggregate demand or audited network revenue. No new sizing or score implication is assigned."
+    },
     {
       "id": "eth-market-2026-12-14-evening",
       "catalyst": "market",
@@ -10575,15 +10612,35 @@
       "label": "Validator Queue, displayed Ethereum entry and exit queues",
       "url": "https://www.validatorqueue.com/",
       "accessedAt": "2026-12-14"
+    },
+    "eth-market-kinzan-2026-12-15-morning-source": {
+      "label": "Kinzan timestamped ETH/USD price and rolling 24h change, 05:41 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-15"
+    },
+    "eth-market-coinglass-2026-12-15-morning-source": {
+      "label": "CoinGlass ETH spot rolling 24h cross-check",
+      "url": "https://www.coinglass.com/currencies/ETH?TYPE=SPOT",
+      "accessedAt": "2026-12-15"
+    },
+    "eth-etf-farside-2026-12-15-morning-source": {
+      "label": "Farside Ethereum ETF flow, completed December 14 U.S. session",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-15"
+    },
+    "eth-bitmine-8k-2026-12-15-morning-source": {
+      "label": "Bitmine December 14 SEC-filed Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm",
+      "accessedAt": "2026-12-15"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "The timestamped rolling move was below the absolute 5% threshold. No verified major Ethereum or thesis-breaking development was identified.",
-      "December 11 remains the latest completed U.S. ETF session reflected in the checked Farside data (−$3.0M); the December 14 session was not complete at observation.",
-      "The staking queue update does not establish selling. The existing protocol, regulatory, tokenization, network value capture and structural debasement evidence is retained, not repriced."
+      "ETH fell 7.13% in 24 hours at 05:41 UTC, beyond the 5% alert threshold, corroborated by CoinGlass.",
+      "Farside showed $46.5M net U.S. ETH ETF outflows in the completed December 14 session. Bitmine disclosed a separate weekly purchase and staking position.",
+      "The reviewed evidence did not establish a major protocol failure, U.S. regulatory reversal, or sufficient change in structural debasement or ETH value-capture evidence."
     ],
-    "confirmedVsUncertain": "The dated pair and displayed queue values are provider observations. Comparable capitalization/turnover for that quote, a completed December 14 ETF print and new causal evidence remain unverified."
+    "confirmedVsUncertain": "The timestamped price/move, completed Farside flow and issuer-reported observations are documented. Causation, persistence, and any inferred thesis change remain unproven."
   }
 }
