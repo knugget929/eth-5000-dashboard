@@ -1,18 +1,66 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-16T06:42:15.729Z",
+  "researchedAt": "2026-12-16T19:37:11.030Z",
   "accessDate": "2026-12-16",
   "market": {
-    "ethUsd": 1408,
-    "change24h": 2.46,
+    "ethUsd": 1344,
+    "change24h": -4.43,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-16-morning-kinzan"
+      "eth-2026-12-16-evening-quote"
     ],
-    "note": "Kinzan timestamped paired ETH/USD observation at 05:31 UTC: rounded price and rolling 24-hour change. Cap and volume were not part of that pair."
+    "note": "Kinzan rounded paired ETH/USD price and rolling 24-hour move, timestamped 19:31 UTC on December 16, before the run. No paired volume or market cap."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-16-evening-market",
+      "catalyst": "market",
+      "direction": "headwind",
+      "value": "USD 1,344 / −4.43% rolling 24h",
+      "summary": "Kinzan paired ETH/USD and its rolling return at 19:31 UTC, below the absolute five-percent alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-16-evening-quote"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded spot quote; price does not establish the cause of weakness."
+    },
+    {
+      "id": "eth-2026-12-16-evening-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,508,238 ETH exit queue; 290,977 ETH entry queue; 2.44% displayed APR",
+      "summary": "The retrieved display had about 5.2 times as much ETH in the exit queue as in the entry queue.",
+      "sourceIds": [
+        "eth-2026-12-16-evening-queue"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling display rather than independent beacon block timestamp; queues are not completed withdrawals or sales."
+    },
+    {
+      "id": "eth-2026-12-16-evening-capture",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 179,823 chain fees / USD 55,937 chain revenue over 24h",
+      "summary": "DefiLlama displays network fees and chain revenue separately. Neither is an application fee total or evidence of holder cash flow.",
+      "sourceIds": [
+        "eth-2026-12-16-evening-llama"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling comparison cannot establish a durable change in settlement, monetary or collateral demand."
+    },
+    {
+      "id": "eth-2026-12-16-evening-macro-oil",
+      "catalyst": "macro",
+      "direction": "headwind",
+      "value": "Brent +3.7% to USD 86.23 at 17:55 UTC",
+      "summary": "Reuters reported higher oil alongside a U.S. crude inventory draw and tanker incidents in the Gulf; this introduces near-term energy and inflation uncertainty.",
+      "sourceIds": [
+        "eth-2026-12-16-evening-macro"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not an independent verification of all reports, a confirmed broad transit halt, or an ETH price attribution. Cyclical risk is distinct from structural debasement."
+    },
     {
       "id": "eth-2026-12-16-morning-market",
       "catalyst": "market",
@@ -10773,16 +10821,41 @@
       "label": "CoinMarketCap reporting on Nethermind's Hoodi activation confirmation and observed post-fork finality",
       "url": "https://coinmarketcap.com/academy/article/ethereum-glamsterdam-live-hoodi-testnet",
       "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-evening-quote": {
+      "label": "Kinzan ETH/USD paired rolling snapshot, 19:31 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-evening-farside": {
+      "label": "Farside U.S. spot ETH ETF flows; December 16 in-progress row",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-evening-queue": {
+      "label": "Validator Queue live Ethereum staking statistics",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-evening-llama": {
+      "label": "DefiLlama Ethereum chain fees and revenue 24h",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-evening-macro": {
+      "label": "Reuters December 16 market report on oil, U.S. inventories and maritime risk",
+      "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
+      "accessedAt": "2026-12-16"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "Confirmed client-reported activation of Glamsterdam on Hoodi, the final planned public testnet, clears a material protocol execution milestone. Mainnet activation is not confirmed.",
-      "The snapshot's +2.46% rolling 24-hour move does not trigger the price alert.",
-      "Farside now shows +USD 14.0M net for the completed December 15 spot ETF session, following −USD 46.5M on December 14; one inflow does not establish a trend.",
-      "Exit queues remain larger than entry queues; retrieved chain fee and revenue figures do not establish durable ETH value capture."
+      "Kinzan's −4.43% paired rolling move is below the absolute 5% threshold; no new mainnet or thesis-breaking event established.",
+      "December 15 remains the last completed Farside U.S. spot ETH ETF session at +USD 14.0M. December 16 placeholders are not zero flow and are not counted.",
+      "Hoodi testnet activation was already captured; no new mainnet activation confirmed. Exit queues and rolling chain metrics do not show durable ETH value capture.",
+      "December 16 ETF table retrieved from https://farside.co.uk/eth/ before U.S. session close."
     ],
-    "confirmedVsUncertain": "A client team confirmed Hoodi activation and CoinMarketCap reported post-fork finality from a public beacon node. The Foundation has not confirmed mainnet timing. No causal market, structural debasement, or thesis-breaking claim is assigned."
+    "confirmedVsUncertain": "Timed market and retrieved staking/chain metrics and dated previous ETF flows have sources. December 16 ETF totals, broad Gulf transit impacts, causal market attribution, and any structural debasement or thesis change remain unverified."
   }
 }
