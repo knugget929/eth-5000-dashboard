@@ -1,18 +1,79 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-15T19:59:01.000Z",
-  "accessDate": "2026-12-15",
+  "researchedAt": "2026-12-16T06:42:15.729Z",
+  "accessDate": "2026-12-16",
   "market": {
-    "ethUsd": 1407,
-    "change24h": -2.68,
+    "ethUsd": 1408,
+    "change24h": 2.46,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-market-2026-12-15-evening-source"
+      "eth-2026-12-16-morning-kinzan"
     ],
-    "note": "Kinzan paired ETH/USD observation at 19:51 UTC; rounded price. Cap and volume not available from the paired quote."
+    "note": "Kinzan timestamped paired ETH/USD observation at 05:31 UTC: rounded price and rolling 24-hour change. Cap and volume were not part of that pair."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-16-morning-market",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,408 / +2.46% rolling 24h",
+      "summary": "Kinzan's paired ETH/USD price and 24-hour change at 05:31 UTC on December 16 were below the absolute 5% alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-16-morning-kinzan"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded USD price; the daily move does not establish its cause."
+    },
+    {
+      "id": "eth-2026-12-16-morning-hoodi",
+      "catalyst": "protocol",
+      "direction": "tailwind",
+      "value": "Glamsterdam live on Hoodi; mainnet date not confirmed",
+      "summary": "Nethermind reported the final planned public testnet was live after the December 15 scheduled fork at epoch 143,616. CoinMarketCap reported that a public Hoodi beacon node showed finalized post-fork epochs by about 21:00 UTC.",
+      "sourceIds": [
+        "eth-2026-12-16-morning-ef",
+        "eth-2026-12-16-morning-cmc"
+      ],
+      "confirmed": true,
+      "uncertainty": "The foundation announcement specifies a scheduled testnet time. Post-fork finality is reported from a public node, not independently reproduced here. No mainnet activation, final date, or proven production effect."
+    },
+    {
+      "id": "eth-2026-12-16-morning-etfs",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "USD 14.0M net inflow on December 15",
+      "summary": "Farside's completed U.S. spot Ethereum ETF row includes entries for all tracked funds: ETHA +USD 14.0M and zero for the other listed funds; the previous session was −USD 46.5M.",
+      "sourceIds": [
+        "eth-2026-12-16-morning-farside"
+      ],
+      "confirmed": true,
+      "uncertainty": "Flow data can be revised and are not total capital demand or evidence of persistent institutional buying."
+    },
+    {
+      "id": "eth-2026-12-16-morning-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,520,684 ETH exit queue vs. 300,605 ETH entry queue; 2.44% APR",
+      "summary": "The Validator Queue page showed a materially larger exit than entry queue, at about 5.1 times, with 44.5M ETH staked in the same retrieved display.",
+      "sourceIds": [
+        "eth-2026-12-16-morning-queue"
+      ],
+      "confirmed": true,
+      "uncertainty": "Retrieved rolling display, not a block-timestamped snapshot. Queue balances are not completed withdrawals or sales; displayed APR is not a forward yield."
+    },
+    {
+      "id": "eth-2026-12-16-morning-capture",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 224,876 chain fees / USD 89,215 chain revenue (24h)",
+      "summary": "DefiLlama's Ethereum 24-hour network fees and revenue are distinct metrics. No durable ETH value-capture shift follows from the rolling snapshot.",
+      "sourceIds": [
+        "eth-2026-12-16-morning-llama"
+      ],
+      "confirmed": true,
+      "uncertainty": "Third-party snapshot; network fees and revenue should not be conflated with Ethereum application activity or returns to ETH holders."
+    },
     {
       "id": "eth-market-2026-12-15-evening",
       "catalyst": "market",
@@ -10682,16 +10743,46 @@
       "label": "DefiLlama Ethereum fees and revenue",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-15"
+    },
+    "eth-2026-12-16-morning-kinzan": {
+      "label": "Kinzan timestamped ETH/USD spot and rolling 24-hour snapshot, December 16 05:31 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-morning-farside": {
+      "label": "Farside Investors U.S. spot Ethereum ETF flow table, completed December 15 session",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-morning-queue": {
+      "label": "Validator Queue live Ethereum validator queues and staking economics",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-morning-llama": {
+      "label": "DefiLlama Ethereum chain metrics: network fees and chain revenue",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-morning-ef": {
+      "label": "Ethereum Foundation Hoodi Glamsterdam epoch and unconfirmed mainnet timing",
+      "url": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+      "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-16-morning-cmc": {
+      "label": "CoinMarketCap reporting on Nethermind's Hoodi activation confirmation and observed post-fork finality",
+      "url": "https://coinmarketcap.com/academy/article/ethereum-glamsterdam-live-hoodi-testnet",
+      "accessedAt": "2026-12-16"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "The timestamped market snapshot is below the absolute 5% threshold. No verified mainnet or thesis-breaking development was identified.",
-      "December 14 remains the last completed U.S. spot ETF session in the checked Farside table (−$46.5M); December 15 was still open and not counted.",
-      "The Hoodi testnet activation time passed; successful chain execution was not independently verified in this run. This is not a mainnet schedule or activation.",
-      "The active Etherscan investigation concerns a third-party explorer, not evidence of a protocol compromise. Queue and fee figures do not establish selling or durable ETH value capture."
+      "Confirmed client-reported activation of Glamsterdam on Hoodi, the final planned public testnet, clears a material protocol execution milestone. Mainnet activation is not confirmed.",
+      "The snapshot's +2.46% rolling 24-hour move does not trigger the price alert.",
+      "Farside now shows +USD 14.0M net for the completed December 15 spot ETF session, following −USD 46.5M on December 14; one inflow does not establish a trend.",
+      "Exit queues remain larger than entry queues; retrieved chain fee and revenue figures do not establish durable ETH value capture."
     ],
-    "confirmedVsUncertain": "Dated price and retrieved staking and network snapshots were sourced; completed December 15 ETF flows, protocol finality, and causal or structural thesis changes were not established."
+    "confirmedVsUncertain": "A client team confirmed Hoodi activation and CoinMarketCap reported post-fork finality from a public beacon node. The Foundation has not confirmed mainnet timing. No causal market, structural debasement, or thesis-breaking claim is assigned."
   }
 }
