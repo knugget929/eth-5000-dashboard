@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-15T14:22:53.000Z",
+  "evaluatedAt": "2026-12-16T14:51:08.224Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-2026-12-16-morning-etfs",
       "eth-completed-etf-flows-2026-12-15-morning",
       "eth-bitmine-2026-12-15-morning",
       "eth-etf-completed-2026-12-11",
@@ -235,6 +236,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-2026-12-16-morning-staking",
       "eth-staking-2026-12-14-evening",
       "eth-staking-2026-12-14-morning",
       "eth-staking-2026-12-13-morning",
@@ -259,6 +261,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "protocol": [
+      "eth-2026-12-16-morning-hoodi",
       "eth-hegota-scope-2026-12-10",
       "eth-ef-pqai-priority-2026-12-08",
       "eth-bn254-security-advisory-2026-12-06",
@@ -281,6 +284,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-2026-12-16-morning-market",
       "eth-market-2026-12-15-morning",
       "eth-market-2026-12-14-morning",
       "eth-market-2026-12-13-morning",
@@ -326,6 +330,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-2026-12-16-morning-capture",
       "eth-value-capture-2026-12-14-morning",
       "eth-value-capture-2026-12-13-morning",
       "eth-value-capture-2026-12-12-morning",
@@ -373,5 +378,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49). The documented USD 1,372 / −7.13% rolling move and December 14 USD 46.5M ETF outflow reinforce already-red market conditions; one session and one corporate buyer do not establish lasting institutional deterioration or recovery. Tokenization and productive staking remain supportive, although queued exits considerably exceed entries. Independently maintain $10K at 22% by end-2029 (weighted signal 35). Broader durable allocator demand and evidence that activity generates sustained ETH settlement, collateral, or monetary demand are still missing. Neither the price move nor issuer-specific purchases resolve that requirement. Restrictive liquidity remains cyclical; fiscal debasement is a distinct structural question. No documented catalyst color, thesis-breaking event, or multi-session regime change warrants new scores or probability-history entries. Probabilities are subjective target-touch estimates."
+  "decision": "Maintain $5K at 50% by end-2027 (weighted signal 49). Glamsterdam's reported activation on the final planned Hoodi testnet reduces testnet execution risk, but the mainnet date, production capacity gains and deployed-contract compatibility are not established. ETH's +2.46% 24-hour rebound and the completed December 15 USD 14.0M ETF inflow improve the snapshot, not the sustained market or allocator confirmation. The exit queue still materially exceeds entry. Independently maintain $10K at 22% by end-2029 (weighted signal 35). Testnet progress and one positive ETF session do not demonstrate durable ETH demand for settlement, collateral, staking capital or money; reported activity and chain revenue are not sufficient evidence of value capture. Cyclical Fed/liquidity remains separate from structural fiscal debasement. No new score, color, probability or thesis-breaking change is warranted. Probabilities are subjective target-touch estimates."
 }
