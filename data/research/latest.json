@@ -1,18 +1,66 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-16T19:37:11.030Z",
-  "accessDate": "2026-12-16",
+  "researchedAt": "2026-12-17T06:25:30.254Z",
+  "accessDate": "2026-12-17",
   "market": {
-    "ethUsd": 1344,
-    "change24h": -4.43,
+    "ethUsd": 1402,
+    "change24h": 0.75,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-16-evening-quote"
+      "eth-2026-12-17-morning-kinzan"
     ],
-    "note": "Kinzan rounded paired ETH/USD price and rolling 24-hour move, timestamped 19:31 UTC on December 16, before the run. No paired volume or market cap."
+    "note": "Kinzan paired rounded ETH/USD price and rolling 24-hour change on December 17 at 06:06 UTC; the paired quote does not contain cap or volume."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-17-morning-market",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,402 / +0.75% rolling 24h",
+      "summary": "Kinzan paired the quote and rolling return at 06:06 UTC, well below the absolute 5% alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-17-morning-kinzan"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded provider quote; no paired market cap or volume. Does not establish cause."
+    },
+    {
+      "id": "eth-2026-12-17-morning-etfs",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "−USD 12.0M on December 16",
+      "summary": "Farside shows the completed-session fund row, with −USD 10.8M ETHE and −USD 1.2M ETH, after +USD 14.0M December 15.",
+      "sourceIds": [
+        "eth-2026-12-17-morning-farside"
+      ],
+      "confirmed": true,
+      "uncertainty": "Numerical tracked-fund entries, not the prior blank intraday row. Provider may revise, and one session does not establish a trend."
+    },
+    {
+      "id": "eth-2026-12-17-morning-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,518,878 ETH exit queue vs. 276,947 ETH entry queue; 2.44% APR",
+      "summary": "The exit queue was about 5.5 times the entry queue in the retrieved display.",
+      "sourceIds": [
+        "eth-2026-12-17-morning-queue"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider snapshot lacks a verified block timestamp; queued ETH is not completed withdrawals or sales."
+    },
+    {
+      "id": "eth-2026-12-17-morning-capture",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 217,469 chain fees and USD 75,623 chain revenue (24h)",
+      "summary": "The provider displays chain fees and revenue separately; these are not aggregate application fees or ETH-holder cash flow.",
+      "sourceIds": [
+        "eth-2026-12-17-morning-llama"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling network readings do not demonstrate persistent ETH value capture."
+    },
     {
       "id": "eth-2026-12-16-evening-market",
       "catalyst": "market",
@@ -10846,16 +10894,35 @@
       "label": "Reuters December 16 market report on oil, U.S. inventories and maritime risk",
       "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
       "accessedAt": "2026-12-16"
+    },
+    "eth-2026-12-17-morning-kinzan": {
+      "label": "Kinzan paired ETH/USD and rolling 24-hour change at 06:06 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-17"
+    },
+    "eth-2026-12-17-morning-farside": {
+      "label": "Farside December 16 U.S. spot ETH ETF complete fund row",
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "accessedAt": "2026-12-17"
+    },
+    "eth-2026-12-17-morning-queue": {
+      "label": "Validator Queue rolling Ethereum staking display",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-17"
+    },
+    "eth-2026-12-17-morning-llama": {
+      "label": "DefiLlama Ethereum network fees and chain revenue",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-17"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "Kinzan's −4.43% paired rolling move is below the absolute 5% threshold; no new mainnet or thesis-breaking event established.",
-      "December 15 remains the last completed Farside U.S. spot ETH ETF session at +USD 14.0M. December 16 placeholders are not zero flow and are not counted.",
-      "Hoodi testnet activation was already captured; no new mainnet activation confirmed. Exit queues and rolling chain metrics do not show durable ETH value capture.",
-      "December 16 ETF table retrieved from https://farside.co.uk/eth/ before U.S. session close."
+      "The paired +0.75% rolling move is below the absolute 5% price alert threshold.",
+      "The completed December 16 ETF session reversed the previous modest inflow, without establishing a persistent flow regime.",
+      "No newly verified mainnet, regulatory or other thesis-breaking event; the Hoodi testnet milestone was already captured. Staking outflow queues and network fees do not establish ETH sales or lasting value capture."
     ],
-    "confirmedVsUncertain": "Timed market and retrieved staking/chain metrics and dated previous ETF flows have sources. December 16 ETF totals, broad Gulf transit impacts, causal market attribution, and any structural debasement or thesis change remain unverified."
+    "confirmedVsUncertain": "Provider-timestamped price and completed-session fund rows are sourced. Queue and chain readings are rolling. Causal claims, durable market changes and structural debasement conclusions remain unverified."
   }
 }
