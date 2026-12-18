@@ -1,18 +1,79 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-17T06:25:30.254Z",
-  "accessDate": "2026-12-17",
+  "researchedAt": "2026-12-18T06:36:46Z",
+  "accessDate": "2026-12-18",
   "market": {
-    "ethUsd": 1402,
-    "change24h": 0.75,
+    "ethUsd": 1431,
+    "change24h": 2.08,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-17-morning-kinzan"
+      "eth-2026-12-18-morning-kinzan"
     ],
-    "note": "Kinzan paired rounded ETH/USD price and rolling 24-hour change on December 17 at 06:06 UTC; the paired quote does not contain cap or volume."
+    "note": "Paired Kinzan quote observed at 06:12 UTC; no paired cap or volume."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-18-morning-market",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,431 / +2.08% rolling 24h",
+      "summary": "Kinzan supplied the paired spot quote and rolling return at 06:12 UTC.",
+      "sourceIds": [
+        "eth-2026-12-18-morning-kinzan"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded provider quote; price alone does not identify drivers."
+    },
+    {
+      "id": "eth-2026-12-18-morning-etfs",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "+USD 49.2M December 17",
+      "summary": "Farside's completed-session table shows +USD 49.2M, led by ETHA at +USD 48.5M, compared with −USD 12.0M on December 16.",
+      "sourceIds": [
+        "eth-2026-12-18-morning-farside"
+      ],
+      "confirmed": true,
+      "uncertainty": "Single-day reversal concentrated in one fund; a durable buying trend is not established and figures may be revised."
+    },
+    {
+      "id": "eth-2026-12-18-morning-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,508,842 ETH exit vs 335,685 ETH entry; 2.43% APR",
+      "summary": "Displayed exits still exceeded entries by about 4.5 times, a smaller imbalance than the prior snapshot.",
+      "sourceIds": [
+        "eth-2026-12-18-morning-queue"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider display lacks an independent block timestamp. Queued exits are not completed withdrawals or sales."
+    },
+    {
+      "id": "eth-2026-12-18-morning-capture",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 175,139 chain fees and USD 61,348 chain revenue (24h)",
+      "summary": "DefiLlama shows fees and chain revenue as different measures; both rolled lower from the prior run.",
+      "sourceIds": [
+        "eth-2026-12-18-morning-llama"
+      ],
+      "confirmed": true,
+      "uncertainty": "Neither is application revenue or holder cash flow, and one rolling window does not establish persistence."
+    },
+    {
+      "id": "eth-2026-12-18-morning-macro",
+      "catalyst": "macro",
+      "direction": "headwind",
+      "value": "BOJ 1.50%; ECB deposit rate 2.75% effective December 23",
+      "summary": "The Bank of Japan tightened on December 18; the ECB announced a quarter-point increase on December 17. This is a cyclical liquidity consideration.",
+      "sourceIds": [
+        "eth-2026-12-18-morning-boj",
+        "eth-2026-12-18-morning-ecb"
+      ],
+      "confirmed": true,
+      "uncertainty": "No direct attribution to ETH price and no change inferred in structural debasement."
+    },
     {
       "id": "eth-2026-12-17-morning-market",
       "catalyst": "market",
@@ -10914,15 +10975,44 @@
       "label": "DefiLlama Ethereum network fees and chain revenue",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-17"
+    },
+    "eth-2026-12-18-morning-kinzan": {
+      "label": "Kinzan paired ETH/USD quote at 06:12 UTC",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-18-morning-farside": {
+      "label": "Farside — US spot Ethereum ETF flows",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-18-morning-queue": {
+      "label": "Validator Queue — displayed staking queues",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-18-morning-llama": {
+      "label": "DefiLlama — Ethereum chain fees and revenue",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-18-morning-boj": {
+      "label": "Bank of Japan — December 18 monetary-policy decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-18-morning-ecb": {
+      "label": "ECB — December 17 monetary-policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "accessedAt": "2026-12-18"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "The paired +0.75% rolling move is below the absolute 5% price alert threshold.",
-      "The completed December 16 ETF session reversed the previous modest inflow, without establishing a persistent flow regime.",
-      "No newly verified mainnet, regulatory or other thesis-breaking event; the Hoodi testnet milestone was already captured. Staking outflow queues and network fees do not establish ETH sales or lasting value capture."
+      "Fresh paired price plus 2.08% is below the absolute 5% threshold.",
+      "The ETF inflow, easing but large staking imbalance and lower fee window are mixed; no verified major mainnet, U.S. regulatory or thesis-breaking development."
     ],
-    "confirmedVsUncertain": "Provider-timestamped price and completed-session fund rows are sourced. Queue and chain readings are rolling. Causal claims, durable market changes and structural debasement conclusions remain unverified."
+    "confirmedVsUncertain": "Completed fund rows, timed spot observations and official monetary decisions are distinguishable from undated rolling network snapshots and causal conclusions."
   }
 }
