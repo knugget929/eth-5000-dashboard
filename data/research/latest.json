@@ -1,18 +1,66 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-18T06:36:46Z",
-  "accessDate": "2026-12-18",
+  "researchedAt": "2026-12-19T06:33:04Z",
+  "accessDate": "2026-12-19",
   "market": {
-    "ethUsd": 1431,
-    "change24h": 2.08,
+    "ethUsd": 1565,
+    "change24h": 9.28,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-18-morning-kinzan"
+      "eth-2026-12-19-morning-market"
     ],
-    "note": "Paired Kinzan quote observed at 06:12 UTC; no paired cap or volume."
+    "note": "Kinzan paired at 06:12 UTC; no paired cap or volume in the quoted figure."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-19-morning-market",
+      "catalyst": "market",
+      "direction": "tailwind",
+      "value": "USD 1,565 and +9.28% rolling 24h",
+      "summary": "Kinzan paired the quote and rolling return at 06:12 UTC. Absolute move exceeds the five-percent research alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-19-morning-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded quote; neither the cause nor persistence of the rebound is established."
+    },
+    {
+      "id": "eth-2026-12-19-morning-etfs",
+      "catalyst": "institutional",
+      "direction": "tailwind",
+      "value": "+USD 43.0M on December 18",
+      "summary": "Farside gives +USD 37.9M ETHA, +USD 9.6M ETHE and −USD 4.5M FETH, after USD 49.2M net inflow December 17.",
+      "sourceIds": [
+        "eth-2026-12-19-morning-etfs"
+      ],
+      "confirmed": true,
+      "uncertainty": "Two completed sessions are not a persistent new flow regime and do not establish why spot rose."
+    },
+    {
+      "id": "eth-2026-12-19-morning-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "306,918 ETH entry queue; exits remain materially larger",
+      "summary": "The displayed entry queue and larger exit queue are distinct from completed staking operations.",
+      "sourceIds": [
+        "eth-2026-12-19-morning-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rolling provider reading; queued exits are not completed withdrawals or sales."
+    },
+    {
+      "id": "eth-2026-12-19-morning-capture",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 205,607 chain fees and USD 58,409 chain revenue (24h)",
+      "summary": "Network fees increased while reported chain revenue slipped versus the prior rolling window; these are different metrics.",
+      "sourceIds": [
+        "eth-2026-12-19-morning-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "No conclusion about durable ETH-holder accrual follows from one rolling window, and application fees are separate."
+    },
     {
       "id": "eth-2026-12-18-morning-market",
       "catalyst": "market",
@@ -11005,14 +11053,34 @@
       "label": "ECB — December 17 monetary-policy decisions",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "accessedAt": "2026-12-18"
+    },
+    "eth-2026-12-19-morning-market": {
+      "label": "Kinzan — December 19 timed ETH/USD quote",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-19"
+    },
+    "eth-2026-12-19-morning-etfs": {
+      "label": "Farside — US spot ETH ETF fund-level flow table",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-19"
+    },
+    "eth-2026-12-19-morning-staking": {
+      "label": "Validator Queue — network staking queues",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-19"
+    },
+    "eth-2026-12-19-morning-capture": {
+      "label": "DefiLlama — Ethereum chain fees and revenue",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-19"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "Fresh paired price plus 2.08% is below the absolute 5% threshold.",
-      "The ETF inflow, easing but large staking imbalance and lower fee window are mixed; no verified major mainnet, U.S. regulatory or thesis-breaking development."
+      "The latest +9.28% 24h move exceeds the absolute 5% threshold.",
+      "Completed ETF flows show two inflow sessions, while higher queued exits and uneven capture indicators caution against treating a rebound as a fundamental regime change."
     ],
-    "confirmedVsUncertain": "Completed fund rows, timed spot observations and official monetary decisions are distinguishable from undated rolling network snapshots and causal conclusions."
+    "confirmedVsUncertain": "Timed spot observations and the completed-session fund rows are sourced. Rolling on-chain metrics do not establish the reason for the move or durable demand."
   }
 }
