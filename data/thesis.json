@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1431,
-    "change24h": 2.08,
-    "capturedAt": "2026-12-18T06:12:00Z",
-    "source": "Kinzan paired ETH/USD quote in pinned December 18 research; stored fallback, not live."
+    "price": 1565,
+    "change24h": 9.28,
+    "capturedAt": "2026-12-19T06:12:00Z",
+    "source": "Kinzan paired ETH/USD quote in pinned December 19 research; stored fallback, not live."
   },
   "targets": {
     "5000": {
