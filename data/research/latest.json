@@ -1,18 +1,66 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-19T06:33:04Z",
-  "accessDate": "2026-12-19",
+  "researchedAt": "2026-12-20T06:39:14Z",
+  "accessDate": "2026-12-20",
   "market": {
-    "ethUsd": 1565,
-    "change24h": 9.28,
+    "ethUsd": 1553,
+    "change24h": -0.84,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-19-morning-market"
+      "eth-2026-12-20-morning-market"
     ],
-    "note": "Kinzan paired at 06:12 UTC; no paired cap or volume in the quoted figure."
+    "note": "Kinzan paired at 06:33 UTC, no paired market cap or volume."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-20-morning-market",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,553 / −0.84% rolling 24h",
+      "summary": "Kinzan paired the quote and rolling return at 06:33 UTC, below the research alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-20-morning-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Rounded provider quote; the move does not establish a catalyst or cause."
+    },
+    {
+      "id": "eth-2026-12-20-morning-staking",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,444,038 ETH exit vs 260,202 ETH entry; 2.44% APR",
+      "summary": "The exit queue remains more than five times the entry queue in the cited snapshot.",
+      "sourceIds": [
+        "eth-2026-12-20-morning-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "The queue display is rolling. Exits waiting in a queue are not completed withdrawals or proof of sales."
+    },
+    {
+      "id": "eth-2026-12-20-morning-capture",
+      "catalyst": "value-capture",
+      "direction": "headwind",
+      "value": "USD 116,808 chain fees / USD 25,289 chain revenue (24h)",
+      "summary": "Both measures fell from the prior rolling snapshot.",
+      "sourceIds": [
+        "eth-2026-12-20-morning-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "One rolling weekend window does not establish persistent holder accrual. Chain revenue is not application revenue."
+    },
+    {
+      "id": "eth-2026-12-20-morning-equiniti",
+      "catalyst": "regulation",
+      "direction": "tailwind",
+      "value": "Limited SEC staff no-action response, December 18",
+      "summary": "Division of Corporation Finance staff addressed the Equiniti issuer-sponsored securities tokenization program under specified conditions.",
+      "sourceIds": [
+        "eth-2026-12-20-morning-equiniti"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fact-specific staff position, not a rule or blanket approval. The response does not establish Ethereum deployment, usage or ETH value capture."
+    },
     {
       "id": "eth-2026-12-19-morning-market",
       "catalyst": "market",
@@ -11073,14 +11121,34 @@
       "label": "DefiLlama — Ethereum chain fees and revenue",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-19"
+    },
+    "eth-2026-12-20-morning-market": {
+      "label": "Kinzan paired ETH/USD quote",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-20"
+    },
+    "eth-2026-12-20-morning-staking": {
+      "label": "Validator Queue display",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-20"
+    },
+    "eth-2026-12-20-morning-capture": {
+      "label": "DefiLlama Ethereum chain metrics",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-20"
+    },
+    "eth-2026-12-20-morning-equiniti": {
+      "label": "SEC — Equiniti Tokenization Program",
+      "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+      "accessedAt": "2026-12-20"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "The latest +9.28% 24h move exceeds the absolute 5% threshold.",
-      "Completed ETF flows show two inflow sessions, while higher queued exits and uneven capture indicators caution against treating a rebound as a fundamental regime change."
+      "The paired 24-hour move is below 5% in absolute terms.",
+      "The SEC staff response supplies sector regulatory context but no verified Ethereum issuance or mainnet/capture event. Friday remains the last completed ETF session; do not count flows twice."
     ],
-    "confirmedVsUncertain": "Timed spot observations and the completed-session fund rows are sourced. Rolling on-chain metrics do not establish the reason for the move or durable demand."
+    "confirmedVsUncertain": "The timed quote and SEC staff response are dated. Rolling staking and revenue snapshots do not establish persistent demand or ETH value capture."
   }
 }
