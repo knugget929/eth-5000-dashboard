@@ -1,18 +1,78 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-21T06:47:37Z",
-  "accessDate": "2026-12-21",
+  "researchedAt": "2026-12-22T06:09:18Z",
+  "accessDate": "2026-12-22",
   "market": {
-    "ethUsd": 1519,
-    "change24h": -1.63,
+    "ethUsd": 1461,
+    "change24h": -3.18,
     "marketCapUsd": null,
     "volume24hUsd": null,
     "sourceIds": [
-      "eth-2026-12-21-morning-market"
+      "eth-2026-12-22-morning-market"
     ],
-    "note": "Paired Kinzan quote 06:28 UTC; the paired quote does not include market cap or volume."
+    "note": "Paired Kinzan quote at 05:38 UTC; market cap and volume were not in the paired quote."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-22-morning-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,461 / −3.18% rolling 24h",
+      "summary": "Kinzan paired quote at 05:38 UTC on December 22; absolute move remains below the alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-22-morning-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Price does not identify cause; no market cap or volume in the paired feed."
+    },
+    {
+      "id": "eth-2026-12-22-morning-etf-observation",
+      "catalyst": "institutional",
+      "direction": "supportive",
+      "value": "USD 26.6M net inflow for December 21",
+      "summary": "Farside's fully populated Monday U.S. spot ETH ETF row follows Friday's USD 43.0M inflow.",
+      "sourceIds": [
+        "eth-2026-12-22-morning-etf"
+      ],
+      "confirmed": true,
+      "uncertainty": "Two positive sessions do not establish durable institutional demand."
+    },
+    {
+      "id": "eth-2026-12-22-morning-staking-observation",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,382,337 ETH exit queue / 203,714 ETH entry queue; 2.44% APR",
+      "summary": "Exit queue still materially exceeds entry as viewed December 22.",
+      "sourceIds": [
+        "eth-2026-12-22-morning-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queued ETH is not executed selling; APR is a protocol-level estimate."
+    },
+    {
+      "id": "eth-2026-12-22-morning-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 152,171 chain fees and USD 49,982 chain revenue, rolling 24h",
+      "summary": "DefiLlama network accounting improved versus the prior observation but remains small compared with USD 7.19M app fees in the same view.",
+      "sourceIds": [
+        "eth-2026-12-22-morning-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "One provider snapshot is not durable ETH-holder cash flow or value capture."
+    },
+    {
+      "id": "eth-2026-12-22-morning-usage-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "USD 12.859B active real-world-asset AUM / USD 130.194B stablecoin market cap",
+      "summary": "Ethereum ecosystem usage remains substantial in the December 22 dashboard.",
+      "sourceIds": [
+        "eth-2026-12-22-morning-usage"
+      ],
+      "confirmed": true,
+      "uncertainty": "Tokenized assets and stablecoins do not automatically create marginal demand for ETH."
+    },
     {
       "id": "eth-2026-12-21-morning-market",
       "catalyst": "market",
@@ -11192,14 +11252,39 @@
       "label": "DefiLlama Ethereum chain metrics",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-21"
+    },
+    "eth-2026-12-22-morning-market": {
+      "label": "Kinzan paired ETH/USD quote",
+      "url": "https://kinzan.io/markets/crypto/eth-usd/",
+      "accessedAt": "2026-12-22"
+    },
+    "eth-2026-12-22-morning-etf": {
+      "label": "Farside Investors ETH ETF flow table",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-22"
+    },
+    "eth-2026-12-22-morning-staking": {
+      "label": "Validator Queue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-22"
+    },
+    "eth-2026-12-22-morning-capture": {
+      "label": "DefiLlama Ethereum chain dashboard",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-22"
+    },
+    "eth-2026-12-22-morning-usage": {
+      "label": "DefiLlama Ethereum chain dashboard",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-22"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "The paired rolling change did not reach the five-percent threshold.",
-      "December 18 remains the last completed ETF figure used; no new major verified mainnet, U.S. regulatory or thesis-breaking event. No double count of weekend flows."
+      "Paired rolling move remained below 5%.",
+      "Fresh Monday ETF inflows and a one-window fees pickup do not show a major or thesis-breaking ETH development."
     ],
-    "confirmedVsUncertain": "Provider-timed spot and rolling network data are distinct from durable market outcomes and value capture."
+    "confirmedVsUncertain": "Current ETF aggregate and provider snapshots are observed. Do not infer durable policy, monetary demand, execution or value-capture changes from these windows."
   }
 }
