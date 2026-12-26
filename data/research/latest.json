@@ -1,18 +1,54 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-25T06:08:56Z",
-  "accessDate": "2026-12-25",
+  "researchedAt": "2026-12-26T06:42:46Z",
+  "accessDate": "2026-12-26",
   "market": {
-    "ethUsd": 1574.17,
-    "change24h": 2.29,
-    "marketCapUsd": 192600000000,
-    "volume24hUsd": 11500000000,
+    "ethUsd": 1557.18,
+    "change24h": -1.05,
+    "marketCapUsd": 190500000000,
+    "volume24hUsd": 9500000000,
     "sourceIds": [
-      "eth-2026-12-25-am-market"
+      "eth-2026-12-26-am-market"
     ],
-    "note": "Binance December 25 at 05:49 UTC; aggregate market cap and volume rounded to USD 0.1B."
+    "note": "Binance December 26 at 06:31 UTC; aggregate market cap and volume rounded to USD 0.1B."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-26-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,557.18 / -1.05% rolling 24h",
+      "summary": "Paired Binance quote at 06:31 UTC.",
+      "sourceIds": [
+        "eth-2026-12-26-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "One session does not establish a trend."
+    },
+    {
+      "id": "eth-2026-12-26-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,253,406 ETH exit vs 163,465 entry; 2.40% APR",
+      "summary": "Exit queue declined but remains over seven times the entry queue.",
+      "sourceIds": [
+        "eth-2026-12-26-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Queued exits do not establish sales."
+    },
+    {
+      "id": "eth-2026-12-26-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "USD 157,749 chain fees over 24 hours",
+      "summary": "Ethereum DeFi TVL USD 33.312B and stablecoins USD 130.443B.",
+      "sourceIds": [
+        "eth-2026-12-26-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Slight growth in ecosystem balances has not translated into higher daily fees; net burn not established."
+    },
     {
       "id": "eth-2026-12-25-am-market-observation",
       "catalyst": "market",
@@ -11481,12 +11517,27 @@
       "label": "DefiLlama Ethereum",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-25"
+    },
+    "eth-2026-12-26-am-market": {
+      "label": "Binance ETH/USD",
+      "url": "https://www.binance.com/en-PH/price/ethereum",
+      "accessedAt": "2026-12-26"
+    },
+    "eth-2026-12-26-am-staking": {
+      "label": "Validator Queue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-26"
+    },
+    "eth-2026-12-26-am-value-capture": {
+      "label": "DefiLlama Ethereum",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-26"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "Rolling move below 5%. One fund drove the daily inflow reversal; staking exits and weak fee capture remain counterweights. No verified thesis break."
+      "Move below 5%. Persistent exit imbalance and limited fee capture; December 24 remains the latest reported US ETF flow, not a new inflow today. No verified thesis break."
     ],
     "confirmedVsUncertain": "Price, flows and chain readings are snapshots. Sustained institutional demand and monetary value capture remain unproven."
   }
