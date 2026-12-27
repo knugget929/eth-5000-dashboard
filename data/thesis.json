@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1557.18,
-    "change24h": -1.05,
-    "capturedAt": "2026-12-26T06:31:00Z",
-    "source": "Binance paired ETH/USD quote in pinned December 26 research; stored fallback, not live."
+    "price": 1577.9,
+    "change24h": 1.09,
+    "capturedAt": "2026-12-27T05:50:00Z",
+    "source": "Binance paired ETH/USD quote in pinned December 27 research; stored fallback, not live."
   },
   "targets": {
     "5000": {
