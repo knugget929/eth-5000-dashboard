@@ -1,5 +1,7 @@
 # ETH Mission Control operating contract
 
+Codex defaults to GPT-6.3 Astra with high reasoning for development and delegated work (`.codex/config.toml`). Verify the dashboard with `npm run check` and `npm run build`. A tooling change alone does not call for a new market assessment.
+
 ## Product direction
 
 - Preserve the one-page, data-driven dashboard.
