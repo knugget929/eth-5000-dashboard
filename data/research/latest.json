@@ -1,18 +1,78 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-28T06:46:30Z",
-  "accessDate": "2026-12-28",
+  "researchedAt": "2026-12-29T06:52:05Z",
+  "accessDate": "2026-12-29",
   "market": {
-    "ethUsd": 1555.37,
-    "change24h": -1.4,
-    "marketCapUsd": 190300000000,
-    "volume24hUsd": 6800000000,
+    "ethUsd": 1579.5,
+    "change24h": 1.56,
+    "marketCapUsd": 193250000000,
+    "volume24hUsd": 6650000000,
     "sourceIds": [
-      "eth-2026-12-28-am-market"
+      "eth-2026-12-29-am-market"
     ],
-    "note": "Binance December 28 at 05:29 UTC; cap and volume rounded as displayed."
+    "note": "Binance USD pair 05:10 UTC; cap and volume rounded as displayed."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-29-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,579.50 / +1.56%",
+      "summary": "05:10 UTC rolling 24h move.",
+      "sourceIds": [
+        "eth-2026-12-29-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Intraday snapshot only."
+    },
+    {
+      "id": "eth-2026-12-29-am-institutional-observation",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "-$9.7M Dec 28",
+      "summary": "Five sessions Dec 21–28 net +$7.1M; mixed demand.",
+      "sourceIds": [
+        "eth-2026-12-29-am-institutional"
+      ],
+      "confirmed": true,
+      "uncertainty": "Flows subject to revision."
+    },
+    {
+      "id": "eth-2026-12-29-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,170,175 ETH exiting vs 53,228 entering",
+      "summary": "2.41% APR, 44.5M staked; exit imbalance widened to 22:1.",
+      "sourceIds": [
+        "eth-2026-12-29-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Exits need not become sales."
+    },
+    {
+      "id": "eth-2026-12-29-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$197,086 chain fees / 24h",
+      "summary": "$33.425B TVL and $1.037B daily DEX volume.",
+      "sourceIds": [
+        "eth-2026-12-29-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fees are not net burn or sustained monetary demand."
+    },
+    {
+      "id": "eth-2026-12-29-am-tokenization-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "$15.04B distributed assets",
+      "summary": "Up 4.94% over 30 days.",
+      "sourceIds": [
+        "eth-2026-12-29-am-tokenization"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not equivalent to ETH holder revenue."
+    },
     {
       "id": "eth-2026-12-28-am-market-observation",
       "catalyst": "market",
@@ -11634,13 +11694,38 @@
       "label": "DefiLlama Ethereum",
       "url": "https://defillama.com/chain/ethereum",
       "accessedAt": "2026-12-28"
+    },
+    "eth-2026-12-29-am-market": {
+      "label": "Binance",
+      "url": "https://www.binance.com/en-GB/price/ethereum",
+      "accessedAt": "2026-12-29"
+    },
+    "eth-2026-12-29-am-institutional": {
+      "label": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-29"
+    },
+    "eth-2026-12-29-am-staking": {
+      "label": "Validator Queue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-29"
+    },
+    "eth-2026-12-29-am-value-capture": {
+      "label": "DefiLlama",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-29"
+    },
+    "eth-2026-12-29-am-tokenization": {
+      "label": "RWA.xyz",
+      "url": "https://app.rwa.xyz/networks/ethereum",
+      "accessedAt": "2026-12-29"
     }
   },
   "assessment": {
     "alertTriggered": false,
     "reasons": [
-      "Below 5%. December 24 remains the latest observed Farside flow. Exit imbalance and weak fees persist, without confirmed thesis break."
+      "Move below 5%; mixed ETF flows, elevated exits, no confirmed structural break."
     ],
-    "confirmedVsUncertain": "Market and chain readings are snapshots. Structural demand and monetary value capture remain uncertain."
+    "confirmedVsUncertain": "Higher fees on one day do not resolve value capture. Restrictive Fed policy is distinct from long-run monetary demand."
   }
 }
