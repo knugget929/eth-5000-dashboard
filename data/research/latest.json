@@ -1,18 +1,102 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-29T06:52:05Z",
-  "accessDate": "2026-12-29",
+  "researchedAt": "2026-12-30T06:16:13Z",
+  "accessDate": "2026-12-30",
   "market": {
-    "ethUsd": 1579.5,
-    "change24h": 1.56,
-    "marketCapUsd": 193250000000,
-    "volume24hUsd": 6650000000,
+    "ethUsd": 1541.53,
+    "change24h": -2.54,
+    "marketCapUsd": 188600000000,
+    "volume24hUsd": 6600000000,
     "sourceIds": [
-      "eth-2026-12-29-am-market"
+      "eth-2026-12-30-am-market"
     ],
-    "note": "Binance USD pair 05:10 UTC; cap and volume rounded as displayed."
+    "note": "Binance USD pair 04:47 UTC; cap and volume rounded as displayed."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-30-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,541.53 / -2.54%",
+      "summary": "04:47 UTC rolling 24h move.",
+      "sourceIds": [
+        "eth-2026-12-30-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Intraday snapshot only."
+    },
+    {
+      "id": "eth-2026-12-30-am-protocol-observation",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "January 7, 2027 at 06:27:35 UTC",
+      "summary": "December 29 announcement: consensus clients must update ahead of a temporary pause in automatic attester slashings.",
+      "sourceIds": [
+        "eth-2026-12-30-am-protocol"
+      ],
+      "confirmed": true,
+      "uncertainty": "Scheduled, not activated yet. Adoption and operational effects remain to be seen."
+    },
+    {
+      "id": "eth-2026-12-30-am-institutional-observation",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "-$20M Dec 29",
+      "summary": "Two sessions total -$29.7M.",
+      "sourceIds": [
+        "eth-2026-12-30-am-institutional"
+      ],
+      "confirmed": true,
+      "uncertainty": "Flows subject to revision."
+    },
+    {
+      "id": "eth-2026-12-30-am-teth-observation",
+      "catalyst": "institutional",
+      "direction": "headwind",
+      "value": "TETH voluntary closure announced Dec 29",
+      "summary": "Trading scheduled to end January 28, 2027; liquidation February 4.",
+      "sourceIds": [
+        "eth-2026-12-30-am-teth"
+      ],
+      "confirmed": true,
+      "uncertainty": "One product closure is not evidence of a market-wide withdrawal."
+    },
+    {
+      "id": "eth-2026-12-30-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "headwind",
+      "value": "1,125,538 ETH exiting vs 48,991 entering",
+      "summary": "2.41% APR; 44.5M staked.",
+      "sourceIds": [
+        "eth-2026-12-30-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Exits need not become sales."
+    },
+    {
+      "id": "eth-2026-12-30-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$183,957 chain fees / 24h",
+      "summary": "$32.829B TVL and $949.97M daily DEX volume.",
+      "sourceIds": [
+        "eth-2026-12-30-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fees are not net burn or sustained monetary demand."
+    },
+    {
+      "id": "eth-2026-12-30-am-tokenization-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "$15.00B distributed assets",
+      "summary": "Up 5.66% over 30 days.",
+      "sourceIds": [
+        "eth-2026-12-30-am-tokenization"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not equivalent to ETH holder revenue."
+    },
     {
       "id": "eth-2026-12-29-am-market-observation",
       "catalyst": "market",
@@ -11719,13 +11803,48 @@
       "label": "RWA.xyz",
       "url": "https://app.rwa.xyz/networks/ethereum",
       "accessedAt": "2026-12-29"
+    },
+    "eth-2026-12-30-am-market": {
+      "label": "Binance",
+      "url": "https://www.binance.com/en/price/ethereum?update=1673776902248",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-protocol": {
+      "label": "Ethereum Foundation",
+      "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-institutional": {
+      "label": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-teth": {
+      "label": "21Shares Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/ea0316729-8k_21shares.htm",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-staking": {
+      "label": "Validator Queue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-value-capture": {
+      "label": "DefiLlama",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-30-am-tokenization": {
+      "label": "RWA.xyz",
+      "url": "https://app.rwa.xyz/networks/ethereum",
+      "accessedAt": "2026-12-30"
     }
   },
   "assessment": {
-    "alertTriggered": false,
+    "alertTriggered": true,
     "reasons": [
-      "Move below 5%; mixed ETF flows, elevated exits, no confirmed structural break."
+      "Mainnet consensus rule change announced with January 7 client deadline. Price move below 5%."
     ],
-    "confirmedVsUncertain": "Higher fees on one day do not resolve value capture. Restrictive Fed policy is distinct from long-run monetary demand."
+    "confirmedVsUncertain": "Protocol change announced, not yet implemented on mainnet. ETF weakness persists without confirmation of a structural break."
   }
 }
