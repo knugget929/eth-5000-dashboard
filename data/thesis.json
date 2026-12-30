@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1579.5,
-    "change24h": 1.56,
-    "capturedAt": "2026-12-29T05:10:00Z",
-    "source": "Binance paired ETH/USD quote in pinned December 29 research; stored fallback, not live."
+    "price": 1541.53,
+    "change24h": -2.54,
+    "capturedAt": "2026-12-30T04:47:00Z",
+    "source": "Binance paired ETH/USD quote in pinned December 30 research; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -359,6 +359,10 @@
         {
           "label": "Farside US spot ether ETF flow table, completed December 8 row",
           "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        },
+        {
+          "label": "21Shares Form 8-K: December 29, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/ea0316729-8k_21shares.htm"
         }
       ],
       "targets": {
@@ -366,9 +370,9 @@
           "status": "yellow",
           "score": 0.53,
           "weight": 18,
-          "short": "U.S. spot ETH ETFs returned to a modest net inflow on December 15.",
-          "summary": "One positive session improves the immediate demand snapshot but does not reverse weaker flows or establish sustained buying.",
-          "evidence": "Farside's completed December 15 row shows USD 14.0M of net inflows, all from ETHA, after USD 46.5M of outflows on December 14. One session does not establish broad or lasting demand.",
+          "short": "US spot ETH ETFs recorded $29.7M of net outflows over December 28–29.",
+          "summary": "Two negative sessions weaken demand confirmation without establishing a new long-term trend.",
+          "evidence": "Farside reported $9.7M out on December 28 and $20M out on December 29. The 21Shares TETH closure announced December 29 is fund-specific, not evidence of market-wide liquidation.",
           "why": "Persistent regulated-product demand creates marginal buy pressure and can help ETH reclaim its prior valuation range.",
           "greenTrigger": "Positive flows persist for 1–3 months and continue through ETH pullbacks.",
           "redTrigger": "A multi-week run of large ETF outflows or institutional de-risking."
@@ -377,9 +381,9 @@
           "status": "red",
           "score": 0.36,
           "weight": 16,
-          "short": "U.S. spot ETH ETFs returned to a modest net inflow on December 15.",
+          "short": "US spot ETH ETFs recorded $29.7M of net outflows over December 28–29.",
           "summary": "The stretch thesis still needs broad, persistent institutional ownership across funds, treasuries, banks, and wealth channels.",
-          "evidence": "Farside's completed December 15 row shows USD 14.0M of net inflows, all from ETHA, after USD 46.5M of outflows on December 14. One session does not establish broad or lasting demand.",
+          "evidence": "Farside reported $9.7M out on December 28 and $20M out on December 29. The 21Shares TETH closure announced December 29 is fund-specific, not evidence of market-wide liquidation.",
           "why": "$10K probably requires sustained ownership across ETFs, wealth platforms, pensions, corporate treasuries, and staking products—not just a strong quarter.",
           "greenTrigger": "ETF AUM compounds for years, staking-enabled products become standard, and major allocators publicly adopt ETH.",
           "redTrigger": "Flows prove cyclical, products stagnate, or BTC captures nearly all institutional crypto allocation."
@@ -735,6 +739,10 @@
         {
           "label": "CoinMarketCap reporting on Nethermind's Hoodi activation confirmation and observed post-fork finality",
           "url": "https://coinmarketcap.com/academy/article/ethereum-glamsterdam-live-hoodi-testnet"
+        },
+        {
+          "label": "Ethereum Foundation: December 29, 2026",
+          "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727"
         }
       ],
       "targets": {
@@ -742,9 +750,9 @@
           "status": "yellow",
           "score": 0.64,
           "weight": 8,
-          "short": "Glamsterdam activated on Hoodi; mainnet timing remains unconfirmed.",
+          "short": "January 7 consensus update scheduled; Glamsterdam remains separate.",
           "summary": "The final planned public testnet cleared an execution milestone; mainnet compatibility and capacity gains are not yet verified.",
-          "evidence": "Ethereum Foundation scheduled Hoodi for December 15 at epoch 143,616. Nethermind confirmed it went live and CoinMarketCap reported post-fork finality from a public Hoodi node. This is testnet execution, not mainnet delivery or verified production gains.",
+          "evidence": "The Ethereum Foundation announced a temporary pause in automatic attester slashings beginning January 7, 2027 at 06:27:35 UTC. Operators must upgrade consensus clients. Hoodi testnet execution is not evidence of mainnet capacity gains.",
           "why": "Successful upgrades make the network more useful and credible as long-term financial infrastructure.",
           "greenTrigger": "Major testnets and mainnet upgrades ship cleanly with measurable capacity gains.",
           "redTrigger": "Serious upgrade delays, instability, or persistent failure to improve value capture."
@@ -753,9 +761,9 @@
           "status": "yellow",
           "score": 0.52,
           "weight": 7,
-          "short": "Glamsterdam activated on Hoodi; mainnet timing remains unconfirmed.",
+          "short": "January 7 consensus update scheduled; Glamsterdam remains separate.",
           "summary": "A testnet running successfully does not establish reliable mainnet rollout or durable ETH settlement economics.",
-          "evidence": "Ethereum Foundation scheduled Hoodi for December 15 at epoch 143,616. Nethermind confirmed it went live and CoinMarketCap reported post-fork finality from a public Hoodi node. This is testnet execution, not mainnet delivery or verified production gains.",
+          "evidence": "The Ethereum Foundation announced a temporary pause in automatic attester slashings beginning January 7, 2027 at 06:27:35 UTC. Operators must upgrade consensus clients. Hoodi testnet execution is not evidence of mainnet capacity gains.",
           "why": "Technical success must include both throughput and a convincing economic relationship between L2 growth and ETH demand.",
           "greenTrigger": "Roadmap milestones ship reliably, UX improves, and L2 settlement creates durable L1 and ETH economics.",
           "redTrigger": "Scaling fragments liquidity, value accrues elsewhere, or complexity causes repeated instability."
