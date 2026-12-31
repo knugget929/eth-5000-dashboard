@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1541.53,
-    "change24h": -2.54,
-    "capturedAt": "2026-12-30T04:47:00Z",
-    "source": "Binance paired ETH/USD quote in pinned December 30 research; stored fallback, not live."
+    "price": 1652.27,
+    "change24h": 4.96,
+    "capturedAt": "2026-12-31T05:59:00Z",
+    "source": "Binance ETH/USD, December 31; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -807,6 +807,10 @@
         {
           "label": "Kinzan timestamped ETH/USD spot and rolling 24-hour snapshot, December 16 05:31 UTC",
           "url": "https://kinzan.io/markets/crypto/eth-usd/"
+        },
+        {
+          "label": "Binance ETH/USD December 31 at 05:59 UTC",
+          "url": "https://www.binance.com/en/price/ethereum"
         }
       ],
       "targets": {
@@ -814,9 +818,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "December 16 fallback: USD 1,408, up 2.46% over 24 hours.",
+          "short": "December 31: USD 1,652.27, up 4.96% over 24 hours.",
           "summary": "The rebound does not re-establish the market confirmation zone.",
-          "evidence": "The December 16 05:31 UTC Kinzan snapshot was USD 1,408 (+2.46% rolling 24 hours). It is a rebound from a weaker session, not a sustained level or volume confirmation.",
+          "evidence": "Binance 05:59 UTC: rolling return moderated from +5.98% at 03:25 UTC despite a higher quote. A single bounce is not sustained confirmation.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -825,9 +829,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "December 16 fallback: USD 1,408, up 2.46% over 24 hours.",
+          "short": "December 31: USD 1,652.27, up 4.96% over 24 hours.",
           "summary": "The stored snapshot does not demonstrate sustained price discovery or broad capital rotation toward the stretch target.",
-          "evidence": "The December 16 05:31 UTC Kinzan snapshot was USD 1,408 (+2.46% rolling 24 hours). It is a rebound from a weaker session, not a sustained level or volume confirmation.",
+          "evidence": "Binance 05:59 UTC: rolling return moderated from +5.98% at 03:25 UTC despite a higher quote. A single bounce is not sustained confirmation.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
