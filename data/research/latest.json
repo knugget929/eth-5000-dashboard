@@ -1,18 +1,102 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-30T06:16:13Z",
-  "accessDate": "2026-12-30",
+  "researchedAt": "2026-12-31T06:09:01Z",
+  "accessDate": "2026-12-31",
   "market": {
-    "ethUsd": 1541.53,
-    "change24h": -2.54,
-    "marketCapUsd": 188600000000,
-    "volume24hUsd": 6600000000,
+    "ethUsd": 1652.27,
+    "change24h": 4.96,
+    "marketCapUsd": 202200000000,
+    "volume24hUsd": 9400000000,
     "sourceIds": [
-      "eth-2026-12-30-am-market"
+      "eth-2026-12-31-am-market"
     ],
-    "note": "Binance USD pair 04:47 UTC; cap and volume rounded as displayed."
+    "note": "Binance ETH/USD 05:59 UTC; capitalization and volume rounded."
   },
   "observations": [
+    {
+      "id": "eth-2026-12-31-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,652.27 / +4.96%",
+      "summary": "05:59 UTC quote; rolling window has shifted.",
+      "sourceIds": [
+        "eth-2026-12-31-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not a sustained breakout."
+    },
+    {
+      "id": "eth-2026-12-31-am-market-early-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,638.03 / +5.98%",
+      "summary": "03:25 UTC reading met the alert threshold.",
+      "sourceIds": [
+        "eth-2026-12-31-am-market-early"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not the latest quote."
+    },
+    {
+      "id": "eth-2026-12-31-am-macro-observation",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "December 30 minutes",
+      "summary": "Almost all participants expected further rate increases under baseline outlooks.",
+      "sourceIds": [
+        "eth-2026-12-31-am-macro"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not a new rate decision or structural debasement evidence."
+    },
+    {
+      "id": "eth-2026-12-31-am-institutional-observation",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "+$21.9M Dec 30",
+      "summary": "Farside total after -$20M Dec 29.",
+      "sourceIds": [
+        "eth-2026-12-31-am-institutional"
+      ],
+      "confirmed": true,
+      "uncertainty": "Provider totals may differ; one session not a trend."
+    },
+    {
+      "id": "eth-2026-12-31-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$314,247 chain fees over 24h",
+      "summary": "$33.697B DeFi TVL and $131.38B stablecoins.",
+      "sourceIds": [
+        "eth-2026-12-31-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fees are not net burn or direct holder returns."
+    },
+    {
+      "id": "eth-2026-12-31-am-tokenization-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "$15.02B distributed asset value",
+      "summary": "Ethereum network snapshot.",
+      "sourceIds": [
+        "eth-2026-12-31-am-tokenization"
+      ],
+      "confirmed": true,
+      "uncertainty": "Distribution does not establish ETH demand."
+    },
+    {
+      "id": "eth-2026-12-31-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "mixed",
+      "value": "40.9K ETH entry queue Dec 30",
+      "summary": "Includes top-ups.",
+      "sourceIds": [
+        "eth-2026-12-31-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not equivalent to net staking or spot purchases."
+    },
     {
       "id": "eth-2026-12-30-am-market-observation",
       "catalyst": "market",
@@ -11838,13 +11922,48 @@
       "label": "RWA.xyz",
       "url": "https://app.rwa.xyz/networks/ethereum",
       "accessedAt": "2026-12-30"
+    },
+    "eth-2026-12-31-am-market": {
+      "label": "Binance",
+      "url": "https://www.binance.com/en/price/ethereum",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-market-early": {
+      "label": "Binance earlier",
+      "url": "https://www.binance.com/en-GB/price/ethereum",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-macro": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-institutional": {
+      "label": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-value-capture": {
+      "label": "DefiLlama",
+      "url": "https://defillama.com/chain/ethereum?activeAddresses=true&newAddresses=true",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-tokenization": {
+      "label": "RWA.xyz",
+      "url": "https://app.rwa.xyz/networks/ethereum",
+      "accessedAt": "2026-12-31"
+    },
+    "eth-2026-12-31-am-staking": {
+      "label": "Castle Labs",
+      "url": "https://castlelabs.io/research/eth-staking-yield",
+      "accessedAt": "2026-12-31"
     }
   },
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "Mainnet consensus rule change announced with January 7 client deadline. Price move below 5%."
+      "Rolling 24h return crossed +5% at 03:25 UTC; latest +4.96% below threshold."
     ],
-    "confirmedVsUncertain": "Protocol change announced, not yet implemented on mainnet. ETF weakness persists without confirmation of a structural break."
+    "confirmedVsUncertain": "Quoted rebound and December Fed minutes confirmed. No specific cause established; no evidence of durable demand from one session."
   }
 }
