@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
   "market": {
-    "price": 1652.27,
-    "change24h": 4.96,
-    "capturedAt": "2026-12-31T05:59:00Z",
-    "source": "Binance ETH/USD, December 31; stored fallback, not live."
+    "price": 1592.62,
+    "change24h": -3.37,
+    "capturedAt": "2027-01-01T05:43:00Z",
+    "source": "Binance ETH/USD, January 1; stored fallback, not live."
   },
   "targets": {
     "5000": {
@@ -809,7 +809,7 @@
           "url": "https://kinzan.io/markets/crypto/eth-usd/"
         },
         {
-          "label": "Binance ETH/USD December 31 at 05:59 UTC",
+          "label": "Binance ETH/USD January 1 at 05:43 UTC",
           "url": "https://www.binance.com/en/price/ethereum"
         }
       ],
@@ -818,9 +818,9 @@
           "status": "red",
           "score": 0.12,
           "weight": 7,
-          "short": "December 31: USD 1,652.27, up 4.96% over 24 hours.",
-          "summary": "The rebound does not re-establish the market confirmation zone.",
-          "evidence": "Binance 05:59 UTC: rolling return moderated from +5.98% at 03:25 UTC despite a higher quote. A single bounce is not sustained confirmation.",
+          "short": "January 1: USD 1,592.62, down 3.37% over 24 hours.",
+          "summary": "The latest decline leaves ETH below the market confirmation zone.",
+          "evidence": "Binance 05:43 UTC: USD 1,592.62, down 3.37%. No sustained breakout.",
           "why": "A sustained break above resistance can attract momentum, re-risking, and broader crypto rotation into ETH.",
           "greenTrigger": "ETH holds above $3K and then reclaims $3.5K on strong spot volume.",
           "redTrigger": "ETH loses the recent base while ETF demand weakens."
@@ -829,9 +829,9 @@
           "status": "red",
           "score": 0.05,
           "weight": 6,
-          "short": "December 31: USD 1,652.27, up 4.96% over 24 hours.",
+          "short": "January 1: USD 1,592.62, down 3.37% over 24 hours.",
           "summary": "The stored snapshot does not demonstrate sustained price discovery or broad capital rotation toward the stretch target.",
-          "evidence": "Binance 05:59 UTC: rolling return moderated from +5.98% at 03:25 UTC despite a higher quote. A single bounce is not sustained confirmation.",
+          "evidence": "Binance 05:43 UTC: USD 1,592.62, down 3.37%. No sustained breakout.",
           "why": "$10K likely requires ETH to clear its old high, sustain price discovery, and attract broad capital rotation rather than leverage alone.",
           "greenTrigger": "ETH clears $5K, consolidates above prior highs, and advances with strong spot and ETF demand.",
           "redTrigger": "Repeated failure near old highs or a widening performance gap versus BTC and competing chains."
