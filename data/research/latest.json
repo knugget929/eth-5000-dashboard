@@ -1,18 +1,102 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-12-31T06:09:01Z",
-  "accessDate": "2026-12-31",
+  "researchedAt": "2027-01-01T06:07:33Z",
+  "accessDate": "2027-01-01",
   "market": {
-    "ethUsd": 1652.27,
-    "change24h": 4.96,
-    "marketCapUsd": 202200000000,
-    "volume24hUsd": 9400000000,
+    "ethUsd": 1592.62,
+    "change24h": -3.37,
+    "marketCapUsd": 194900000000,
+    "volume24hUsd": 7800000000,
     "sourceIds": [
-      "eth-2026-12-31-am-market"
+      "eth-2027-01-01-am-market"
     ],
-    "note": "Binance ETH/USD 05:59 UTC; capitalization and volume rounded."
+    "note": "Binance ETH/USD 05:43 UTC; capitalization and volume rounded."
   },
   "observations": [
+    {
+      "id": "eth-2027-01-01-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,592.62 / -3.37%",
+      "summary": "05:43 UTC rolling return.",
+      "sourceIds": [
+        "eth-2027-01-01-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Intraday snapshot."
+    },
+    {
+      "id": "eth-2027-01-01-am-protocol-observation",
+      "catalyst": "protocol",
+      "direction": "mixed",
+      "value": "December 31 notice EIP-8365",
+      "summary": "New 0x00 validators to be disallowed at Heze; deposits creating one, including pending ones, would be lost. Remaining 0x00 validators expected to exit with locked ETH at Izar.",
+      "sourceIds": [
+        "eth-2027-01-01-am-protocol"
+      ],
+      "confirmed": true,
+      "uncertainty": "No mainnet date yet."
+    },
+    {
+      "id": "eth-2027-01-01-am-macro-observation",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "15% refined copper tariff Jan 1",
+      "summary": "Potential cost pressure alongside tight liquidity.",
+      "sourceIds": [
+        "eth-2027-01-01-am-macro"
+      ],
+      "confirmed": true,
+      "uncertainty": "Not evidence of structural ETH monetary demand."
+    },
+    {
+      "id": "eth-2027-01-01-am-institutional-observation",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "Provisional -$15.1M Dec 31",
+      "summary": "Multiple missing issuer cells.",
+      "sourceIds": [
+        "eth-2027-01-01-am-institutional"
+      ],
+      "confirmed": true,
+      "uncertainty": "Do not treat as final."
+    },
+    {
+      "id": "eth-2027-01-01-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$170,744 chain fees over 24h",
+      "summary": "$33.272B DeFi TVL and $130.827B stablecoins.",
+      "sourceIds": [
+        "eth-2027-01-01-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fees are not net burn or direct holder returns."
+    },
+    {
+      "id": "eth-2027-01-01-am-tokenization-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "$15.28B distributed asset value",
+      "summary": "Ethereum network snapshot.",
+      "sourceIds": [
+        "eth-2027-01-01-am-tokenization"
+      ],
+      "confirmed": true,
+      "uncertainty": "Distribution does not establish ETH demand."
+    },
+    {
+      "id": "eth-2027-01-01-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "mixed",
+      "value": "1,151,726 ETH queued to exit vs 3,712 entering",
+      "summary": "Displayed APR 2.39%.",
+      "sourceIds": [
+        "eth-2027-01-01-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Exits not equivalent to selling."
+    },
     {
       "id": "eth-2026-12-31-am-market-observation",
       "catalyst": "market",
@@ -11957,13 +12041,48 @@
       "label": "Castle Labs",
       "url": "https://castlelabs.io/research/eth-staking-yield",
       "accessedAt": "2026-12-31"
+    },
+    "eth-2027-01-01-am-market": {
+      "label": "Binance",
+      "url": "https://www.binance.com/en/price/ethereum",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-protocol": {
+      "label": "Ethereum Foundation",
+      "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-macro": {
+      "label": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-institutional": {
+      "label": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-value-capture": {
+      "label": "DefiLlama",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-tokenization": {
+      "label": "RWA.xyz",
+      "url": "https://app.rwa.xyz/networks/ethereum",
+      "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-01-am-staking": {
+      "label": "ValidatorQueue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2027-01-01"
     }
   },
   "assessment": {
     "alertTriggered": true,
     "reasons": [
-      "Rolling 24h return crossed +5% at 03:25 UTC; latest +4.96% below threshold."
+      "Ethereum Foundation notice of risk to legacy validator deposits and withdrawal access. Price move below 5%."
     ],
-    "confirmedVsUncertain": "Quoted rebound and December Fed minutes confirmed. No specific cause established; no evidence of durable demand from one session."
+    "confirmedVsUncertain": "Planned credential changes, not active. Mainnet dates not set."
   }
 }
