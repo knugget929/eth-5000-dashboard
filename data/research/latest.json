@@ -1,18 +1,90 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2027-01-01T06:07:33Z",
-  "accessDate": "2027-01-01",
+  "researchedAt": "2027-01-02T06:29:47Z",
+  "accessDate": "2027-01-02",
   "market": {
-    "ethUsd": 1592.62,
-    "change24h": -3.37,
-    "marketCapUsd": 194900000000,
-    "volume24hUsd": 7800000000,
+    "ethUsd": 1531.19,
+    "change24h": -3.81,
+    "marketCapUsd": 187400000000,
+    "volume24hUsd": 7100000000,
     "sourceIds": [
-      "eth-2027-01-01-am-market"
+      "eth-2027-01-02-am-market"
     ],
-    "note": "Binance ETH/USD 05:43 UTC; capitalization and volume rounded."
+    "note": "Binance ETH/USD 05:14 UTC; capitalization and volume rounded."
   },
   "observations": [
+    {
+      "id": "eth-2027-01-02-am-market-observation",
+      "catalyst": "market",
+      "direction": "mixed",
+      "value": "USD 1,531.19 / -3.81%",
+      "summary": "05:14 UTC rolling return.",
+      "sourceIds": [
+        "eth-2027-01-02-am-market"
+      ],
+      "confirmed": true,
+      "uncertainty": "Intraday snapshot."
+    },
+    {
+      "id": "eth-2027-01-02-am-macro-observation",
+      "catalyst": "macro",
+      "direction": "mixed",
+      "value": "Renewed strikes on Iran",
+      "summary": "Risk of higher energy costs and tighter liquidity.",
+      "sourceIds": [
+        "eth-2027-01-02-am-macro"
+      ],
+      "confirmed": true,
+      "uncertainty": "Supply disruption and ETH effects uncertain; not proof of structural monetary demand."
+    },
+    {
+      "id": "eth-2027-01-02-am-institutional-observation",
+      "catalyst": "institutional",
+      "direction": "mixed",
+      "value": "-$19.4M Dec 31",
+      "summary": "Table now includes ETHA -$4.3M alongside ETH -$15.1M.",
+      "sourceIds": [
+        "eth-2027-01-02-am-institutional"
+      ],
+      "confirmed": true,
+      "uncertainty": "Single session; not a trend."
+    },
+    {
+      "id": "eth-2027-01-02-am-value-capture-observation",
+      "catalyst": "value-capture",
+      "direction": "mixed",
+      "value": "$127,446 chain fees over 24h",
+      "summary": "$32.408B DeFi TVL and $131.175B stablecoins.",
+      "sourceIds": [
+        "eth-2027-01-02-am-value-capture"
+      ],
+      "confirmed": true,
+      "uncertainty": "Fees are not net burn or direct holder returns."
+    },
+    {
+      "id": "eth-2027-01-02-am-tokenization-observation",
+      "catalyst": "tokenization",
+      "direction": "mixed",
+      "value": "$15.28B distributed asset value",
+      "summary": "Ethereum network snapshot.",
+      "sourceIds": [
+        "eth-2027-01-02-am-tokenization"
+      ],
+      "confirmed": true,
+      "uncertainty": "Distribution does not establish ETH demand."
+    },
+    {
+      "id": "eth-2027-01-02-am-staking-observation",
+      "catalyst": "staking",
+      "direction": "mixed",
+      "value": "1,146,613 ETH queued to exit vs 7,091 entering",
+      "summary": "Displayed APR 2.4%.",
+      "sourceIds": [
+        "eth-2027-01-02-am-staking"
+      ],
+      "confirmed": true,
+      "uncertainty": "Exits not equivalent to selling."
+    },
     {
       "id": "eth-2027-01-01-am-market-observation",
       "catalyst": "market",
@@ -12076,13 +12148,43 @@
       "label": "ValidatorQueue",
       "url": "https://www.validatorqueue.com/",
       "accessedAt": "2027-01-01"
+    },
+    "eth-2027-01-02-am-market": {
+      "label": "Binance",
+      "url": "https://www.binance.com/en/price/ethereum",
+      "accessedAt": "2027-01-02"
+    },
+    "eth-2027-01-02-am-macro": {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "accessedAt": "2027-01-02"
+    },
+    "eth-2027-01-02-am-institutional": {
+      "label": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "accessedAt": "2027-01-02"
+    },
+    "eth-2027-01-02-am-value-capture": {
+      "label": "DefiLlama",
+      "url": "https://defillama.com/chain/ethereum",
+      "accessedAt": "2027-01-02"
+    },
+    "eth-2027-01-02-am-tokenization": {
+      "label": "RWA.xyz",
+      "url": "https://app.rwa.xyz/networks/ethereum",
+      "accessedAt": "2027-01-02"
+    },
+    "eth-2027-01-02-am-staking": {
+      "label": "ValidatorQueue",
+      "url": "https://www.validatorqueue.com/",
+      "accessedAt": "2027-01-02"
     }
   },
   "assessment": {
-    "alertTriggered": true,
+    "alertTriggered": false,
     "reasons": [
-      "Ethereum Foundation notice of risk to legacy validator deposits and withdrawal access. Price move below 5%."
+      "Price move below 5%; no new verified major ETH-specific development or thesis break."
     ],
-    "confirmedVsUncertain": "Planned credential changes, not active. Mainnet dates not set."
+    "confirmedVsUncertain": "Updated ETF table and renewed strikes confirmed; sustained oil and liquidity effects uncertain."
   }
 }
