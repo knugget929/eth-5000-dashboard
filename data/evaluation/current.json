@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2027-01-01T06:08:27Z",
+  "evaluatedAt": "2027-01-02T06:30:59Z",
   "policyVersion": "2026-09-01",
   "targets": {
     "5000": {
@@ -108,6 +108,7 @@
   },
   "evidenceRefs": {
     "institutional": [
+      "eth-2027-01-02-am-institutional-observation",
       "eth-2027-01-01-am-institutional-observation",
       "eth-2026-12-31-am-institutional-observation",
       "eth-2026-12-16-morning-etfs",
@@ -157,6 +158,7 @@
       "bitmine-eth-holdings-2026-09-20"
     ],
     "macro": [
+      "eth-2027-01-02-am-macro-observation",
       "eth-2027-01-01-am-macro-observation",
       "eth-2026-12-31-am-macro-observation",
       "eth-macro-energy-risk-2026-12-14-morning",
@@ -216,6 +218,7 @@
       "sec-crypto-faq-liquid-staking-2026-09-25"
     ],
     "tokenization": [
+      "eth-2027-01-02-am-tokenization-observation",
       "eth-2027-01-01-am-tokenization-observation",
       "eth-2026-12-31-am-tokenization-observation",
       "eth-bedrock-unibtc-tvl-2026-11-29",
@@ -242,6 +245,7 @@
       "ethereum-rwa-2026-09-20"
     ],
     "staking": [
+      "eth-2027-01-02-am-staking-observation",
       "eth-2027-01-01-am-staking-observation",
       "eth-2026-12-31-am-staking-observation",
       "eth-2026-12-16-morning-staking",
@@ -293,6 +297,7 @@
       "ef-protocol-priorities-hegota-2026-09-07"
     ],
     "market": [
+      "eth-2027-01-02-am-market-observation",
       "eth-2027-01-01-am-market-observation",
       "eth-2026-12-31-am-market-early-observation",
       "eth-2026-12-31-am-market-observation",
@@ -342,6 +347,7 @@
       "eth-market-2026-10-02-evening"
     ],
     "value-capture": [
+      "eth-2027-01-02-am-value-capture-observation",
       "eth-2027-01-01-am-value-capture-observation",
       "eth-2026-12-31-am-value-capture-observation",
       "eth-2026-12-16-morning-capture",
@@ -392,5 +398,5 @@
       "eth-monetary-capture"
     ]
   },
-  "decision": "January 1: maintain $5K at 50% by end-2027. Weak price and incomplete ETF flows do not support an upgrade. Heze deposit risk concerns legacy operators, not a confirmed broad loss. Independently maintain $10K at 22% by end-2029: tokenized assets and DeFi activity do not demonstrate durable ETH collateral demand or sustained net burn. Cyclical liquidity is separate from structural debasement. No score or color changes."
+  "decision": "January 2: maintain $5K at 50% by end-2027. The December 31 ETF outflow of $19.4M and price weakness reinforce existing headwinds without confirming a new regime. Renewed strikes add cyclical energy and liquidity risks, not proof of structural debasement demand. Independently maintain $10K at 22% by end-2029: stablecoin and tokenized asset balances do not establish sustained net burn or monetary demand for ETH. No score or color changes."
 }
